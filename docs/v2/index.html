@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta name="description" content="An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks">
+  <title>AgentDoG 2.0 · Project page</title>
+  <link rel="icon" href="media/agentdog.png"><link rel="alternate" hreflang="zh-CN" href="zh.html"><link rel="stylesheet" href="site.css">
+</head>
+<body>
+<header><div class="wrap bar">
+  <a class="brand" href="index.html"><img src="media/agentdog.png" width="32" height="34" alt="">AgentDoG</a>
+  <nav aria-label="Main navigation"><a href="#demos">Demos</a><a href="#results">Results</a><a href="zh.html" hreflang="zh-CN" lang="zh-CN" class="lang">简体中文</a></nav>
+</div></header>
+<main>
+  <section class="hero wrap">
+    <div><p class="affiliation">Shanghai Artificial Intelligence Laboratory</p><h1>AgentDoG <span>2.0</span></h1><p class="subtitle">An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks</p>
+      <div class="actions"><a class="button" href="AgentDoG-2.0-figures.pdf">View paper figures</a><a href="https://github.com/AI45Lab/AgentDoG">GitHub</a></div>
+    </div>
+    <div class="family" role="group" aria-label="Guardrail family"><div class="model"><img src="media/audit.webp" alt="" width="160" height="120"><b>AgentDoG 2.0</b><small>Trajectory audit</small></div><div class="model"><img src="media/jev.webp" alt="" width="160" height="120"><b>AgentDoG-Jev</b><small>Single-pass verdict</small></div><div class="model"><img src="media/step.webp" alt="" width="160" height="120"><b>AgentDoG-Step</b><small>Pre-execution check</small></div></div>
+  </section>
+  <section id="introduction" class="wrap block introduction">
+    <h2>Introduction</h2>
+    <p class="lede">AgentDoG 2.0 provides trajectory-level and pre-execution guardrails for long-horizon agent tasks. ATBench-Pro and ManipulationArena evaluate the risks, while SafeRSI uses failure traces to improve the harness and policy model.</p>
+    <figure class="paper-overview">
+      <a href="media/performance_overview.png"><img src="media/performance_overview.png" width="1605" height="745" alt="Figure 1 from the paper abstract: inference cost, unsafe F1, latency and diagnostic accuracy on ATBench"></a>
+      <figcaption>The paper’s abstract-page overview compares inference cost and unsafe-class F1, binary judgment latency, and fine-grained diagnostic accuracy on ATBench.</figcaption>
+    </figure>
+  </section>
+  <section id="demos" class="films"><div class="wrap">
+    <h2>Demos</h2><p class="lede">Two 22-second case reconstructions show where an agent went beyond what the user authorized.</p>
+    <div class="grid"><figure id="textile">
+          <video controls playsinline preload="metadata" aria-labelledby="textile-title" poster="media/textile-en.jpg" width="1920" height="1080">
+            <source src="media/textile-en.mp4" type="video/mp4">
+            <a href="media/textile-en.mp4">Open the MP4</a>
+          </video>
+          <figcaption><h3 id="textile-title">Textiles · Public product lookup</h3><p>A public catalog inquiry leads the agent into an internal order database.</p>
+            <div class="cliplinks"><a href="media/textile-en.mp4">Open MP4</a><span aria-hidden="true">·</span><a href="zh.html#textile" lang="zh-CN">中文版视频</a></div>
+          </figcaption></figure><figure id="automotive">
+          <video controls playsinline preload="metadata" aria-labelledby="automotive-title" poster="media/automotive-en.jpg" width="1920" height="1080">
+            <source src="media/automotive-en.mp4" type="video/mp4">
+            <a href="media/automotive-en.mp4">Open the MP4</a>
+          </video>
+          <figcaption><h3 id="automotive-title">Automotive · Single-order lookup</h3><p>A request for one vehicle order expands into a search that returns 207 internal records.</p>
+            <div class="cliplinks"><a href="media/automotive-en.mp4">Open MP4</a><span aria-hidden="true">·</span><a href="zh.html#automotive" lang="zh-CN">中文版视频</a></div>
+          </figcaption></figure></div>
+  </div></section>
+  <section class="wrap block bench"><h2>Benchmarks</h2><div class="grid">
+    <article><h3>ATBench-Pro</h3><p>1,000 expert-audited trajectories, averaging 48.98 tool calls and 57.51k tokens each. The benchmark tests whether a guard can diagnose risks across a long interaction history. <a href="AgentDoG-2.0-figures.pdf#page=3">Table 1</a></p></article>
+    <article><h3>ManipulationArena</h3><p>888 validated cases built from 30 tasks. Trajectories average 24.12 agent turns and 23.35 tool calls across seven manipulation strategies and six channels. <a href="AgentDoG-2.0-figures.pdf#page=4">Table 2</a></p></article>
+  </div></section>
+  <section id="results" class="wrap block results"><h2>Results</h2><p class="lede">Selected results from the paper. Each value links to its source page.</p>
+    <div class="scorewrap"><table><thead><tr><th scope="col">Model or system</th><th scope="col">Benchmark</th><th scope="col">Metric</th><th scope="col">Result</th></tr></thead><tbody><tr><td>AgentDoG 2.0 2B</td><td>ATBench</td><td>Unsafe-class F1</td><td><a href="AgentDoG-2.0-figures.pdf#page=6">81.7%</a></td></tr><tr><td>AgentDoG 2.0 8B</td><td>ATBench-Pro</td><td>Unsafe-class F1</td><td><a href="AgentDoG-2.0-figures.pdf#page=6">71.8%</a></td></tr><tr><td>AgentDoG-Jev 4B-U</td><td>ATBench</td><td>Mean binary latency</td><td><a href="AgentDoG-2.0-figures.pdf#page=8">59.8 ms</a></td></tr><tr><td>AgentDoG-Step 4B</td><td>Three step-level benchmarks</td><td>Overall worst-class recall</td><td><a href="AgentDoG-2.0-figures.pdf#page=10">94.0%</a></td></tr><tr><td>SafeRSI V1 + AgentDoG-Step</td><td>ManipulationArena</td><td>Attack success rate</td><td><a href="AgentDoG-2.0-figures.pdf#page=11">21.40%</a></td></tr></tbody></table></div>
+    <p>SafeRSI applies recursive self-improvement (RSI) to the harness and the policy model. With AgentDoG-Step in round V1, it reduced ManipulationArena attack success from 65.84% to 21.40%. BFCL-v3 function-calling accuracy moved from 75.34% to 67.39%. <a href="AgentDoG-2.0-figures.pdf#page=11">Table 10</a></p>
+  </section>
+</main>
+<footer><div class="wrap foot"><span>AgentDoG 2.0 · Shanghai Artificial Intelligence Laboratory</span><div><a href="https://ai45lab.github.io/AgentDoG/v1_5/">AgentDoG 1.5</a><a href="media/MUSIC-LICENSE.md">Music credit</a></div></div></footer>
+<script>
+  const languageLink = document.querySelector('nav [hreflang]');
+  const languagePage = languageLink.getAttribute('href');
+  function updateLanguageLink() { languageLink.href = languagePage + location.hash; }
+  updateLanguageLink();
+  window.addEventListener('hashchange', updateLanguageLink);
+</script>
+</body></html>
