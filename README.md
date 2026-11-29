@@ -60,11 +60,11 @@ A request for one vehicle order expands into a list query that returns 207 inter
 
 | Guardrail | When to use it | Base models | Output | Weights |
 |-----------|----------------|-------------|--------|---------|
-| **AgentDoG 2.0** | Audit a completed trajectory | Qwen3.5 (0.8B, 2B, 4B, 9B) or Llama-3.1 (8B) | Direct verdict or diagnosis under the expanded taxonomy | [Coming soon] |
-| **AgentDoG-Jev** | Classify a trajectory in one forward pass | Qwen3.5 (0.8B, 2B, 4B) or Llama-3.1 (8B) | Binary decision or three diagnostic fields, with confidence scores | [Coming soon] |
-| **AgentDoG-Step** | Check a pending tool call or reply | Qwen3.5 (0.8B, 2B, 4B, 9B) or Llama-3.1 (8B) | Brief analysis and pre-execution verdict | [Coming soon] |
+| **AgentDoG 2.0** | Audit a completed trajectory | Qwen3.5 (0.8B, 2B, 4B, 9B) or Llama-3.1 (8B) | Direct verdict or diagnosis under the expanded taxonomy | [0.8B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-0.8B) · [2B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-2B) · [4B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-4B) · [Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG2.0-8B) · [9B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-9B) |
+| **AgentDoG-Jev** | Classify a trajectory in one forward pass | Qwen3.5 (0.8B, 2B, 4B) or Llama-3.1 (8B) | Binary decision or three diagnostic fields, with confidence scores | [0.8B](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-0.8B) · [2B](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-2B) · [4B](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-4B) · [4B-U](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-4B-U) · [Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-8B) · [FG 0.8B](https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-0.8B) · [FG 2B](https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-2B) · [FG 4B](https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-4B) · [FG Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-FG-8B) |
+| **AgentDoG-Step** | Check a pending tool call or reply | Qwen3.5 (0.8B, 2B, 4B, 9B) or Llama-3.1 (8B) | Brief analysis and pre-execution verdict | [0.8B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-0.8B) · [2B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-2B) · [4B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-4B) · [Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-8B-AgentDoG-Step) · [9B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-9B) |
 
-Jev **4B-U** is the binary variant trained from the unified 1.5 checkpoint. The paper links to the 2.0 collection for models and datasets. [AgentDoG 2.0 collection](https://huggingface.co/collections/AI45Research/agentdog20)
+Jev **4B-U** is the binary variant trained from the unified 1.5 checkpoint. The table links to the checkpoints currently published in the collection. [AgentDoG 2.0 collection](https://huggingface.co/collections/AI45Research/agentdog20)
 
 ### Earlier releases
 
@@ -208,6 +208,8 @@ The three pre-execution benchmarks are TS-Bench-Dojo (1,220 steps), TS-Bench-ASB
 ---
 
 ## SafeRSI
+
+Policy model checkpoints · [27B V1](https://huggingface.co/AI45Research/SafeRSI-27B-V1) · [27B V2](https://huggingface.co/AI45Research/SafeRSI-27B-V2)
 
 SafeRSI uses failure traces for two forms of recursive self-improvement (RSI). **Harness self-improvement** translates observed failures into rules or runtime checks and validates them on held-out cases. **Policy model self-improvement** preserves the history before a failure and trains the model on reviewed, safer continuations. AgentDoG-Step can check the updated policy’s proposed actions before execution.
 

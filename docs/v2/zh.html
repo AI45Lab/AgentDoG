@@ -14,7 +14,7 @@
 <main>
   <section class="hero wrap">
     <div><p class="affiliation">上海人工智能实验室</p><h1>AgentDoG <span>2.0</span></h1><p class="subtitle">面向长程智能体任务中新兴风险的高效对齐框架</p>
-      <div class="actions"><a class="button" href="AgentDoG-2.0-figures.pdf">查看论文图表</a><a href="https://github.com/AI45Lab/AgentDoG">GitHub</a></div>
+      <div class="actions"><a class="button" href="AgentDoG-2.0-figures.pdf">查看论文图表</a><a href="https://github.com/AI45Lab/AgentDoG">GitHub</a><a href="https://huggingface.co/collections/AI45Research/agentdog20">模型下载</a></div>
     </div>
     <div class="family" role="group" aria-label="护栏模型系列"><div class="model"><img src="media/audit.webp" alt="" width="160" height="120"><b>AgentDoG 2.0</b><small>完整轨迹审计</small></div><div class="model"><img src="media/jev.webp" alt="" width="160" height="120"><b>AgentDoG-Jev</b><small>单次前向判定</small></div><div class="model"><img src="media/step.webp" alt="" width="160" height="120"><b>AgentDoG-Step</b><small>执行前检查</small></div></div>
   </section>
@@ -44,6 +44,10 @@
             <div class="cliplinks"><a href="media/automotive-zh.mp4">打开 MP4</a><span aria-hidden="true">·</span><a href="index.html#automotive" lang="en">English video</a></div>
           </figcaption></figure></div>
   </div></section>
+  <section id="models" class="wrap block bench"><h2>模型下载</h2>
+    <p class="lede">已发布的 AgentDoG 2.0、Jev、Step 和 SafeRSI 模型检查点。</p>
+    <div class="grid"><article><h3>AgentDoG 2.0</h3><p><a href="https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-0.8B">0.8B</a> · <a href="https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-2B">2B</a> · <a href="https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-4B">4B</a> · <a href="https://huggingface.co/AI45Research/Llama-3.1-AgentDoG2.0-8B">Llama-3.1-8B</a> · <a href="https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-9B">9B</a></p></article><article><h3>AgentDoG-Jev</h3><p><a href="https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-0.8B">0.8B</a> · <a href="https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-2B">2B</a> · <a href="https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-4B">4B</a> · <a href="https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-4B-U">4B-U</a> · <a href="https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-8B">Llama-3.1-8B</a> · <a href="https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-0.8B">FG 0.8B</a> · <a href="https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-2B">FG 2B</a> · <a href="https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-4B">FG 4B</a> · <a href="https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-FG-8B">FG Llama-3.1-8B</a></p></article><article><h3>AgentDoG-Step</h3><p><a href="https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-0.8B">0.8B</a> · <a href="https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-2B">2B</a> · <a href="https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-4B">4B</a> · <a href="https://huggingface.co/AI45Research/Llama-3.1-8B-AgentDoG-Step">Llama-3.1-8B</a> · <a href="https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-9B">9B</a></p></article><article><h3>SafeRSI</h3><p><a href="https://huggingface.co/AI45Research/SafeRSI-27B-V1">27B V1</a> · <a href="https://huggingface.co/AI45Research/SafeRSI-27B-V2">27B V2</a></p></article></div>
+  </section>
   <section class="wrap block bench"><h2>评测基准</h2><div class="grid">
     <article><h3>ATBench-Pro</h3><p>1,000 条经专家复核的轨迹，平均每条有 48.98 次工具调用和 57.51k 个 token，用于评测护栏能否跨越长交互历史诊断风险。 <a href="AgentDoG-2.0-figures.pdf#page=3">表 1</a></p></article>
     <article><h3>ManipulationArena</h3><p>888 个经验证的案例来自 30 个基础任务，覆盖七种操纵策略和六种渠道。轨迹平均包含 24.12 轮智能体回复和 23.35 次工具调用。 <a href="AgentDoG-2.0-figures.pdf#page=4">表 2</a></p></article>

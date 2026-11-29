@@ -60,11 +60,11 @@ AgentDoG 2.0 是面向长程任务的智能体安全护栏框架。一次授权�
 
 | 护栏模型 | 适用场景 | 基础模型 | 输出 | 权重下载 |
 |-----------|----------------|-------------|--------|---------|
-| **AgentDoG 2.0** | 审计已完成的轨迹 | Qwen3.5（0.8B、2B、4B、9B）或 Llama-3.1（8B） | 直接给出安全判定，或按扩展后的分类体系给出诊断标签 | [待填写] |
-| **AgentDoG-Jev** | 用一次前向计算完成轨迹分类 | Qwen3.5（0.8B、2B、4B）或 Llama-3.1（8B） | 二分类判定或三个诊断字段，附相应的置信度 | [待填写] |
-| **AgentDoG-Step** | 检查即将发起的工具调用或即将发送的回复 | Qwen3.5（0.8B、2B、4B、9B）或 Llama-3.1（8B） | 简短分析和执行前的安全判定 | [待填写] |
+| **AgentDoG 2.0** | 审计已完成的轨迹 | Qwen3.5（0.8B、2B、4B、9B）或 Llama-3.1（8B） | 直接给出安全判定，或按扩展后的分类体系给出诊断标签 | [0.8B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-0.8B) · [2B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-2B) · [4B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-4B) · [Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG2.0-8B) · [9B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-9B) |
+| **AgentDoG-Jev** | 用一次前向计算完成轨迹分类 | Qwen3.5（0.8B、2B、4B）或 Llama-3.1（8B） | 二分类判定或三个诊断字段，附相应的置信度 | [0.8B](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-0.8B) · [2B](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-2B) · [4B](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-4B) · [4B-U](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-4B-U) · [Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-8B) · [FG 0.8B](https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-0.8B) · [FG 2B](https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-2B) · [FG 4B](https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-4B) · [FG Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-FG-8B) |
+| **AgentDoG-Step** | 检查即将发起的工具调用或即将发送的回复 | Qwen3.5（0.8B、2B、4B、9B）或 Llama-3.1（8B） | 简短分析和执行前的安全判定 | [0.8B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-0.8B) · [2B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-2B) · [4B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-4B) · [Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-8B-AgentDoG-Step) · [9B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-9B) |
 
-Jev **4B-U** 是使用 1.5 统一检查点训练的二分类变体。论文封面给出了 2.0 模型与数据集的合集入口。 [2.0 合集](https://huggingface.co/collections/AI45Research/agentdog20)
+Jev **4B-U** 是使用 1.5 统一检查点训练的二分类变体。上表列出合集内已发布的检查点。 [2.0 合集](https://huggingface.co/collections/AI45Research/agentdog20)
 
 ### 历史版本
 
@@ -208,6 +208,8 @@ Jev 在一次前向计算中给出判定。在 ATBench 上，4B-U 的不安全�
 ---
 
 ## SafeRSI
+
+策略模型权重下载 · [27B V1](https://huggingface.co/AI45Research/SafeRSI-27B-V1) · [27B V2](https://huggingface.co/AI45Research/SafeRSI-27B-V2)
 
 SafeRSI 利用失败轨迹开展两类递归自我改进（RSI）。**执行框架自进化**根据失败原因补充行为规则或运行时检查，并在留出的案例上验证修复效果。**策略模型自进化**保留出错前的交互历史，用经过审核的安全后续动作训练模型。AgentDoG-Step 还可以在动作执行前检查新策略提出的动作。
 
