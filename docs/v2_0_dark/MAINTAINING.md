@@ -29,9 +29,11 @@ Use the active sources selected by the supplied Overleaf `main.tex`. Main result
 | 109.0× Unified-4B speedup; rounded 0.060 s versus 6.52 s | `figures/jev-latency.pdf`, left panel |
 | Step inference and three-benchmark results | `sections/guard.tex`, lines 694–805 |
 | ManipulationArena: 7 strategies × 6 channels × 7 failure modes | `sections/agentdog_duet.tex`, lines 27–50 |
-| Harness and policy evolution; one completed policy SFT round | `sections/agentdog_scenario_validation.tex`, lines 17–76 |
+| SafeRSI: harness and policy evolution; one completed policy SFT round | `sections/agentdog_scenario_validation.tex`, lines 17–76 |
 
 Key scopes to preserve when editing:
+
+The SafeRSI section is the original `#evolution` section and corresponds to the manuscript's "Safe Agentic RSI with AgentDoG Against Goal Manipulation Attack" section. Keep the stable `#evolution` anchor while using SafeRSI in both the navigation and visible heading. Its title uses the shared `.section-head h2` styling.
 
 - Jev Unified-4B: **59.8 ms / 77.90% unsafe F1 on ATBench**; Jev Qwen3.5-4B: **58.9 ms / 87.64% unsafe F1 on R-Judge**.
 - Jev binary-decision speedups: **103.9–184.9×** versus corresponding 1.5 checkpoints; fine-grained diagnosis: **4.4–13.4×**, with a separate speed/accuracy trade-off.
