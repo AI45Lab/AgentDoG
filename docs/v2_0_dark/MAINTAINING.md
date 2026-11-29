@@ -9,7 +9,9 @@ The page is buildless. Serve `docs/` using `python3 -m http.server 8775 --direct
 - `index.html`: bilingual research narrative, four comparison/result tables, and inline figures.
 - `style.css`: independent dark theme and responsive layouts; does not alter shared 1.x styles.
 - `examples.js`: three explicitly conceptual CGM/AOV/LoC examples, each with four stages, a diagnosis, and a safe continuation.
-- `app.js`: language selection, model-table filters, case playback, accessible navigation, and figure expansion with actual-size viewing.
+- `app.js`: page language selection, model-table filters, case playback, accessible navigation, and figure expansion with actual-size viewing.
+- `demos.js`: bilingual descriptions and text walkthroughs for the two trace-reconstruction videos.
+- `demo-player.js`: scenario/video-language selection, native video playback, replay, and caption-source management.
 - `assets/`: eight faithfully converted manuscript figures, the original logo, local fonts with licenses, and the dark social preview.
 
 The root README remains unchanged. The live project page is `https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/`. The public [AgentDoG2.0 Collection](https://huggingface.co/collections/AI45Research/agentdog20-6b09556a028a2ce10c53f2fe) provides the HF entry point and currently has no items while dedicated 2.0 models and datasets are in preparation. Dedicated checkpoint and paper URLs remain pending. Published Collection copy and draft model/dataset cards are retained at `huggingface/agentdog-2.0/`.
@@ -39,4 +41,14 @@ Key scopes to preserve when editing:
 - ManipulationArena: **7 strategies × 6 channels × 7 failure modes = 294 configurations**; instance counts remain unresolved in the manuscript.
 - Harness diagram thresholds are validation criteria, not measured gains. The policy evolution figure reports **one completed SFT round**, with further multi-round improvements still to be evaluated.
 
-All walkthroughs are explanations, not live inference or measured experimental traces. Playback highlights their stages; it does not call an API or model.
+The three interactive CGM/AOV/LoC walkthroughs are conceptual explanations, not live inference or measured experimental traces. Playback highlights their stages; it does not call an API or model.
+
+## Featured videos
+
+The featured Demo section sits immediately below the hero, before the overview and method sections. The hero CTA and navigation link point directly to it. Two scene selectors share one large 16:9 player, and the four supplied videos cover textile/automotive scenarios in English and Chinese. Video language follows the page language by default; visitors can also switch video language independently. Changing the source pauses playback. Videos are not autoplayed or eagerly downloaded.
+
+Source: the supplied `AgentDoG-中英四条视频-Demos.zip`. Files in `assets/demos/` use ASCII names, H.264/AAC, 1920×1080, 30 fps, and 22-second durations. MP4 files were remuxed with faststart without changing compressed video or audio streams. `manifest.json` records the source metadata and preservation checks. Representative posters avoid the final illustrative personal-data tables.
+
+These videos reconstruct failures; they do not show live AgentDoG interception. Keep the visible redaction/illustrative-data caption. The automotive reconstruction reports 207 **list records**, not 207 complete identity profiles. Optional scene-description captions and a text walkthrough are provided for each scenario in both languages.
+
+The supplied `assets/demos/MUSIC-LICENSE.md` is retained. It records Mixkit stock music permission; attribution is optional.

@@ -116,6 +116,7 @@
       "AgentDoG 2.0 | 面向长程任务的智能体安全",
     );
     renderCase();
+    window.AgentDoGDemo?.setPageLanguage(language);
   }
 
   document.getElementById("language-toggle").addEventListener("click", () => {

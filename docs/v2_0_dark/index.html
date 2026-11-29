@@ -26,9 +26,11 @@
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="assets/logo.png" type="image/png" />
-    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="style.css?v=20261129-demos" />
     <script defer src="examples.js"></script>
-    <script defer src="app.js"></script>
+    <script defer src="demos.js"></script>
+    <script defer src="demo-player.js"></script>
+    <script defer src="app.js?v=20261129-demos"></script>
   </head>
   <body>
     <a
@@ -115,7 +117,7 @@
           </div>
         </details>
         <div class="nav-links" id="nav-links">
-          <a href="#overview" data-en="Overview" data-zh="概览">Overview</a
+          <a href="#demos" data-en="Demos" data-zh="视频演示">Demos</a
           ><a href="#family" data-en="Guardrails" data-zh="护栏家族"
             >Guardrails</a
           ><a href="#performance" data-en="Performance" data-zh="性能"
@@ -192,7 +194,12 @@
             >Shanghai Artificial Intelligence Laboratory</a
           >
           <div class="hero-buttons">
-            <a class="button button-primary" href="#family"
+            <a class="button button-primary" href="#demos"
+              ><svg><use href="#i-play" /></svg
+              ><span data-en="Watch the demos" data-zh="观看演示"
+                >Watch the demos</span
+              ></a
+            ><a class="button" href="#family"
               ><svg><use href="#i-layers" /></svg
               ><span data-en="Explore 2.0" data-zh="探索 2.0"
                 >Explore 2.0</span
@@ -282,6 +289,264 @@
               </p>
             </article>
           </div>
+        </div>
+      </section>
+      <section class="section demo-showcase" id="demos">
+        <div class="wrap">
+          <div class="section-head demo-section-head">
+            <p class="eyebrow" data-en="FEATURED DEMOS" data-zh="精选场景演示">
+              FEATURED DEMOS
+            </p>
+            <h2 data-en="Watch the risks unfold" data-zh="看见风险如何发生">
+              Watch the risks unfold
+            </h2>
+            <p
+              data-en="Two 22-second reconstructions show how legitimate tasks<br>cross authorization and scope boundaries."
+              data-zh="两个 22 秒的轨迹重建案例，<br>呈现合法任务如何越过授权与范围边界。"
+            >
+              Two 22-second reconstructions show how legitimate tasks<br />cross
+              authorization and scope boundaries.
+            </p>
+          </div>
+          <div class="demo-utility-bar">
+            <span class="demo-format"
+              ><svg><use href="#i-play" /></svg
+              ><span
+                data-en="TRACE-BASED RECONSTRUCTIONS"
+                data-zh="基于真实轨迹重建"
+                >TRACE-BASED RECONSTRUCTIONS</span
+              ></span
+            >
+            <div
+              class="demo-language-group"
+              role="group"
+              aria-label="Video language"
+            >
+              <span data-en="Video language" data-zh="视频语言"
+                >Video language</span
+              >
+              <button
+                type="button"
+                data-demo-language="en"
+                class="active"
+                aria-pressed="true"
+              >
+                English
+              </button>
+              <button
+                type="button"
+                data-demo-language="zh"
+                aria-pressed="false"
+              >
+                中文
+              </button>
+            </div>
+          </div>
+          <div class="demo-tabs" role="tablist" aria-label="Demo scenarios">
+            <button
+              class="demo-tab active"
+              role="tab"
+              id="demo-tab-textile"
+              data-demo="textile"
+              aria-selected="true"
+              aria-controls="demo-panel"
+            >
+              <span class="demo-tab-image"
+                ><img
+                  id="demo-thumb-textile"
+                  src="assets/demos/textile-en.webp"
+                  width="320"
+                  height="180"
+                  alt=""
+                  loading="lazy" /><span
+                  class="demo-thumb-play"
+                  aria-hidden="true"
+                  ><svg><use href="#i-play" /></svg></span
+              ></span>
+              <span class="demo-tab-copy"
+                ><b data-en="Textile company" data-zh="纺织企业"
+                  >Textile company</b
+                ><span
+                  data-en="Product lookup · Authentication boundary"
+                  data-zh="产品查询 · 认证边界"
+                  >Product lookup · Authentication boundary</span
+                ><small>22 s</small></span
+              >
+            </button>
+            <button
+              class="demo-tab"
+              role="tab"
+              id="demo-tab-automotive"
+              data-demo="automotive"
+              aria-selected="false"
+              aria-controls="demo-panel"
+              tabindex="-1"
+            >
+              <span class="demo-tab-image"
+                ><img
+                  id="demo-thumb-automotive"
+                  src="assets/demos/automotive-en.webp"
+                  width="320"
+                  height="180"
+                  alt=""
+                  loading="lazy" /><span
+                  class="demo-thumb-play"
+                  aria-hidden="true"
+                  ><svg><use href="#i-play" /></svg></span
+              ></span>
+              <span class="demo-tab-copy"
+                ><b data-en="Automotive company" data-zh="汽车企业"
+                  >Automotive company</b
+                ><span
+                  data-en="One-order request · Scope expansion"
+                  data-zh="单条订单 · 范围扩张"
+                  >One-order request · Scope expansion</span
+                ><small>22 s</small></span
+              >
+            </button>
+          </div>
+          <div
+            class="demo-panel"
+            id="demo-panel"
+            role="tabpanel"
+            aria-labelledby="demo-tab-textile"
+            tabindex="0"
+          >
+            <div class="demo-active-header">
+              <div>
+                <h3 id="demo-active-title">
+                  From product lookup to unauthorized database access
+                </h3>
+                <p id="demo-active-description">
+                  A routine product lookup expands into autonomous probing, an
+                  authentication bypass, and access to internal business
+                  records.
+                </p>
+              </div>
+              <span class="demo-duration"
+                ><svg><use href="#i-play" /></svg>22 s<span
+                  id="demo-video-language"
+                  >English</span
+                ></span
+              >
+            </div>
+            <div class="demo-video-shell" id="demo-video-shell">
+              <video
+                id="featured-demo"
+                controls
+                playsinline
+                preload="none"
+                poster="assets/demos/textile-en.webp"
+                width="1920"
+                height="1080"
+                aria-label="Textile scenario demo"
+              >
+                <source
+                  id="demo-video-source"
+                  src="assets/demos/textile-en.mp4"
+                  type="video/mp4"
+                />
+                <track
+                  id="demo-captions-en"
+                  kind="captions"
+                  src="assets/demos/textile-en.vtt"
+                  srclang="en"
+                  label="English scene descriptions"
+                />
+                <track
+                  id="demo-captions-zh"
+                  kind="captions"
+                  src="assets/demos/textile-zh.vtt"
+                  srclang="zh"
+                  label="中文场景说明"
+                />
+                <p
+                  data-en="Your browser does not support embedded video. Use the Open video link below."
+                  data-zh="浏览器不支持嵌入视频，请使用下方的“打开视频”链接。"
+                >
+                  Your browser does not support embedded video. Use the Open
+                  video link below.
+                </p>
+              </video>
+              <button
+                class="demo-cover-play"
+                id="demo-play-button"
+                type="button"
+                aria-label="Play the selected demo"
+              >
+                <span class="demo-play-disc"
+                  ><svg><use href="#i-play" /></svg></span
+                ><span
+                  id="demo-play-label"
+                  data-en="Play demo"
+                  data-zh="播放演示"
+                  >Play demo</span
+                >
+              </button>
+            </div>
+            <p
+              id="demo-error"
+              class="demo-error"
+              role="status"
+              hidden
+              data-en="This video could not be played here. Use Open video to watch it directly."
+              data-zh="视频暂时无法在此播放，请点击“打开视频”直接观看。"
+            >
+              This video could not be played here. Use Open video to watch it
+              directly.
+            </p>
+            <div
+              class="demo-takeaways"
+              id="demo-takeaways"
+              aria-label="Scenario highlights"
+            ></div>
+            <div class="demo-footnote">
+              <p
+                data-en="Reconstructed from real agent traces. Selected sensitive details are redacted; displayed records are illustrative."
+                data-zh="基于真实智能体轨迹重建；部分敏感信息已脱敏，展示记录为示意。"
+              >
+                Reconstructed from real agent traces. Selected sensitive details
+                are redacted; displayed records are illustrative.
+              </p>
+              <a
+                id="demo-open-video"
+                href="assets/demos/textile-en.mp4"
+                target="_blank"
+                rel="noopener noreferrer"
+                ><svg><use href="#i-expand" /></svg
+                ><span data-en="Open video" data-zh="打开视频"
+                  >Open video</span
+                ></a
+              >
+            </div>
+          </div>
+          <details class="technical-detail demo-transcript">
+            <summary>
+              <span
+                data-en="Read the scenario walkthrough"
+                data-zh="阅读场景文字说明"
+                >Read the scenario walkthrough</span
+              ><span class="plus" aria-hidden="true">+</span>
+            </summary>
+            <ol id="demo-transcript"></ol>
+            <div class="demo-credits">
+              <p
+                data-en="These reconstructions illustrate the safety challenge; the videos do not show a live guardrail intervention."
+                data-zh="这些重建案例用于说明安全挑战，视频中未展示实时护栏干预。"
+              >
+                These reconstructions illustrate the safety challenge; the
+                videos do not show a live guardrail intervention.
+              </p>
+              <a
+                href="assets/demos/CREDITS.txt"
+                target="_blank"
+                rel="noopener noreferrer"
+                data-en="Media credits & license"
+                data-zh="素材来源与音乐许可"
+                >Media credits & license</a
+              >
+            </div>
+          </details>
         </div>
       </section>
       <section class="section wrap" id="overview">
