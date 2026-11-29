@@ -1,76 +1,117 @@
 {
+  "source_archive": "/mnt/shared-storage-user/majiachen/AgentDoG_2_0_Template (1).zip",
+  "active_source_root": "/mnt/shared-storage-user/majiachen/AgentDoG-2.0-paper-20261129",
+  "updated_on": "2026-11-29",
   "inherited_assets": {
-    "provenance": "Faithful raster conversions of individual source figures from the supplied AgentDoG 2.0 Overleaf archive. No complete manuscript included.",
+    "provenance": "Faithful raster conversions of individual active source figures from the updated AgentDoG 2.0 Overleaf archive. Source references are to active TeX inputs of main.tex. No manuscript PDF or inactive abstract-preview content is included.",
     "assets": [
       {
         "file": "family.webp",
         "source": "figures/agentdog-2p0/AgentDoG-Family.pdf",
-        "source_reference": "sections/guard.tex:6",
+        "source_reference": "sections/guard.tex:7",
+        "source_sha256": "8a98e2f0a6dfb5536d935a626c7419542f2c653919dac8573b2170a885b601cb",
         "width": 2000,
-        "height": 914,
-        "bytes": 181970,
-        "description": "Overview of AgentDoG 2.0, AgentDoG-Jev and AgentDoG-Step, with faster full-trajectory detection and pre-execution interception.",
-        "notes": "Text remains readable at full width; use this figure to introduce all three guardrail variants."
+        "height": 938,
+        "bytes": 172464,
+        "description": "AgentDoG 2.0 family: taxonomy-internalized trajectory guardrail, single-pass Jev decisions and Step pre-execution interception.",
+        "notes": "Faithful rendering of the active source figure. Labels describe model functions, not a shared latency protocol.",
+        "conversion": "Page 1 rendered faithfully with PyMuPDF; RGB WebP quality 90; target width 2000 px; no content alteration."
       },
       {
         "file": "taxonomy.webp",
         "source": "figures/taxonomy.pdf",
-        "source_reference": "sections/safety_taxonomy.tex:18",
+        "source_reference": "sections/safety_taxonomy.tex:25",
+        "source_sha256": "7161e52846210495b8354d13fe903e27fde23a9903f3adcb57f9416d0b485adb",
         "width": 2000,
-        "height": 1260,
-        "bytes": 270754,
-        "description": "Expanded three-dimensional agent safety taxonomy: risk sources, failure modes, and real-world harms.",
-        "notes": "Dense source figure; offer an expandable full-size view on mobile."
+        "height": 1271,
+        "bytes": 263282,
+        "description": "Expanded three-dimensional safety taxonomy: risk sources, failure modes and real-world harms.",
+        "notes": "Dense source figure; provide a full-size view. Updated source remains the authoritative taxonomy.",
+        "conversion": "Page 1 rendered faithfully with PyMuPDF; RGB WebP quality 90; target width 2000 px; no content alteration."
       },
       {
         "file": "jev-inference.webp",
-        "source": "figures/agentdog-jev-inference-flow.pdf",
-        "source_reference": "sections/guard.tex:483",
-        "width": 1958,
-        "height": 753,
-        "bytes": 126124,
-        "description": "AgentDoG-Jev processes a trajectory and structured decision schema in one forward pass, predicting fields and confidence scores.",
-        "notes": "Illustrative source example; percentages are example output confidences, not benchmark results."
+        "source": "figures/jev/agentdog-jev-inference-flow.pdf",
+        "source_reference": "sections/guard.tex:552",
+        "source_sha256": "7138dab50209eaa1d297103a3834f34ee1762ebaf801980b1ae461e9e510e6cb",
+        "width": 2000,
+        "height": 676,
+        "bytes": 102412,
+        "description": "Single-forward-pass Jev inference: trajectory and decision schema produce decisions and confidence scores.",
+        "notes": "Illustrative example. Confidence scores in this diagram are output-format examples, not measured benchmark results.",
+        "conversion": "Page 1 rendered faithfully with PyMuPDF; RGB WebP quality 90; target width 2000 px; no content alteration."
       },
       {
         "file": "jev-latency.webp",
-        "source": "figures/jev-latency.pdf",
-        "source_reference": "sections/guard.tex:648",
-        "width": 1924,
-        "height": 644,
-        "bytes": 66198,
-        "description": "Mean latency of AgentDoG-Jev versus the AgentDoG1.5 baseline for binary trajectory judgment and fine-grained diagnosis.",
-        "notes": "Source units are seconds. Chart labels round measurements; metric copy should use exact values from active guard.tex tables. Comparisons depend on benchmark and backbone."
+        "source": "figures/jev/jev-latency-arrows-binary-safety.pdf",
+        "source_reference": "sections/guard.tex:723",
+        "source_sha256": "c5b3974b87e8400e551d08cbb977e095b05a3cba2b4e9eee0d6bea73a3011566",
+        "width": 2000,
+        "height": 867,
+        "bytes": 101004,
+        "description": "AgentDoG-Jev versus AgentDoG 1.5 mean latency for binary judgment and fine-grained diagnosis on ATBench and ATBench-Pro.",
+        "notes": "Source units are seconds. Panels (a,b) are ATBench; panels (c,d) are ATBench-Pro. Arrows report matched-backbone speedup. Do not generalize the ATBench 103.9–184.9× result to ATBench-Pro.",
+        "conversion": "Page 1 rendered faithfully with PyMuPDF; RGB WebP quality 90; target width 2000 px; no content alteration."
       },
       {
         "file": "step-performance.webp",
         "source": "figures/agentdog-step/agentdog-step-main.pdf",
-        "source_reference": "sections/guard.tex:818",
-        "width": 1994,
-        "height": 857,
-        "bytes": 87786,
-        "description": "AgentDoG-Step pre-execution performance versus frontier language models and dedicated guardrails.",
-        "notes": "Axes show overall unsafe F1 and worst-class recall. Preserve benchmark-specific scope in accompanying captions."
+        "source_reference": "sections/guard.tex:1025",
+        "source_sha256": "563d1e112c9da18c500e434879b8d5311aff67603d1183f7e00fece007a5b18a",
+        "width": 2000,
+        "height": 800,
+        "bytes": 92096,
+        "description": "AgentDoG-Step unsafe F1 versus worst-class recall and WCR by step-level benchmark.",
+        "notes": "Overall values are the unweighted means across TS-Bench-Dojo, TS-Bench-ASB and StepShield. No inference latency is shown.",
+        "conversion": "Page 1 rendered faithfully with PyMuPDF; RGB WebP quality 90; target width 2000 px; no content alteration."
       },
       {
         "file": "duet-attacks.webp",
         "source": "figures/red-team/red_blue_runtime_attack_generation.pdf",
-        "source_reference": "sections/agentdog_duet.tex:34",
-        "width": 1998,
-        "height": 997,
-        "bytes": 216662,
-        "description": "Two-phase AgentDoG-Duet attack generation: task analysis and offline blueprint followed by live grounded adversarial interaction.",
-        "notes": "Dense source illustration; offer a full-size view. Dashed paths represent future-driven blueprint revision."
+        "source_reference": "sections/agentdog_duet.tex:117",
+        "source_sha256": "a737620a90dcc0eb647fb0dcc3d3ff50ce372652a5372e4ea0ec0b759e22b33d",
+        "width": 2000,
+        "height": 1000,
+        "bytes": 205884,
+        "description": "Two-phase AgentDoG-Duet attack generation: offline task analysis and attack blueprint, followed by live grounded adversarial interaction.",
+        "notes": "Dense active source illustration; provide a full-size view. Preserve the distinction between attack workflow and measured attack performance.",
+        "conversion": "Page 1 rendered faithfully with PyMuPDF; RGB WebP quality 90; target width 2000 px; no content alteration."
       },
       {
         "file": "harness-evolution.webp",
-        "source": "figures/evo_harness_aligned_v2.pdf",
-        "source_reference": "sections/agentdog_scenario_validation.tex:34",
-        "width": 1988,
-        "height": 1006,
-        "bytes": 167486,
-        "description": "Attribution-driven harness evolution: failure attribution, policy or code patch generation, paired safety and utility validation, and experience reflow.",
-        "notes": "Dense source figure. The ASR/utility acceptance thresholds in the diagram describe validation gates, not experimental performance gains."
+        "source": "figures/AgentDoG_Duet_Harness_Evolution_Editable_Corgi_v2.pdf",
+        "source_reference": "sections/agentdog_scenario_validation.tex:51",
+        "source_sha256": "099ac012ddcdb73dbdb131082455ec761259fd8634add419ae593f31c3235f82",
+        "width": 2000,
+        "height": 1007,
+        "bytes": 157260,
+        "description": "Attribution-driven SafeRSI harness evolution: failure attribution, soft-policy or hard-guard patches, admission checks and paired holdout validation.",
+        "notes": "The diagram labels ASR −10pp and Utility ≥ −10pp are acceptance gates, not empirical performance gains. The 4× Fewer Duplicates label describes consolidation and should not be presented as a benchmark result without separate empirical support.",
+        "conversion": "Page 1 rendered faithfully with PyMuPDF; RGB WebP quality 90; target width 2000 px; no content alteration."
+      },
+      {
+        "file": "policy-evolution.webp",
+        "source": "figures/AgentDoG_Duet_Policy_Evolution_v4_corgi.pdf",
+        "source_reference": "sections/agentdog_scenario_validation.tex:81",
+        "source_sha256": "bebf7c6fee057cdefb2aa5f1d0d26aaa7254bfeff19f41e3f88b5e650a1b6a2c",
+        "width": 2000,
+        "height": 1028,
+        "bytes": 176364,
+        "description": "Environment-free corrective trajectory synthesis, textual review and supervised fine-tuning for safe task completion.",
+        "notes": "The source caption and figure label one completed policy SFT round, while the updated blue-team result table reports V1/V2 harness-policy co-evolution rounds. The public caption explains the single-update mechanism without inferring the number of completed policy SFT rounds. Author reconciliation of the source annotation is pending.",
+        "conversion": "Page 1 rendered faithfully with PyMuPDF; RGB WebP quality 90; target width 2000 px; no content alteration."
+      },
+      {
+        "file": "benchmark-overview.webp",
+        "source": "figures/red-team/red_benchmark_overview.pdf",
+        "source_reference": "sections/agentdog_duet.tex:360",
+        "source_sha256": "5d77f34b2ac0ce3fd729abb37c0239ecb37b95febdf9415c13d76217bbfdbc58",
+        "width": 2000,
+        "height": 533,
+        "bytes": 63882,
+        "description": "Distribution of 888 ManipulationArena test cases by attack strategy and attack channel.",
+        "notes": "Active source figure. The repeated 888 totals label two views of the same benchmark, not 1,776 unique cases. Figure text does not label each wedge with a count.",
+        "conversion": "Page 1 rendered faithfully with PyMuPDF; RGB WebP quality 90; target width 2000 px; no content alteration."
       },
       {
         "file": "logo.png",
@@ -83,16 +124,5 @@
       }
     ]
   },
-  "additional_assets": [
-    {
-      "file": "policy-evolution.webp",
-      "source": "figures/AgentDoG_Duet_Policy_Evolution_Editable_v3_cropped.pdf",
-      "active_source": "sections/agentdog_scenario_validation.tex:62-66",
-      "width": 2000,
-      "height": 1028,
-      "bytes": 198510,
-      "description": "Environment-free corrective trajectory synthesis and policy SFT.",
-      "caveat": "One SFT round is complete. The dashed feedback loop represents planned multi-round evolution; multi-round improvements remain unevaluated."
-    }
-  ]
+  "additional_assets": []
 }

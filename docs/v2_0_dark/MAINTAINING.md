@@ -1,49 +1,40 @@
 # AgentDoG 2.0 — dark edition
 
-This project page follows the original AgentDoG 1.5 visual system: nearly black surfaces, cyan/violet gradients, a centered brand hero, glass navigation, and research figures presented inline.
+This buildless project page follows the original AgentDoG 1.5 dark visual system. Serve `docs/` with `python3 -m http.server 8775 --directory docs` and open `/v2_0_dark/`.
 
-The page is buildless. Serve `docs/` using `python3 -m http.server 8775 --directory docs` from the repository root, then open `http://localhost:8775/v2_0_dark/`.
+The root README remains unchanged. Live page: https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/. The public [AgentDoG2.0 Collection](https://huggingface.co/collections/AI45Research/agentdog20-6b09556a028a2ce10c53f2fe) remains the HF entry point while dedicated 2.0 models and datasets are in preparation. Do not add checkpoint links until those resources exist.
 
-## Files
+## Source and result scope
 
-- `index.html`: bilingual research narrative, four comparison/result tables, and inline figures.
-- `style.css`: independent dark theme and responsive layouts; does not alter shared 1.x styles.
-- `examples.js`: three explicitly conceptual CGM/AOV/LoC examples, each with four stages, a diagnosis, and a safe continuation.
-- `app.js`: page language selection, model-table filters, case playback, accessible navigation, and figure expansion with actual-size viewing.
-- `demos.js`: bilingual descriptions and text walkthroughs for the two trace-reconstruction videos.
-- `demo-player.js`: scenario/video-language selection, native video playback, replay, and caption-source management.
-- `assets/`: eight faithfully converted manuscript figures, the original logo, local fonts with licenses, and the dark social preview.
+Updated against `AgentDoG_2_0_Template (1).zip` on 2026-11-29. Use active LaTeX inputs selected by `main.tex`; the bundled compiled `main.pdf` predates these changes. Guard results come from `sections/guard.tex`, not the commented standalone Jev/Step drafts. Figure origins and SHA256 hashes are in `assets/manifest.json`.
 
-The root README remains unchanged. The live project page is `https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/`. The public [AgentDoG2.0 Collection](https://huggingface.co/collections/AI45Research/agentdog20-6b09556a028a2ce10c53f2fe) provides the HF entry point and currently has no items while dedicated 2.0 models and datasets are in preparation. Dedicated checkpoint and paper URLs remain pending. Published Collection copy and draft model/dataset cards are retained at `huggingface/agentdog-2.0/`.
-
-## Content and provenance
-
-Use the active sources selected by the supplied Overleaf `main.tex`. Main results are in `sections/guard.tex`, not the older standalone Jev/Step section drafts. Individual figure provenance is recorded in `assets/manifest.json`.
-
-| Content | Active manuscript source |
+| Page content | Active manuscript source |
 | --- | --- |
-| Taxonomy: 18 risk sources, 21 failure modes, 11 harms; CGM/AOV/LoC; ATBench-Pro | `sections/safety_taxonomy.tex`, lines 11–80 |
-| Base 2.0 structured guard | `sections/guard.tex`, lines 198–244 |
-| Jev single-pass inference | `sections/guard.tex`, lines 473–522 |
-| Jev 59.8 ms and 77.90% unsafe F1 on ATBench; binary and fine-grained latency ranges | `sections/guard.tex`, lines 664–688 |
-| 109.0× Unified-4B speedup; rounded 0.060 s versus 6.52 s | `figures/jev-latency.pdf`, left panel |
-| Step inference and three-benchmark results | `sections/guard.tex`, lines 694–805 |
-| ManipulationArena: 7 strategies × 6 channels × 7 failure modes | `sections/agentdog_duet.tex`, lines 27–50 |
-| SafeRSI: harness and policy evolution; one completed policy SFT round | `sections/agentdog_scenario_validation.tex`, lines 17–76 |
+| Taxonomy; ATBench-Pro comparison table | `sections/safety_taxonomy.tex`, table `tab:atbench-pro-comparison` |
+| Base 2.0 binary and fine-grained results | `sections/guard.tex`, tables `tab:agentdog2-binary` and `tab:agentdog2-fine` |
+| Jev binary/fine-grained results and latency | `sections/guard.tex`, tables `tab:jev-coarse-performance`, `tab:jev-fine-performance` and accompanying prose |
+| Step three-benchmark results | `sections/guard.tex`, table `tab:agentdog-step-main` |
+| ManipulationArena comparison and 42 configurations | `sections/agentdog_duet.tex`, table `tab:red-benchmark-comparison` |
+| Attack strategy/channel distributions and 30-task pool | `sections/appendix.tex`, benchmark appendix |
+| SafeRSI results, mechanisms and strategy diagnostics | `sections/agentdog_scenario_validation.tex`, tables `tab:blueteam-main`, `tab:redteam-main`, `tab:patch-class` |
 
-Key scopes to preserve when editing:
+Preserve these distinctions:
 
-The SafeRSI section is the original `#evolution` section and corresponds to the manuscript's "Safe Agentic RSI with AgentDoG Against Goal Manipulation Attack" section. Keep the stable `#evolution` anchor while using SafeRSI in both the navigation and visible heading. Its title uses the shared `.section-head h2` styling.
+- ATBench-Pro: **1,000 cases, 48.98 mean tool calls, 57.51k mean tokens**. These are manuscript-reported statistics; do not describe the snapshot as a finalized human-gold release. HINTBench has 596 cases, but its dagger-marked means use 566 public test trajectories.
+- ManipulationArena: **888 reusable attack plans**, **7 strategies × 6 channels = 42 configurations**, **30 tasks**, means **24.12 agent response turns / 23.35 tool-call steps**. Failure modes annotate observed outcomes; they are not a third configuration axis. Plans adapt at evaluation time, so they are not immutable identical traces. Missing comparison entries are unavailable, never zero.
+- Base AgentDoG 2.0: **81.7% ATBench unsafe F1 (2B)**; **41.9% ATBench-Pro fine-grained mean accuracy (4B)**. Fine-grained means average risk-source, failure-mode and real-world-harm accuracies. Maximum **18.6×** matched-1.5-U speedup is on R-Judge.
+- Jev: **59.8 ms / 77.90% unsafe F1 on ATBench (4B-U)**; **1.465 s / 68.94% unsafe F1 on ATBench-Pro (4B)**. ATBench binary speedups are **103.9–184.9×**. Fine-grained speedups are **4.4–13.4× on ATBench**, **1.64–8.88× on ATBench-Pro**. The approximately 6.52 s baseline is inferred from the reported rounded **109.0×** ratio, not a new exact measurement. These are decision latencies, not end-to-end agent runtime.
+- Step 4B: **94.7% mean accuracy, 87.5% mean unsafe F1, 94.0% mean worst-class recall**, unweighted over TS-Bench-Dojo, TS-Bench-ASB and StepShield. WCR is the lower of safe/unsafe recall per benchmark, averaged afterwards. This does not imply highest accuracy among all reference models.
+- Taxonomy remains **18 risk sources / 21 failure modes / 11 harms**. Do not numerically contrast it with conflicting 1.5 counts.
+- SafeRSI retains stable anchor **#evolution**, its shared heading style and visible SafeRSI brand. V1/V2 denote reported harness–policy evolution rounds. AgentDoG-Step is a distinct runtime-guard configuration, not a policy suffix.
+- **V1 + Step**: ManipulationArena ASR **65.84% → 21.40%**, a **44.44 percentage-point / 67.50% relative** decrease against DSH + Qwen3.8-27B. BFCL-v3 accuracy is **67.39%**, against baseline **75.34% (−7.95pp)**. Do not claim utility is unchanged.
+- **V2 + Step**: AgentLAB ASR **21.07%**, AutoControl-Arena **3.69%**, ManipulationArena **24.21%**, BFCL-v3 **64.92%**. V2 is not uniformly better than V1. Only compare named rows with matching evaluation scope.
+- The SafeRSI main table reproduces all seven active blue-team rows. The expandable red-team diagnostic table reproduces all six active rows; its average is the arithmetic mean across seven strategies. Claude/Codex aggregates differ between these source tables, and the manuscript does not resolve the difference. Keep both source scopes separate; do not derive cross-table gains.
+- The policy diagram and its source caption still label one completed SFT round, while the result table reports V1/V2 co-evolution rounds. The public caption explains the update mechanism without inferring two policy SFT rounds. This source inconsistency needs author reconciliation. Harness diagram ASR/utility thresholds are admission gates, not measured gains.
 
-- Jev Unified-4B: **59.8 ms / 77.90% unsafe F1 on ATBench**; Jev Qwen3.5-4B: **58.9 ms / 87.64% unsafe F1 on R-Judge**.
-- Jev binary-decision speedups: **103.9–184.9×** versus corresponding 1.5 checkpoints; fine-grained diagnosis: **4.4–13.4×**, with a separate speed/accuracy trade-off.
-- The **109.0×** Unified-4B latency comparison comes from the manuscript figure, which rounds 59.8 ms to 0.060 s and uses a 6.52 s baseline.
-- Step 4B: **94.7% mean accuracy, 87.5% mean unsafe F1, 94.0% mean worst-class recall**, unweighted across TS-Bench-Dojo, TS-Bench-ASB, and StepShield. Worst-class recall is the minimum of safe/unsafe recall per benchmark, averaged afterwards.
-- Current taxonomy: **18 risk sources / 21 failure modes / 11 harms**. Avoid a numerical comparison to the 1.5 taxonomy, since older webpage and manuscript counts disagree.
-- ManipulationArena: **7 strategies × 6 channels × 7 failure modes = 294 configurations**; instance counts remain unresolved in the manuscript.
-- Harness diagram thresholds are validation criteria, not measured gains. The policy evolution figure reports **one completed SFT round**, with further multi-round improvements still to be evaluated.
+## Files and interactions
 
-The three interactive CGM/AOV/LoC walkthroughs are conceptual explanations, not live inference or measured experimental traces. Playback highlights their stages; it does not call an API or model.
+`index.html` holds bilingual static content and numeric tables. `style.css` contains responsive dark styling. `app.js` controls language, Step-table filtering, conceptual examples, navigation and figure expansion. `examples.js` defines conceptual CGM/AOV/LoC walkthroughs, not measured traces or live model calls. `demos.js` and `demo-player.js` supply video descriptions, captions and source switching. Converted figures are faithful to the active PDFs, including their light canvases; the surrounding page stays dark.
 
 ## Featured videos
 

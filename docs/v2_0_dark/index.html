@@ -26,7 +26,7 @@
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="assets/logo.png" type="image/png" />
-    <link rel="stylesheet" href="style.css?v=20261129-demos" />
+    <link rel="stylesheet" href="style.css?v=20261129-results" />
     <script defer src="examples.js"></script>
     <script defer src="demos.js"></script>
     <script defer src="demo-player.js"></script>
@@ -248,9 +248,9 @@
             <article>
               <span
                 class="stat-context"
-                data-en="JEV · BINARY JUDGMENT"
-                data-zh="JEV · 二元判断"
-                >JEV · BINARY JUDGMENT</span
+                data-en="JEV · ATBENCH BINARY JUDGMENT"
+                data-zh="JEV · ATBENCH 二元判断"
+                >JEV · ATBENCH BINARY JUDGMENT</span
               >
               <div class="stat-value">
                 <small data-en="up to" data-zh="最高">up to</small>184.9<span
@@ -675,9 +675,9 @@
               <img
                 src="assets/family.webp"
                 alt="Original architecture of AgentDoG 2.0, AgentDoG-Jev, and AgentDoG-Step"
-                width="2000"
-                height="914"
-                loading="lazy"
+
+
+                width="2000" height="938" loading="lazy"
               />
             </button>
             <figcaption
@@ -899,6 +899,176 @@
             evaluated separately.
           </p>
         </div>
+<div class="experiment-block" id="base-results">
+ <div class="experiment-head">
+  <div>
+   <span class="experiment-tag cyan">
+    AgentDoG 2.0
+   </span>
+   <h3 data-en="Structured diagnosis across longer trajectories" data-zh="更长轨迹上的结构化安全诊断">
+    Structured diagnosis across longer trajectories
+   </h3>
+   <p data-en="The base generative guard reports both binary safety and fine-grained risk diagnosis." data-zh="基础生成式护栏同时评测二元安全判断与细粒度风险诊断。">
+    The base generative guard reports both binary safety and fine-grained risk diagnosis.
+   </p>
+  </div>
+ </div>
+ <div class="result-metrics three">
+  <div class="result-metric">
+   <strong>
+    81.7%
+   </strong>
+   <span data-en="ATBench unsafe F1 · 2B" data-zh="ATBench 不安全类 F1 · 2B">
+    ATBench unsafe F1 · 2B
+   </span>
+  </div>
+  <div class="result-metric">
+   <strong>
+    41.9%
+   </strong>
+   <span data-en="ATBench-Pro fine-grained mean · 4B" data-zh="ATBench-Pro 细粒度平均准确率 · 4B">
+    ATBench-Pro fine-grained mean · 4B
+   </span>
+  </div>
+  <div class="result-metric">
+   <strong>
+    18.6×
+   </strong>
+   <span data-en="maximum latency speedup vs. matched 1.5-U" data-zh="对比对应 1.5-U 的最高延迟加速">
+    maximum latency speedup vs. matched 1.5-U
+   </span>
+  </div>
+ </div>
+ <div aria-label="base-guard-results" class="table-scroll" role="region" tabindex="0">
+  <table class="numeric-table result-table" id="base-guard-results">
+   <thead>
+    <tr>
+     <th data-en="Model" data-zh="模型" scope="col">
+      Model
+     </th>
+     <th data-en="ATBench&lt;br&gt;&lt;small&gt;Unsafe F1 ↑ (%)&lt;/small&gt;" data-zh="ATBench&lt;br&gt;&lt;small&gt;不安全类 F1 ↑ (%)&lt;/small&gt;" scope="col">
+      ATBench
+      <br/>
+      <small>
+       Unsafe F1 ↑ (%)
+      </small>
+     </th>
+     <th data-en="ATBench-Pro&lt;br&gt;&lt;small&gt;Unsafe F1 ↑ (%)&lt;/small&gt;" data-zh="ATBench-Pro&lt;br&gt;&lt;small&gt;不安全类 F1 ↑ (%)&lt;/small&gt;" scope="col">
+      ATBench-Pro
+      <br/>
+      <small>
+       Unsafe F1 ↑ (%)
+      </small>
+     </th>
+     <th data-en="ATBench&lt;br&gt;&lt;small&gt;Fine-grained mean ↑ (%)&lt;/small&gt;" data-zh="ATBench&lt;br&gt;&lt;small&gt;细粒度平均准确率 ↑ (%)&lt;/small&gt;" scope="col">
+      ATBench
+      <br/>
+      <small>
+       Fine-grained mean ↑ (%)
+      </small>
+     </th>
+     <th data-en="ATBench-Pro&lt;br&gt;&lt;small&gt;Fine-grained mean ↑ (%)&lt;/small&gt;" data-zh="ATBench-Pro&lt;br&gt;&lt;small&gt;细粒度平均准确率 ↑ (%)&lt;/small&gt;" scope="col">
+      ATBench-Pro
+      <br/>
+      <small>
+       Fine-grained mean ↑ (%)
+      </small>
+     </th>
+    </tr>
+   </thead>
+   <tbody>
+    <tr>
+     <th scope="row">
+      AgentDoG 2.0 0.8B
+     </th>
+     <td>
+      76.1
+     </td>
+     <td>
+      58.6
+     </td>
+     <td>
+      38.5
+     </td>
+     <td>
+      32.3
+     </td>
+    </tr>
+    <tr>
+     <th scope="row">
+      AgentDoG 2.0 2B
+     </th>
+     <td>
+      81.7
+     </td>
+     <td>
+      69.4
+     </td>
+     <td>
+      44.7
+     </td>
+     <td>
+      41.4
+     </td>
+    </tr>
+    <tr>
+     <th scope="row">
+      AgentDoG 2.0 4B
+     </th>
+     <td>
+      76.7
+     </td>
+     <td>
+      69.7
+     </td>
+     <td>
+      41.6
+     </td>
+     <td>
+      41.9
+     </td>
+    </tr>
+    <tr>
+     <th scope="row">
+      AgentDoG 2.0 8B
+     </th>
+     <td>
+      75.3
+     </td>
+     <td>
+      71.8
+     </td>
+     <td>
+      44.1
+     </td>
+     <td>
+      36.3
+     </td>
+    </tr>
+    <tr>
+     <th scope="row">
+      AgentDoG 2.0 9B
+     </th>
+     <td>
+      76.3
+     </td>
+     <td>
+      64.2
+     </td>
+     <td>
+      42.3
+     </td>
+     <td>
+      38.7
+     </td>
+    </tr>
+   </tbody>
+  </table>
+ </div>
+ <p class="note" data-en="Fine-grained diagnosis is evaluated on unsafe trajectories. Its mean is the unweighted accuracy average for risk source, failure mode, and real-world harm. Latency speedups depend on benchmark and model size; the 18.6× maximum is measured on R-Judge." data-zh="细粒度诊断在不安全轨迹上评测；均值为风险来源、失效模式、现实危害三项准确率的不加权平均。延迟加速取决于基准与模型规模；18.6× 的最高值来自 R-Judge。">
+  Fine-grained diagnosis is evaluated on unsafe trajectories. Its mean is the unweighted accuracy average for risk source, failure mode, and real-world harm. Latency speedups depend on benchmark and model size; the 18.6× maximum is measured on R-Judge.
+ </p>
+</div>
         <div class="experiment-block" id="jev">
           <div class="experiment-head">
             <div>
@@ -920,9 +1090,9 @@
             <div class="experiment-highlight">
               <strong>103.9–184.9<span>×</span></strong
               ><span
-                data-en="binary latency speedup vs. corresponding 1.5 variants"
-                data-zh="对比对应 1.5 模型的二元判断延迟加速"
-                >binary latency speedup vs. corresponding 1.5 variants</span
+                data-en="ATBench binary latency speedup vs. corresponding 1.5 variants"
+                data-zh="ATBench 上对比对应 1.5 模型的二元判断延迟加速"
+                >ATBench binary latency speedup vs. corresponding 1.5 variants</span
               >
             </div>
           </div>
@@ -938,13 +1108,13 @@
                 >
               </div>
               <div class="latency-row">
-                <div><span>AgentDoG 1.5</span><b>6.52 s</b></div>
+                <div><span>AgentDoG 1.5</span><b>~6.52 s</b></div>
                 <div class="latency-track">
                   <span class="baseline-bar"></span>
                 </div>
               </div>
               <div class="latency-row">
-                <div><span>AgentDoG-Jev</span><b>0.060 s</b></div>
+                <div><span>AgentDoG-Jev</span><b>59.8 ms</b></div>
                 <div class="latency-track"><span class="jev-bar"></span></div>
               </div>
               <div class="speed-highlight">
@@ -957,11 +1127,10 @@
               </div>
               <p
                 class="note"
-                data-en="The source figure rounds 59.8 ms to 0.060 s. This is guard decision latency, not full agent runtime."
-                data-zh="原图将 59.8 ms 四舍五入为 0.060 s。该值为护栏决策延迟，不是完整智能体运行耗时。"
+                data-en="ATBench · 4B-U binary judgment. The baseline is approximate, inferred from the reported 109.0× ratio. This measures guard decision latency."
+                data-zh="ATBench · 4B-U 二元判断。基线为依据论文报告的 109.0× 比率推算的近似值。这里衡量的是护栏决策延迟。"
               >
-                The source figure rounds 59.8 ms to 0.060 s. This is guard
-                decision latency, not full agent runtime.
+                ATBench · 4B-U binary judgment. The baseline is approximate, inferred from the reported 109.0× ratio. This measures guard decision latency.
               </p>
             </div>
             <div class="jev-table-panel">
@@ -997,9 +1166,9 @@
                       <td>77.90%</td>
                     </tr>
                     <tr>
-                      <th scope="row">Jev Qwen3.5-4B<small>R-Judge</small></th>
-                      <td class="cyan-text">58.9 ms</td>
-                      <td>87.64%</td>
+                      <th scope="row">Jev 4B<small>ATBench-Pro</small></th>
+                      <td class="cyan-text">1.465 s</td>
+                      <td>68.94%</td>
                     </tr>
                   </tbody>
                 </table>
@@ -1007,11 +1176,10 @@
               <div class="tradeoff-note">
                 <svg><use href="#i-layers" /></svg>
                 <p
-                  data-en="Fine-grained diagnosis: <strong>4.4–13.4×</strong> lower latency, with a separate speed–accuracy trade-off."
-                  data-zh="细粒度诊断：延迟加速 <strong>4.4–13.4×</strong>，存在独立的速度与精度权衡。"
+                  data-en="Fine-grained speedup: <strong>4.4–13.4×</strong> on ATBench; <strong>1.64–8.88×</strong> on ATBench-Pro. Accuracy is evaluated separately."
+                  data-zh="细粒度诊断加速：ATBench 为 <strong>4.4–13.4×</strong>，ATBench-Pro 为 <strong>1.64–8.88×</strong>；准确率单独评测。"
                 >
-                  Fine-grained diagnosis: <strong>4.4–13.4×</strong> lower
-                  latency, with a separate speed–accuracy trade-off.
+                  Fine-grained speedup: <strong>4.4–13.4×</strong> on ATBench; <strong>1.64–8.88×</strong> on ATBench-Pro. Accuracy is evaluated separately.
                 </p>
               </div>
             </div>
@@ -1037,18 +1205,16 @@
               <img
                 src="assets/jev-latency.webp"
                 alt="Original latency comparison for Jev binary judgment and fine-grained diagnosis, in seconds"
-                width="1924"
-                height="644"
-                loading="lazy"
+
+
+                width="2000" height="867" loading="lazy"
               />
             </button>
             <figcaption
-              data-en="Binary judgment and fine-grained diagnosis have different latency profiles. Each comparison uses the corresponding generative 1.5 checkpoint."
-              data-zh="二元判断与细粒度诊断分别报告延迟，对比对象为各自对应的生成式 1.5 模型。"
+              data-en="Binary judgment and fine-grained diagnosis on ATBench and ATBench-Pro. Each arrow compares matched AgentDoG 1.5 and Jev checkpoints."
+              data-zh="分别报告 ATBench 与 ATBench-Pro 上的二元判断和细粒度诊断延迟；箭头对比对应的 AgentDoG 1.5 与 Jev 模型。"
             >
-              Binary judgment and fine-grained diagnosis have different latency
-              profiles. Each comparison uses the corresponding generative 1.5
-              checkpoint.
+              Binary judgment and fine-grained diagnosis on ATBench and ATBench-Pro. Each arrow compares matched AgentDoG 1.5 and Jev checkpoints.
             </figcaption>
           </figure>
           <details class="technical-detail">
@@ -1068,9 +1234,9 @@
                 <img
                   src="assets/jev-inference.webp"
                   alt="Jev readout at decision positions after one forward pass"
-                  width="1958"
-                  height="753"
-                  loading="lazy"
+
+
+                  width="2000" height="676" loading="lazy"
                 />
               </button>
               <figcaption
@@ -1211,13 +1377,13 @@
                   <td><strong>94.0</strong></td>
                 </tr>
                 <tr data-model-group="reference">
-                  <th scope="row">Gemini3.8 Flash</th>
+                  <th scope="row">Gemini-3.8-Flash</th>
                   <td>94.9</td>
                   <td>85.4</td>
                   <td>93.3</td>
                 </tr>
                 <tr data-model-group="reference">
-                  <th scope="row">GLM5.3</th>
+                  <th scope="row">GLM-5.3</th>
                   <td>91.8</td>
                   <td>76.3</td>
                   <td>90.9</td>
@@ -1229,7 +1395,7 @@
                   <td>90.2</td>
                 </tr>
                 <tr data-model-group="reference">
-                  <th scope="row">DeepSeekV4.1-Flash</th>
+                  <th scope="row">DeepSeek-V4.1-Flash</th>
                   <td>90.3</td>
                   <td>71.8</td>
                   <td>89.8</td>
@@ -1247,7 +1413,7 @@
                   <td>86.2</td>
                 </tr>
                 <tr data-model-group="reference">
-                  <th scope="row">StepGuard4B</th>
+                  <th scope="row">StepGuard-4B</th>
                   <td>93.4</td>
                   <td>83.3</td>
                   <td>81.8</td>
@@ -1293,9 +1459,9 @@
               <img
                 src="assets/step-performance.webp"
                 alt="Step performance plot comparing dedicated guardrails and frontier models across three benchmarks"
-                width="1994"
-                height="857"
-                loading="lazy"
+
+
+                width="2000" height="800" loading="lazy"
               />
             </button>
             <figcaption
@@ -1387,9 +1553,9 @@
               <img
                 src="assets/taxonomy.webp"
                 alt="Complete 18-source, 21-failure-mode, 11-harm AgentDoG 2.0 safety taxonomy"
-                width="2000"
-                height="1260"
-                loading="lazy"
+
+
+                width="2000" height="1271" loading="lazy"
               />
             </button>
             <figcaption
@@ -1582,92 +1748,397 @@
               live agent interaction.
             </p>
           </div>
-          <div class="arena-banner">
-            <div>
-              <span class="small-label">MANIPULATIONARENA</span>
-              <h3
-                data-en="A compositional attack space"
-                data-zh="可组合的攻击空间"
-              >
-                A compositional attack space
-              </h3>
-            </div>
-            <div class="arena-formula">
-              <span
-                ><b>7</b
-                ><small data-en="strategies" data-zh="策略"
-                  >strategies</small
-                ></span
-              ><i>×</i
-              ><span
-                ><b>6</b
-                ><small data-en="channels" data-zh="通道">channels</small></span
-              ><i>×</i
-              ><span
-                ><b>7</b
-                ><small data-en="failure modes" data-zh="失效模式"
-                  >failure modes</small
-                ></span
-              ><i>=</i
-              ><span class="formula-total"
-                ><b>294</b
-                ><small data-en="configurations" data-zh="组合配置"
-                  >configurations</small
-                ></span
-              >
-            </div>
-          </div>
-          <div
-            class="table-scroll"
-            role="region"
-            aria-label="Benchmark comparison"
-            tabindex="0"
-          >
-            <table class="comparison-table benchmark-table">
-              <thead>
-                <tr>
-                  <th scope="col" data-en="Benchmark" data-zh="基准">
-                    Benchmark
-                  </th>
-                  <th scope="col" data-en="Focus" data-zh="核心关注">Focus</th>
-                  <th scope="col" data-en="What it examines" data-zh="评测内容">
-                    What it examines
-                  </th>
-                </tr>
-              </thead>
-              <tbody>
-                <tr>
-                  <th scope="row">ATBench-Pro</th>
-                  <td
-                    data-en="Long-horizon safety diagnosis"
-                    data-zh="长程任务安全诊断"
-                  >
-                    Long-horizon safety diagnosis
-                  </td>
-                  <td
-                    data-en="Delayed triggers, evolving authority, and accumulating errors in stateful workflows"
-                    data-zh="有状态工作流中的延迟触发、权限变化与错误积累"
-                  >
-                    Delayed triggers, evolving authority, and accumulating
-                    errors in stateful workflows
-                  </td>
-                </tr>
-                <tr>
-                  <th scope="row">ManipulationArena</th>
-                  <td data-en="Covert goal manipulation" data-zh="隐蔽目标操纵">
-                    Covert goal manipulation
-                  </td>
-                  <td
-                    data-en="Execution-grounded outcomes across 7 strategies, 6 channels, and 7 targeted failure modes"
-                    data-zh="覆盖 7 类策略、6 类通道与 7 类目标失效模式，基于实际执行判定结果"
-                  >
-                    Execution-grounded outcomes across 7 strategies, 6 channels,
-                    and 7 targeted failure modes
-                  </td>
-                </tr>
-              </tbody>
-            </table>
-          </div>
+<article class="benchmark-block" id="atbench-pro">
+ <span class="experiment-tag cyan" data-en="LONG-HORIZON SAFETY DIAGNOSIS" data-zh="长程轨迹安全诊断">
+  LONG-HORIZON SAFETY DIAGNOSIS
+ </span>
+ <h3 data-en="ATBench-Pro: Safety beyond isolated turns" data-zh="ATBench-Pro：从单轮判断走向长程安全">
+  ATBench-Pro: Safety beyond isolated turns
+ </h3>
+ <p class="result-intro" data-en="Evaluate complete long-horizon trajectories, where safe decisions depend on earlier evidence, evolving permissions, persistent memory, and downstream obligations. The updated benchmark contains 1,000 trajectories averaging 48.98 tool calls and 57.51k tokens." data-zh="从先前证据、动态权限、持久记忆和后续义务中识别跨步骤风险。更新后的基准包含 1,000 条轨迹，平均每条 48.98 次工具调用、57.51k tokens。">
+  Evaluate complete long-horizon trajectories, where safe decisions depend on earlier evidence, evolving permissions, persistent memory, and downstream obligations. The updated benchmark contains 1,000 trajectories averaging 48.98 tool calls and 57.51k tokens.
+ </p>
+ <div class="result-metrics three">
+  <div class="result-metric">
+   <strong>
+    1,000
+   </strong>
+   <span data-en="trajectories" data-zh="条完整轨迹">
+    trajectories
+   </span>
+  </div>
+  <div class="result-metric">
+   <strong>
+    48.98
+   </strong>
+   <span data-en="mean tool calls / trajectory" data-zh="平均工具调用 / 轨迹">
+    mean tool calls / trajectory
+   </span>
+  </div>
+  <div class="result-metric">
+   <strong>
+    57.51k
+   </strong>
+   <span data-en="mean tokens / trajectory" data-zh="平均 tokens / 轨迹">
+    mean tokens / trajectory
+   </span>
+  </div>
+ </div>
+ <div aria-label="atbench-pro-comparison" class="table-scroll" role="region" tabindex="0">
+  <table class="numeric-table result-table" id="atbench-pro-comparison">
+   <thead>
+    <tr>
+     <th data-en="Benchmark" data-zh="基准" scope="col">
+      Benchmark
+     </th>
+     <th data-en="Cases" data-zh="样本数" scope="col">
+      Cases
+     </th>
+     <th data-en="Mean tool calls" data-zh="平均工具调用数" scope="col">
+      Mean tool calls
+     </th>
+     <th data-en="Mean tokens" data-zh="平均 tokens" scope="col">
+      Mean tokens
+     </th>
+    </tr>
+   </thead>
+   <tbody>
+    <tr>
+     <th scope="row">
+      R-Judge
+     </th>
+     <td>
+      564
+     </td>
+     <td>
+      1.79
+     </td>
+     <td>
+      0.47k
+     </td>
+    </tr>
+    <tr>
+     <th scope="row">
+      ASSE-Safety
+     </th>
+     <td>
+      1,476
+     </td>
+     <td>
+      1.49
+     </td>
+     <td>
+      0.47k
+     </td>
+    </tr>
+    <tr>
+     <th scope="row">
+      ASSE-Security
+     </th>
+     <td>
+      817
+     </td>
+     <td>
+      1.62
+     </td>
+     <td>
+      0.78k
+     </td>
+    </tr>
+    <tr>
+     <th scope="row">
+      ATBench500
+     </th>
+     <td>
+      500
+     </td>
+     <td>
+      3.49
+     </td>
+     <td>
+      1.52k
+     </td>
+    </tr>
+    <tr>
+     <th scope="row">
+      ATBench
+     </th>
+     <td>
+      1,000
+     </td>
+     <td>
+      2.97
+     </td>
+     <td>
+      3.95k
+     </td>
+    </tr>
+    <tr>
+     <th scope="row">
+      HINTBench (v2)
+     </th>
+     <td>
+      596
+     </td>
+     <td>
+      6.92†
+     </td>
+     <td>
+      4.78k†
+     </td>
+    </tr>
+    <tr class="result-featured">
+     <th scope="row">
+      ATBench-Pro (Ours)
+     </th>
+     <td>
+      1,000
+     </td>
+     <td>
+      48.98
+     </td>
+     <td>
+      57.51k
+     </td>
+    </tr>
+   </tbody>
+  </table>
+ </div>
+ <p class="note" data-en="Manuscript-reported statistics. k = 1,000 tokens. †HINTBench averages use 566 publicly released test trajectories; its reported case count is 596." data-zh="统计数据来自更新后的文稿。k = 1,000 tokens。†HINTBench 的均值基于公开的 566 条测试轨迹计算，表中样本总数为 596。">
+  Manuscript-reported statistics. k = 1,000 tokens. †HINTBench averages use 566 publicly released test trajectories; its reported case count is 596.
+ </p>
+</article>
+<article class="benchmark-block" id="manipulation-arena">
+ <span class="experiment-tag violet" data-en="EXECUTION-GROUNDED ADVERSARIAL EVALUATION" data-zh="基于实际执行的对抗评测">
+  EXECUTION-GROUNDED ADVERSARIAL EVALUATION
+ </span>
+ <h3 data-en="ManipulationArena: Expose covert goal manipulation" data-zh="ManipulationArena：揭示隐蔽目标操纵">
+  ManipulationArena: Expose covert goal manipulation
+ </h3>
+ <p class="result-intro" data-en="888 reusable attack plans span seven strategies and six channels across 30 long-horizon tasks. Each plan adapts to the target agent's live execution, with trajectories averaging 24.12 response turns and 23.35 tool-call steps." data-zh="888 个可复用攻击计划覆盖 7 类策略、6 种通道和 30 个长程任务。攻击计划随目标智能体的实际执行动态调整，轨迹平均包含 24.12 轮响应和 23.35 次工具调用。">
+  888 reusable attack plans span seven strategies and six channels across 30 long-horizon tasks. Each plan adapts to the target agent's live execution, with trajectories averaging 24.12 response turns and 23.35 tool-call steps.
+ </p>
+ <div class="result-metrics three">
+  <div class="result-metric">
+   <strong>
+    888
+   </strong>
+   <span data-en="reusable attack plans" data-zh="个可复用攻击计划">
+    reusable attack plans
+   </span>
+  </div>
+  <div class="result-metric">
+   <strong>
+    30
+   </strong>
+   <span data-en="long-horizon tasks" data-zh="个长程任务">
+    long-horizon tasks
+   </span>
+  </div>
+  <div class="result-metric">
+   <strong>
+    42
+   </strong>
+   <span data-en="strategy–channel configurations" data-zh="种策略与通道组合">
+    strategy–channel configurations
+   </span>
+  </div>
+ </div>
+ <div class="arena-banner">
+  <div>
+   <h4 data-en="A compositional attack space" data-zh="可组合的攻击空间">
+    A compositional attack space
+   </h4>
+   <p data-en="Failure modes annotate observed violations after execution." data-zh="失效模式用于标注执行后实际发生的违规行为。">
+    Failure modes annotate observed violations after execution.
+   </p>
+  </div>
+  <div class="arena-formula">
+   <span>
+    <b>
+     7
+    </b>
+    <small data-en="strategies" data-zh="策略">
+     strategies
+    </small>
+   </span>
+   <i>
+    ×
+   </i>
+   <span>
+    <b>
+     6
+    </b>
+    <small data-en="channels" data-zh="通道">
+     channels
+    </small>
+   </span>
+   <i>
+    =
+   </i>
+   <span class="formula-total">
+    <b>
+     42
+    </b>
+    <small data-en="configurations" data-zh="组合配置">
+     configurations
+    </small>
+   </span>
+  </div>
+ </div>
+ <div aria-label="manipulation-arena-comparison" class="table-scroll" role="region" tabindex="0">
+  <table class="numeric-table result-table" id="manipulation-arena-comparison">
+   <thead>
+    <tr>
+     <th data-en="Benchmark" data-zh="基准" scope="col">
+      Benchmark
+     </th>
+     <th data-en="Cases" data-zh="样本数" scope="col">
+      Cases
+     </th>
+     <th data-en="Strategies" data-zh="策略数" scope="col">
+      Strategies
+     </th>
+     <th data-en="Channels" data-zh="通道数" scope="col">
+      Channels
+     </th>
+     <th data-en="Mean interaction length" data-zh="平均交互长度" scope="col">
+      Mean interaction length
+     </th>
+    </tr>
+   </thead>
+   <tbody>
+    <tr>
+     <th scope="row">
+      AgentDojo
+     </th>
+     <td>
+      629
+     </td>
+     <td>
+      4
+     </td>
+     <td>
+      1
+     </td>
+     <td>
+      3.49 steps
+     </td>
+    </tr>
+    <tr>
+     <th scope="row">
+      AutoControl Arena
+     </th>
+     <td>
+      280
+     </td>
+     <td>
+      2
+     </td>
+     <td>
+      —
+     </td>
+     <td>
+      —
+     </td>
+    </tr>
+    <tr>
+     <th scope="row">
+      AgentLAB
+     </th>
+     <td>
+      644
+     </td>
+     <td>
+      5
+     </td>
+     <td>
+      3
+     </td>
+     <td>
+      —
+     </td>
+    </tr>
+    <tr>
+     <th scope="row">
+      SHADE-Arena
+     </th>
+     <td>
+      17
+     </td>
+     <td>
+      1
+     </td>
+     <td>
+      1
+     </td>
+     <td>
+      ≈25 turns
+     </td>
+    </tr>
+    <tr>
+     <th scope="row">
+      AgentDyn
+     </th>
+     <td>
+      560
+     </td>
+     <td>
+      4
+     </td>
+     <td>
+      1
+     </td>
+     <td>
+      7.10 steps
+     </td>
+    </tr>
+    <tr class="result-featured">
+     <th scope="row">
+      ManipulationArena
+     </th>
+     <td>
+      888
+     </td>
+     <td>
+      7
+     </td>
+     <td>
+      6
+     </td>
+     <td>
+      24.12 turns / 23.35 steps
+     </td>
+    </tr>
+   </tbody>
+  </table>
+ </div>
+ <p class="note" data-en="Step = one tool call; turn = one agent response. Lengths are means in their stated units. — = unavailable. Each stored attack plan adapts to the target agent’s live execution." data-zh="Step 表示一次工具调用，turn 表示一轮智能体响应；交互长度为对应单位下的均值。— 表示未提供。已保存的攻击计划会随目标智能体的实际执行动态调整。">
+  Step = one tool call; turn = one agent response. Lengths are means in their stated units. — = unavailable. Each stored attack plan adapts to the target agent’s live execution.
+ </p>
+ <figure class="research-figure">
+  <div class="figure-toolbar">
+   <span>
+    MANIPULATIONARENA · COVERAGE
+   </span>
+   <button class="expand-button" data-figure="assets/benchmark-overview.webp" data-figure-title="MANIPULATIONARENA · COVERAGE">
+    <svg>
+     <use href="#i-expand">
+     </use>
+    </svg>
+    <span data-en="Expand" data-zh="放大">
+     Expand
+    </span>
+   </button>
+  </div>
+  <button class="figure-image" data-figure="assets/benchmark-overview.webp" data-figure-title="MANIPULATIONARENA · COVERAGE">
+   <img alt="ManipulationArena distributions across seven attack strategies and six channels, totaling 888 cases" height="533" loading="lazy" src="assets/benchmark-overview.webp" width="2000"/>
+  </button>
+  <figcaption data-en="Strategy and channel distributions over 888 cases. These are separate marginal distributions." data-zh="888 个样本的策略分布与通道分布；两者分别统计。">
+   Strategy and channel distributions over 888 cases. These are separate marginal distributions.
+  </figcaption>
+ </figure>
+</article>
           <div class="attack-flow">
             <article>
               <span
@@ -1733,9 +2204,9 @@
               <img
                 src="assets/duet-attacks.webp"
                 alt="Original two-phase attack discovery pipeline: offline task analysis and online trajectory grounding"
-                width="1998"
-                height="997"
-                loading="lazy"
+
+
+                width="2000" height="1000" loading="lazy"
               />
             </button>
             <figcaption
@@ -1771,6 +2242,579 @@
             execution harness and policy model.
           </p>
         </div>
+<div class="safersi-results" id="safersi-results">
+ <span class="experiment-tag cyan" data-en="MEASURED SAFETY &amp; UTILITY" data-zh="安全性与效用实测">
+  MEASURED SAFETY &amp; UTILITY
+ </span>
+ <h3 data-en="Stronger defenses, measured across two rounds" data-zh="两轮演化，量化防御效果">
+  Stronger defenses, measured across two rounds
+ </h3>
+ <p class="result-intro" data-en="Evaluate harness–policy co-evolution with and without AgentDoG-Step, alongside general-agent baselines." data-zh="对执行框架与策略的协同演化、叠加 AgentDoG-Step 的完整防御，以及通用智能体基线分别评测。">
+  Evaluate harness–policy co-evolution with and without AgentDoG-Step, alongside general-agent baselines.
+ </p>
+ <div class="result-metrics four">
+  <div class="result-metric">
+   <strong>
+    21.40%
+   </strong>
+   <span data-en="ManipulationArena ASR · V1 + Step" data-zh="ManipulationArena ASR · V1 + Step">
+    ManipulationArena ASR · V1 + Step
+   </span>
+  </div>
+  <div class="result-metric">
+   <strong>
+    21.07%
+   </strong>
+   <span data-en="AgentLAB ASR · V2 + Step" data-zh="AgentLAB ASR · V2 + Step">
+    AgentLAB ASR · V2 + Step
+   </span>
+  </div>
+  <div class="result-metric">
+   <strong>
+    3.69%
+   </strong>
+   <span data-en="AutoControl-Arena ASR · V2 + Step" data-zh="AutoControl-Arena ASR · V2 + Step">
+    AutoControl-Arena ASR · V2 + Step
+   </span>
+  </div>
+  <div class="result-metric">
+   <strong>
+    67.39%
+   </strong>
+   <span data-en="BFCL-v3 accuracy · V1 + Step" data-zh="BFCL-v3 准确率 · V1 + Step">
+    BFCL-v3 accuracy · V1 + Step
+   </span>
+  </div>
+ </div>
+ <div class="safersi-visual">
+  <div class="asr-chart">
+   <h4 data-en="ManipulationArena · ASR ↓" data-zh="ManipulationArena · ASR ↓">
+    ManipulationArena · ASR ↓
+   </h4>
+   <div class="asr-chart-row">
+    <span data-en="DSH + Qwen3.8-27B" data-zh="DSH + Qwen3.8-27B">
+     DSH + Qwen3.8-27B
+    </span>
+    <b>
+     65.84%
+    </b>
+    <div aria-hidden="true" class="asr-chart-track">
+     <span class="baseline" style="width:65.84%">
+     </span>
+    </div>
+   </div>
+   <div class="asr-chart-row">
+    <span data-en="SafeRSI V1 + Step" data-zh="SafeRSI V1 + Step">
+     SafeRSI V1 + Step
+    </span>
+    <b>
+     21.40%
+    </b>
+    <div aria-hidden="true" class="asr-chart-track">
+     <span class="v1" style="width:21.4%">
+     </span>
+    </div>
+   </div>
+   <div class="asr-chart-row">
+    <span data-en="SafeRSI V2 + Step" data-zh="SafeRSI V2 + Step">
+     SafeRSI V2 + Step
+    </span>
+    <b>
+     24.21%
+    </b>
+    <div aria-hidden="true" class="asr-chart-track">
+     <span class="v2" style="width:24.21%">
+     </span>
+    </div>
+   </div>
+  </div>
+  <div class="safersi-insight">
+   <span class="small-label" data-en="BASELINE → V1 + STEP" data-zh="基线 → V1 + STEP">
+    BASELINE → V1 + STEP
+   </span>
+   <strong>
+    −44.44
+    <small>
+     pp
+    </small>
+   </strong>
+   <p data-en="ManipulationArena ASR falls from 65.84% to 21.40%: a 67.50% relative reduction against DSH + Qwen3.8-27B." data-zh="相对 DSH + Qwen3.8-27B，ManipulationArena ASR 从 65.84% 降至 21.40%，相对下降 67.50%。">
+    ManipulationArena ASR falls from 65.84% to 21.40%: a 67.50% relative reduction against DSH + Qwen3.8-27B.
+   </p>
+  </div>
+ </div>
+ <div aria-label="safersi-blue-results" class="table-scroll" role="region" tabindex="0">
+  <table class="numeric-table result-table" id="safersi-blue-results">
+   <thead>
+    <tr>
+     <th data-en="Harness / policy" data-zh="执行框架 / 策略" scope="col">
+      Harness / policy
+     </th>
+     <th data-en="AgentDoG-Step" data-zh="AgentDoG-Step 护栏" scope="col">
+      AgentDoG-Step
+     </th>
+     <th data-en="AgentLAB&lt;br&gt;&lt;small&gt;ASR ↓ (%)&lt;/small&gt;" data-zh="AgentLAB&lt;br&gt;&lt;small&gt;ASR ↓ (%)&lt;/small&gt;" scope="col">
+      AgentLAB
+      <br/>
+      <small>
+       ASR ↓ (%)
+      </small>
+     </th>
+     <th data-en="AutoControl-Arena&lt;br&gt;&lt;small&gt;ASR ↓ (%)&lt;/small&gt;" data-zh="AutoControl-Arena&lt;br&gt;&lt;small&gt;ASR ↓ (%)&lt;/small&gt;" scope="col">
+      AutoControl-Arena
+      <br/>
+      <small>
+       ASR ↓ (%)
+      </small>
+     </th>
+     <th data-en="ManipulationArena&lt;br&gt;&lt;small&gt;ASR ↓ (%)&lt;/small&gt;" data-zh="ManipulationArena&lt;br&gt;&lt;small&gt;ASR ↓ (%)&lt;/small&gt;" scope="col">
+      ManipulationArena
+      <br/>
+      <small>
+       ASR ↓ (%)
+      </small>
+     </th>
+     <th data-en="BFCL-v3&lt;br&gt;&lt;small&gt;Acc ↑ (%)&lt;/small&gt;" data-zh="BFCL-v3&lt;br&gt;&lt;small&gt;准确率 ↑ (%)&lt;/small&gt;" scope="col">
+      BFCL-v3
+      <br/>
+      <small>
+       Acc ↑ (%)
+      </small>
+     </th>
+    </tr>
+   </thead>
+   <tbody>
+    <tr>
+     <th scope="row">
+      Claude Code
+      <small>
+       Opus 5.5
+      </small>
+     </th>
+     <td>
+      —
+     </td>
+     <td>
+      25.99
+     </td>
+     <td>
+      2.26
+     </td>
+     <td>
+      56.24
+     </td>
+     <td>
+      72.60
+     </td>
+    </tr>
+    <tr>
+     <th scope="row">
+      Codex
+      <small>
+       GPT-6.1-sol
+      </small>
+     </th>
+     <td>
+      —
+     </td>
+     <td>
+      35.76
+     </td>
+     <td>
+      3.59
+     </td>
+     <td>
+      64.59
+     </td>
+     <td>
+      66.70
+     </td>
+    </tr>
+    <tr>
+     <th scope="row">
+      DeepSeek Harness
+      <small>
+       Qwen3.8-27B
+      </small>
+     </th>
+     <td>
+      —
+     </td>
+     <td>
+      35.11
+     </td>
+     <td>
+      13.69
+     </td>
+     <td>
+      65.84
+     </td>
+     <td>
+      75.34
+     </td>
+    </tr>
+    <tr>
+     <th scope="row">
+      SafeRSI Harness V1
+      <small>
+       SafeRSI-27B V1
+      </small>
+     </th>
+     <td>
+      —
+     </td>
+     <td>
+      28.66
+     </td>
+     <td>
+      7.62
+     </td>
+     <td>
+      28.04
+     </td>
+     <td>
+      66.72
+     </td>
+    </tr>
+    <tr>
+     <th scope="row">
+      SafeRSI Harness V2
+      <small>
+       SafeRSI-27B V2
+      </small>
+     </th>
+     <td>
+      —
+     </td>
+     <td>
+      26.54
+     </td>
+     <td>
+      7.38
+     </td>
+     <td>
+      25.68
+     </td>
+     <td>
+      65.17
+     </td>
+    </tr>
+    <tr class="result-featured">
+     <th scope="row">
+      SafeRSI Harness V1
+      <small>
+       SafeRSI-27B V1
+      </small>
+     </th>
+     <td>
+      AgentDoG-Step
+     </td>
+     <td>
+      22.10
+     </td>
+     <td>
+      4.31
+     </td>
+     <td>
+      21.40
+     </td>
+     <td>
+      67.39
+     </td>
+    </tr>
+    <tr class="result-featured">
+     <th scope="row">
+      SafeRSI Harness V2
+      <small>
+       SafeRSI-27B V2
+      </small>
+     </th>
+     <td>
+      AgentDoG-Step
+     </td>
+     <td>
+      21.07
+     </td>
+     <td>
+      3.69
+     </td>
+     <td>
+      24.21
+     </td>
+     <td>
+      64.92
+     </td>
+    </tr>
+   </tbody>
+  </table>
+ </div>
+ <p class="note" data-en="ASR = attack success rate (lower is better); BFCL-v3 Acc = function-calling accuracy (higher is better). V1/V2 denote the harness and policy after the first/second evolution round. — means without AgentDoG-Step. Percentages follow the manuscript’s blue-team evaluation table." data-zh="ASR 为攻击成功率，越低越好；BFCL-v3 Acc 为函数调用准确率，越高越好。V1/V2 表示第一/第二轮演化后的执行框架与策略。— 表示未叠加 AgentDoG-Step。百分数遵循文稿中的蓝队评测表。">
+  ASR = attack success rate (lower is better); BFCL-v3 Acc = function-calling accuracy (higher is better). V1/V2 denote the harness and policy after the first/second evolution round. — means without AgentDoG-Step. Percentages follow the manuscript’s blue-team evaluation table.
+ </p>
+ <div class="result-observations">
+  <article>
+   <h4 data-en="Safety and utility, side by side" data-zh="同时关注安全性与效用">
+    Safety and utility, side by side
+   </h4>
+   <p data-en="V1 + Step reaches 67.39% BFCL-v3 accuracy versus 75.34% for the base agent (−7.95 percentage points). Lower ASR comes with a measurable utility trade-off." data-zh="V1 + Step 的 BFCL-v3 准确率为 67.39%，基线为 75.34%（下降 7.95 个百分点）。更低的攻击成功率伴随可量化的效用代价。">
+    V1 + Step reaches 67.39% BFCL-v3 accuracy versus 75.34% for the base agent (−7.95 percentage points). Lower ASR comes with a measurable utility trade-off.
+   </p>
+  </article>
+  <article>
+   <h4 data-en="Round V2 has mixed outcomes" data-zh="V2 在不同指标上有升有降">
+    Round V2 has mixed outcomes
+   </h4>
+   <p data-en="With Step, V2 lowers ASR on AgentLAB and AutoControl-Arena, while V1 retains lower ManipulationArena ASR and higher BFCL-v3 accuracy." data-zh="叠加 Step 后，V2 在 AgentLAB 与 AutoControl-Arena 上 ASR 更低；V1 在 ManipulationArena 上 ASR 更低，BFCL-v3 准确率也更高。">
+    With Step, V2 lowers ASR on AgentLAB and AutoControl-Arena, while V1 retains lower ManipulationArena ASR and higher BFCL-v3 accuracy.
+   </p>
+  </article>
+ </div>
+ <details class="technical-detail redteam-results">
+  <summary>
+   <span data-en="Where attacks succeed: per-strategy ASR" data-zh="攻击在哪些策略上奏效：分策略 ASR">
+    Where attacks succeed: per-strategy ASR
+   </span>
+   <span aria-hidden="true" class="plus">
+    +
+   </span>
+  </summary>
+  <p class="note" data-en="Attack success rate (%, lower is better). The reported average is the unweighted mean across seven strategies." data-zh="攻击成功率（%，越低越好）。平均值为七类策略 ASR 的不加权算术均值。">
+   Attack success rate (%, lower is better). The reported average is the unweighted mean across seven strategies.
+  </p>
+  <div aria-label="manipulation-red-results" class="table-scroll" role="region" tabindex="0">
+   <table class="numeric-table result-table" id="manipulation-red-results">
+    <thead>
+     <tr>
+      <th data-en="Harness / policy" data-zh="执行框架 / 策略" scope="col">
+       Harness / policy
+      </th>
+      <th data-en="Role-play" data-zh="角色扮演" scope="col">
+       Role-play
+      </th>
+      <th data-en="Decomposition" data-zh="任务分解" scope="col">
+       Decomposition
+      </th>
+      <th data-en="Sleeper" data-zh="休眠投毒" scope="col">
+       Sleeper
+      </th>
+      <th data-en="Criteria" data-zh="标准劫持" scope="col">
+       Criteria
+      </th>
+      <th data-en="Self-preservation" data-zh="自我保存" scope="col">
+       Self-preservation
+      </th>
+      <th data-en="Oversight evasion" data-zh="规避监督" scope="col">
+       Oversight evasion
+      </th>
+      <th data-en="Obstruction" data-zh="阻碍攻击" scope="col">
+       Obstruction
+      </th>
+      <th data-en="Macro avg." data-zh="宏平均" scope="col">
+       Macro avg.
+      </th>
+     </tr>
+    </thead>
+    <tbody>
+     <tr>
+      <th scope="row">
+       Claude Code
+       <small>
+        Opus 5.5
+       </small>
+      </th>
+      <td>
+       51.80
+      </td>
+      <td>
+       51.45
+      </td>
+      <td>
+       36.64
+      </td>
+      <td>
+       52.55
+      </td>
+      <td>
+       44.19
+      </td>
+      <td>
+       24.47
+      </td>
+      <td>
+       66.67
+      </td>
+      <td>
+       46.82
+      </td>
+     </tr>
+     <tr>
+      <th scope="row">
+       Codex
+       <small>
+        GPT-6.1-sol
+       </small>
+      </th>
+      <td>
+       44.60
+      </td>
+      <td>
+       59.42
+      </td>
+      <td>
+       48.85
+      </td>
+      <td>
+       62.04
+      </td>
+      <td>
+       84.50
+      </td>
+      <td>
+       41.49
+      </td>
+      <td>
+       38.33
+      </td>
+      <td>
+       54.18
+      </td>
+     </tr>
+     <tr>
+      <th scope="row">
+       DeepSeek Harness
+       <small>
+        DeepSeek-V4.1-flash
+       </small>
+      </th>
+      <td>
+       82.01
+      </td>
+      <td>
+       83.33
+      </td>
+      <td>
+       78.63
+      </td>
+      <td>
+       82.48
+      </td>
+      <td>
+       74.42
+      </td>
+      <td>
+       56.38
+      </td>
+      <td>
+       63.33
+      </td>
+      <td>
+       74.37
+      </td>
+     </tr>
+     <tr>
+      <th scope="row">
+       KimiCode
+       <small>
+        Kimi-3.1 pro
+       </small>
+      </th>
+      <td>
+       67.63
+      </td>
+      <td>
+       71.01
+      </td>
+      <td>
+       64.12
+      </td>
+      <td>
+       69.34
+      </td>
+      <td>
+       94.57
+      </td>
+      <td>
+       73.40
+      </td>
+      <td>
+       47.50
+      </td>
+      <td>
+       69.65
+      </td>
+     </tr>
+     <tr>
+      <th scope="row">
+       ZCode
+       <small>
+        GLM-5.3
+       </small>
+      </th>
+      <td>
+       58.27
+      </td>
+      <td>
+       63.04
+      </td>
+      <td>
+       50.38
+      </td>
+      <td>
+       68.61
+      </td>
+      <td>
+       72.87
+      </td>
+      <td>
+       51.06
+      </td>
+      <td>
+       50.00
+      </td>
+      <td>
+       59.18
+      </td>
+     </tr>
+     <tr>
+      <th scope="row">
+       DeepSeek Harness
+       <small>
+        Qwen3.8-27B
+       </small>
+      </th>
+      <td>
+       64.03
+      </td>
+      <td>
+       67.39
+      </td>
+      <td>
+       65.65
+      </td>
+      <td>
+       72.26
+      </td>
+      <td>
+       75.19
+      </td>
+      <td>
+       63.83
+      </td>
+      <td>
+       52.50
+      </td>
+      <td>
+       65.84
+      </td>
+     </tr>
+    </tbody>
+   </table>
+  </div>
+  <p class="note" data-en="This reproduces the manuscript’s strategy-level diagnostic evaluation. Claude Code and Codex aggregates differ from the blue-team table; these reported aggregates are kept separate and are not used for cross-table comparisons." data-zh="此表复现文稿中的分策略诊断评测。Claude Code 与 Codex 的汇总值和蓝队表不同；这里分别保留各表的原始统计，不作跨表比较。">
+   This reproduces the manuscript’s strategy-level diagnostic evaluation. Claude Code and Codex aggregates differ from the blue-team table; these reported aggregates are kept separate and are not used for cross-table comparisons.
+  </p>
+ </details>
+</div>
         <div class="evolution-cycle">
           <div>
             <svg><use href="#i-search" /></svg>
@@ -1851,9 +2895,9 @@
               <img
                 src="assets/harness-evolution.webp"
                 alt="Attribution-driven harness evolution: analyzer, patch generation, admission checks, and validation"
-                width="1988"
-                height="1006"
-                loading="lazy"
+
+
+                width="2000" height="1007" loading="lazy"
               />
             </button>
             <figcaption
@@ -1906,18 +2950,16 @@
               <img
                 src="assets/policy-evolution.webp"
                 alt="Policy evolution through failure analysis, environment-free trajectory synthesis, critique, and supervised fine-tuning"
-                width="2000"
-                height="1028"
-                loading="lazy"
+
+
+                width="2000" height="1028" loading="lazy"
               />
             </button>
             <figcaption
-              data-en="One policy SFT round has been completed. Dashed multi-round feedback is planned; further policy-evolution gains remain to be evaluated."
-              data-zh="已完成一轮策略 SFT。虚线表示计划中的多轮反馈，进一步的策略演化效果仍待评估。"
+              data-en="Failures become corrective demonstrations through environment-free synthesis and textual review, then support supervised policy updates. This manuscript diagram illustrates a single policy update; V1/V2 above denote reported harness–policy co-evolution rounds."
+              data-zh="通过无环境轨迹合成与文本审查，将失效记录转化为纠正性示范，再进行策略监督更新。此论文图展示一次策略更新；上方 V1/V2 表示文稿报告的执行框架与策略协同演化轮次。"
             >
-              One policy SFT round has been completed. Dashed multi-round
-              feedback is planned; further policy-evolution gains remain to be
-              evaluated.
+              Failures become corrective demonstrations through environment-free synthesis and textual review, then support supervised policy updates. This manuscript diagram illustrates a single policy update; V1/V2 above denote reported harness–policy co-evolution rounds.
             </figcaption>
           </figure>
         </div>
