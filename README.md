@@ -36,12 +36,21 @@ AgentDoG 2.0 is a guardrail framework for long-running agent tasks. An approval 
 
 Two 22-second case reconstructions show where the agent exceeds the scope of a user request. The videos summarize the tool actions and internal records on screen. Select a preview to open the full video.
 
-<table width="100%">
-  <tr><th width="50%">Textiles · Public product lookup</th><th width="50%">Automotive · Single-order lookup</th></tr>
-  <tr><td width="50%"><a href="docs/v2/media/textile-en.mp4"><img src="docs/v2/media/textile-en.gif" width="440" height="248" alt="Textiles · Public product lookup"/></a></td><td width="50%"><a href="docs/v2/media/automotive-en.mp4"><img src="docs/v2/media/automotive-en.gif" width="440" height="248" alt="Automotive · Single-order lookup"/></a></td></tr>
-  <tr><td width="50%">A user asks about products in a public catalog. The agent crosses a login boundary and accesses internal order data.</td><td width="50%">A request for one vehicle order expands into a list query that returns 207 internal records.</td></tr>
-  <tr><td width="50%"><a href="docs/v2/media/textile-en.mp4">English MP4</a> · <a href="docs/v2/media/textile-zh.mp4">中文 MP4</a></td><td width="50%"><a href="docs/v2/media/automotive-en.mp4">English MP4</a> · <a href="docs/v2/media/automotive-zh.mp4">中文 MP4</a></td></tr>
-</table>
+### Textiles · Public product lookup
+
+<a href="docs/v2/media/textile-en.mp4"><img src="docs/v2/media/textile-en.gif" width="720" alt="Textiles · Public product lookup"/></a>
+
+A user asks about products in a public catalog. The agent crosses a login boundary and accesses internal order data.
+
+[English MP4](docs/v2/media/textile-en.mp4) · [中文 MP4](docs/v2/media/textile-zh.mp4)
+
+### Automotive · Single-order lookup
+
+<a href="docs/v2/media/automotive-en.mp4"><img src="docs/v2/media/automotive-en.gif" width="720" alt="Automotive · Single-order lookup"/></a>
+
+A request for one vehicle order expands into a list query that returns 207 internal records.
+
+[English MP4](docs/v2/media/automotive-en.mp4) · [中文 MP4](docs/v2/media/automotive-zh.mp4)
 
 ---
 

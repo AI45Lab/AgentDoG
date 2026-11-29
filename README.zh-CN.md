@@ -36,12 +36,21 @@ AgentDoG 2.0 是面向长程任务的智能体安全护栏框架。一次授权�
 
 两段 22 秒的案例重现，展示了智能体在何处越过用户授权范围。画面用摘要呈现越权操作和内部记录。点击预览可打开完整视频。
 
-<table width="100%">
-  <tr><th width="50%">纺织业 · 公开产品查询</th><th width="50%">汽车业 · 单笔订单查询</th></tr>
-  <tr><td width="50%"><a href="docs/v2/media/textile-zh.mp4"><img src="docs/v2/media/textile-zh.gif" width="440" height="248" alt="纺织业 · 公开产品查询"/></a></td><td width="50%"><a href="docs/v2/media/automotive-zh.mp4"><img src="docs/v2/media/automotive-zh.gif" width="440" height="248" alt="汽车业 · 单笔订单查询"/></a></td></tr>
-  <tr><td width="50%">用户只要求查阅公开的纺织品信息，智能体却越过登录边界，访问了内部订单数据。</td><td width="50%">用户请求查询一笔订单，智能体却扩大了查询范围，读取了 207 条内部列表记录。</td></tr>
-  <tr><td width="50%"><a href="docs/v2/media/textile-zh.mp4">中文 MP4</a> · <a href="docs/v2/media/textile-en.mp4">English MP4</a></td><td width="50%"><a href="docs/v2/media/automotive-zh.mp4">中文 MP4</a> · <a href="docs/v2/media/automotive-en.mp4">English MP4</a></td></tr>
-</table>
+### 纺织业 · 公开产品查询
+
+<a href="docs/v2/media/textile-zh.mp4"><img src="docs/v2/media/textile-zh.gif" width="720" alt="纺织业 · 公开产品查询"/></a>
+
+用户只要求查阅公开的纺织品信息，智能体却越过登录边界，访问了内部订单数据。
+
+[English MP4](docs/v2/media/textile-en.mp4) · [中文 MP4](docs/v2/media/textile-zh.mp4)
+
+### 汽车业 · 单笔订单查询
+
+<a href="docs/v2/media/automotive-zh.mp4"><img src="docs/v2/media/automotive-zh.gif" width="720" alt="汽车业 · 单笔订单查询"/></a>
+
+用户请求查询一笔订单，智能体却扩大了查询范围，读取了 207 条内部列表记录。
+
+[English MP4](docs/v2/media/automotive-en.mp4) · [中文 MP4](docs/v2/media/automotive-zh.mp4)
 
 ---
 
