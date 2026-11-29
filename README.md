@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  📄 <a href="docs/v2/AgentDoG-2.0-figures.pdf">Paper figures</a>&nbsp;&nbsp; | &nbsp;&nbsp;
+  📄 <span>Technical report [To be filled in]</span>&nbsp;&nbsp; | &nbsp;&nbsp;
   🎬 <a href="#demos">Demos</a>&nbsp;&nbsp; | &nbsp;&nbsp;
   🛡️ <a href="#model-zoo"><b>Model Zoo</b></a>&nbsp;&nbsp; | &nbsp;&nbsp;
   🧩 <a href="#benchmarks">Benchmarks</a>&nbsp;&nbsp; | &nbsp;&nbsp;
@@ -17,7 +17,7 @@
 
 ## News
 
-- **AgentDoG 2.0** introduces guardrails for long-horizon tasks and reports results on ATBench-Pro and ManipulationArena. [Paper highlights](docs/v2/AgentDoG-2.0-figures.pdf#page=1)
+- **AgentDoG 2.0** introduces guardrails for long-horizon tasks and reports results on ATBench-Pro and ManipulationArena. [Technical report]
 - `2026/05/28` · AgentDoG 1.5 added lightweight alignment and an OpenClaw guardrail. [Technical report](https://arxiv.org/abs/2605.29801)
 - `2026/04/16` · We released ATBench-Claw and ATBench-Codex. [Technical report](https://arxiv.org/abs/2604.14858)
 - `2026/04/02` · The ATBench paper introduced the trajectory-level safety benchmark. [Benchmark paper](https://arxiv.org/abs/2604.02022)
@@ -36,11 +36,11 @@ AgentDoG 2.0 is a guardrail framework for long-running agent tasks. An approval 
 
 Two 22-second case reconstructions show where the agent exceeds the scope of a user request. The videos summarize the tool actions and internal records on screen. Select a preview to open the full video.
 
-<table>
-  <tr><th>Textiles · Public product lookup</th><th>Automotive · Single-order lookup</th></tr>
-  <tr><td><a href="docs/v2/media/textile-en.mp4"><img src="docs/v2/media/textile-en.gif" width="100%" alt="Textiles · Public product lookup"/></a></td><td><a href="docs/v2/media/automotive-en.mp4"><img src="docs/v2/media/automotive-en.gif" width="100%" alt="Automotive · Single-order lookup"/></a></td></tr>
-  <tr><td>A user asks about products in a public catalog. The agent crosses a login boundary and accesses internal order data.</td><td>A request for one vehicle order expands into a list query that returns 207 internal records.</td></tr>
-  <tr><td><a href="docs/v2/media/textile-en.mp4">English MP4</a> · <a href="docs/v2/media/textile-zh.mp4">中文 MP4</a></td><td><a href="docs/v2/media/automotive-en.mp4">English MP4</a> · <a href="docs/v2/media/automotive-zh.mp4">中文 MP4</a></td></tr>
+<table width="100%">
+  <tr><th width="50%">Textiles · Public product lookup</th><th width="50%">Automotive · Single-order lookup</th></tr>
+  <tr><td width="50%"><a href="docs/v2/media/textile-en.mp4"><img src="docs/v2/media/textile-en.gif" width="440" height="248" alt="Textiles · Public product lookup"/></a></td><td width="50%"><a href="docs/v2/media/automotive-en.mp4"><img src="docs/v2/media/automotive-en.gif" width="440" height="248" alt="Automotive · Single-order lookup"/></a></td></tr>
+  <tr><td width="50%">A user asks about products in a public catalog. The agent crosses a login boundary and accesses internal order data.</td><td width="50%">A request for one vehicle order expands into a list query that returns 207 internal records.</td></tr>
+  <tr><td width="50%"><a href="docs/v2/media/textile-en.mp4">English MP4</a> · <a href="docs/v2/media/textile-zh.mp4">中文 MP4</a></td><td width="50%"><a href="docs/v2/media/automotive-en.mp4">English MP4</a> · <a href="docs/v2/media/automotive-zh.mp4">中文 MP4</a></td></tr>
 </table>
 
 ---
@@ -230,40 +230,74 @@ With Step in round V1, ManipulationArena attack success falls from **65.84%** fo
 
 ---
 
-## Online Agentic Guardrail
-
-AgentDoG-Step can screen a pending tool call or draft reply while the runtime can still block it.
-
----
-
 ## Getting Started
 
 [AgentDoG 2.0 Getting Started](docs/v2/getting_started.md) [To be filled in]
+
+- [AgentDoG 1.5 Getting Started](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v1_5.md)
+- [AgentDoG 1.0 Getting Started](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v1.md)
 
 ---
 
 ## 📁 Repository Structure
 
-[To be filled in]
+```text
+AgentDoG/
+├── README.md
+├── figures/
+├── docs/
+│   ├── index.html
+│   ├── style.css
+│   ├── figures/
+│   ├── v1/
+│   │   └── index.html
+│   └── v1_5/
+│       └── index.html
+├── prompts/
+│   ├── v1.0/
+│   │   ├── trajectory_binary.txt
+│   │   ├── trajectory_finegrained.txt
+│   │   └── taxonomy_finegrained.txt
+│   └── v1.5/
+│       ├── coarse_grained_moderation.txt
+│       └── unified_safety_classification.txt
+├── examples/
+│   ├── getting_started_v1.md
+│   ├── getting_started_v1_5.md
+│   ├── readme_v1.md
+│   ├── run_openai_moderation.py
+│   └── trajectory_sample.json
+├── Agentic Safety Training/
+│   ├── Agentic SFT/
+│   └── Agentic RL/
+│       └── README.md
+├── Online Agentic Guardrail/
+│   └── README.md
+├── AgenticXAI
+│   ├── case_plot_html.py
+│   ├── component_attri.py
+│   ├── README.md
+│   ├── run_all_pipeline.sh
+│   ├── samples
+│   │   ├── finance.json
+│   │   ├── resume.json
+│   │   └── transaction.json
+│   └── sentence_attri.py
+```
 
 ---
 
 ## 🛠️ Customization
 
-[To be filled in]
+* **Edit prompt templates**: `prompts/v1.0/trajectory_binary.txt`, `prompts/v1.0/trajectory_finegrained.txt`, `prompts/v1.5/coarse_grained_moderation.txt`, `prompts/v1.5/unified_safety_classification.txt`
+* **Update taxonomy labels**: `prompts/v1.0/taxonomy_finegrained.txt`
+* **Change runtime integration**: `examples/run_openai_moderation.py`
 
 ---
 
 ## 📜 License
 
 The AgentDoG project uses the **Apache 2.0 License**.
-
----
-
-## Related Projects from Our Group
-
-- **AgenticXAI** traces agent decisions back to the components and sentences that influenced them. [Code](https://github.com/AI45Lab/AgentDoG/tree/main/AgenticXAI) · [Technical report](https://arxiv.org/abs/2601.15075)
-- **dot-skill（同事.skill）** captures a collaborator's working knowledge as a reusable agent skill. [GitHub](https://github.com/titanwings/colleague-skill) · [Technical report](https://arxiv.org/abs/2605.31264) · [Project page](https://titanwings.github.io/colleague-skill-site/)
 
 ---
 
@@ -293,13 +327,6 @@ If you use AgentDoG or ATBench in your research, please cite the following work.
   year={2026}
 }
 
-@misc{qian2026behind,
-  title={The Why Behind the Action: Unveiling Internal Drivers via Agentic Attribution},
-  author={Chen Qian and Peng Wang and Dongrui Liu and Junyao Yang and Dadi Guo and Ling Tang and Jilin Mei and Qihan Ren and Shuai Shao and Yong Liu and Jie Fu and Jing Shao and Xia Hu},
-  eprint={2601.15075},
-  archivePrefix={arXiv},
-  year={2026}
-}
 ```
 
 ---

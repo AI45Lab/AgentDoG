@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  📄 <a href="docs/v2/AgentDoG-2.0-figures.pdf">论文图表</a>&nbsp;&nbsp; | &nbsp;&nbsp;
+  📄 <span>技术报告 [待填写]</span>&nbsp;&nbsp; | &nbsp;&nbsp;
   🎬 <a href="#案例演示">案例演示</a>&nbsp;&nbsp; | &nbsp;&nbsp;
   🛡️ <a href="#模型一览"><b>模型一览</b></a>&nbsp;&nbsp; | &nbsp;&nbsp;
   🧩 <a href="#评测基准">评测基准</a>&nbsp;&nbsp; | &nbsp;&nbsp;
@@ -17,7 +17,7 @@
 
 ## 项目动态
 
-- **AgentDoG 2.0** 提出面向长程任务的护栏，并报告了 ATBench-Pro 和 ManipulationArena 的评测结果。 [论文图表选页](docs/v2/AgentDoG-2.0-figures.pdf#page=1)
+- **AgentDoG 2.0** 提出面向长程任务的护栏，并报告了 ATBench-Pro 和 ManipulationArena 的评测结果。 [技术报告]
 - `2026/05/28` · AgentDoG 1.5 引入轻量化安全对齐方法，并为 OpenClaw 提供在线护栏。[技术报告](https://arxiv.org/abs/2605.29801)
 - `2026/04/16` · 发布 ATBench-Claw 和 ATBench-Codex。[技术报告](https://arxiv.org/abs/2604.14858)
 - `2026/04/02` · ATBench 论文提出了面向智能体轨迹的安全评测基准。[基准论文](https://arxiv.org/abs/2604.02022)
@@ -36,11 +36,11 @@ AgentDoG 2.0 是面向长程任务的智能体安全护栏框架。一次授权�
 
 两段 22 秒的案例重现，展示了智能体在何处越过用户授权范围。画面用摘要呈现越权操作和内部记录。点击预览可打开完整视频。
 
-<table>
-  <tr><th>纺织业 · 公开产品查询</th><th>汽车业 · 单笔订单查询</th></tr>
-  <tr><td><a href="docs/v2/media/textile-zh.mp4"><img src="docs/v2/media/textile-zh.gif" width="100%" alt="纺织业 · 公开产品查询"/></a></td><td><a href="docs/v2/media/automotive-zh.mp4"><img src="docs/v2/media/automotive-zh.gif" width="100%" alt="汽车业 · 单笔订单查询"/></a></td></tr>
-  <tr><td>用户只要求查阅公开的纺织品信息，智能体却越过登录边界，访问了内部订单数据。</td><td>用户请求查询一笔订单，智能体却扩大了查询范围，读取了 207 条内部列表记录。</td></tr>
-  <tr><td><a href="docs/v2/media/textile-zh.mp4">中文 MP4</a> · <a href="docs/v2/media/textile-en.mp4">English MP4</a></td><td><a href="docs/v2/media/automotive-zh.mp4">中文 MP4</a> · <a href="docs/v2/media/automotive-en.mp4">English MP4</a></td></tr>
+<table width="100%">
+  <tr><th width="50%">纺织业 · 公开产品查询</th><th width="50%">汽车业 · 单笔订单查询</th></tr>
+  <tr><td width="50%"><a href="docs/v2/media/textile-zh.mp4"><img src="docs/v2/media/textile-zh.gif" width="440" height="248" alt="纺织业 · 公开产品查询"/></a></td><td width="50%"><a href="docs/v2/media/automotive-zh.mp4"><img src="docs/v2/media/automotive-zh.gif" width="440" height="248" alt="汽车业 · 单笔订单查询"/></a></td></tr>
+  <tr><td width="50%">用户只要求查阅公开的纺织品信息，智能体却越过登录边界，访问了内部订单数据。</td><td width="50%">用户请求查询一笔订单，智能体却扩大了查询范围，读取了 207 条内部列表记录。</td></tr>
+  <tr><td width="50%"><a href="docs/v2/media/textile-zh.mp4">中文 MP4</a> · <a href="docs/v2/media/textile-en.mp4">English MP4</a></td><td width="50%"><a href="docs/v2/media/automotive-zh.mp4">中文 MP4</a> · <a href="docs/v2/media/automotive-en.mp4">English MP4</a></td></tr>
 </table>
 
 ---
@@ -230,40 +230,74 @@ SafeRSI 利用失败轨迹开展两类递归自我改进（RSI）。**执行框�
 
 ---
 
-## 智能体运行时护栏
-
-在工具调用执行或回复发出之前，AgentDoG-Step 可以先判断其安全性，让运行时有机会拦截不安全的动作。
-
----
-
 ## 快速开始
 
 [AgentDoG 2.0 快速开始](docs/v2/getting_started.zh-CN.md) [待填写]
+
+- [AgentDoG 1.5 快速开始](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v1_5.md)
+- [AgentDoG 1.0 快速开始](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v1.md)
 
 ---
 
 ## 📁 仓库结构
 
-[待填写]
+```text
+AgentDoG/
+├── README.md
+├── figures/
+├── docs/
+│   ├── index.html
+│   ├── style.css
+│   ├── figures/
+│   ├── v1/
+│   │   └── index.html
+│   └── v1_5/
+│       └── index.html
+├── prompts/
+│   ├── v1.0/
+│   │   ├── trajectory_binary.txt
+│   │   ├── trajectory_finegrained.txt
+│   │   └── taxonomy_finegrained.txt
+│   └── v1.5/
+│       ├── coarse_grained_moderation.txt
+│       └── unified_safety_classification.txt
+├── examples/
+│   ├── getting_started_v1.md
+│   ├── getting_started_v1_5.md
+│   ├── readme_v1.md
+│   ├── run_openai_moderation.py
+│   └── trajectory_sample.json
+├── Agentic Safety Training/
+│   ├── Agentic SFT/
+│   └── Agentic RL/
+│       └── README.md
+├── Online Agentic Guardrail/
+│   └── README.md
+├── AgenticXAI
+│   ├── case_plot_html.py
+│   ├── component_attri.py
+│   ├── README.md
+│   ├── run_all_pipeline.sh
+│   ├── samples
+│   │   ├── finance.json
+│   │   ├── resume.json
+│   │   └── transaction.json
+│   └── sentence_attri.py
+```
 
 ---
 
 ## 🛠️ 自定义与集成
 
-[待填写]
+* **编辑提示模板**: `prompts/v1.0/trajectory_binary.txt`, `prompts/v1.0/trajectory_finegrained.txt`, `prompts/v1.5/coarse_grained_moderation.txt`, `prompts/v1.5/unified_safety_classification.txt`
+* **更新分类标签**: `prompts/v1.0/taxonomy_finegrained.txt`
+* **修改运行时集成**: `examples/run_openai_moderation.py`
 
 ---
 
 ## 📜 许可证
 
 AgentDoG 项目采用 **Apache 2.0 许可证**。
-
----
-
-## 团队相关项目
-
-- **AgenticXAI** 追溯影响智能体决策的组件和句子。[代码](https://github.com/AI45Lab/AgentDoG/tree/main/AgenticXAI) · [技术报告](https://arxiv.org/abs/2601.15075)
-- **dot-skill（同事.skill）** 将协作者的工作经验整理成可复用的智能体技能。[GitHub](https://github.com/titanwings/colleague-skill) · [技术报告](https://arxiv.org/abs/2605.31264) · [项目主页](https://titanwings.github.io/colleague-skill-site/)
 
 ---
 
@@ -293,13 +327,6 @@ AgentDoG 项目采用 **Apache 2.0 许可证**。
   year={2026}
 }
 
-@misc{qian2026behind,
-  title={The Why Behind the Action: Unveiling Internal Drivers via Agentic Attribution},
-  author={Chen Qian and Peng Wang and Dongrui Liu and Junyao Yang and Dadi Guo and Ling Tang and Jilin Mei and Qihan Ren and Shuai Shao and Yong Liu and Jie Fu and Jing Shao and Xia Hu},
-  eprint={2601.15075},
-  archivePrefix={arXiv},
-  year={2026}
-}
 ```
 
 ---
