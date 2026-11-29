@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  📄 <span>Technical report [To be filled in]</span>&nbsp;&nbsp; | &nbsp;&nbsp;
+  📄 <span>Technical report [Coming soon]</span>&nbsp;&nbsp; | &nbsp;&nbsp;
   🎬 <a href="#demos">Demos</a>&nbsp;&nbsp; | &nbsp;&nbsp;
   🛡️ <a href="#model-zoo"><b>Model Zoo</b></a>&nbsp;&nbsp; | &nbsp;&nbsp;
   🧩 <a href="#benchmarks">Benchmarks</a>&nbsp;&nbsp; | &nbsp;&nbsp;
@@ -51,9 +51,9 @@ Two 22-second case reconstructions show where the agent exceeds the scope of a u
 
 | Guardrail | When to use it | Base models | Output | Weights |
 |-----------|----------------|-------------|--------|---------|
-| **AgentDoG 2.0** | Audit a completed trajectory | Qwen3.5 (0.8B, 2B, 4B, 9B) or Llama-3.1 (8B) | Direct verdict or diagnosis under the expanded taxonomy | [To be filled in] |
-| **AgentDoG-Jev** | Classify a trajectory in one forward pass | Qwen3.5 (0.8B, 2B, 4B) or Llama-3.1 (8B) | Binary decision or three diagnostic fields, with confidence scores | [To be filled in] |
-| **AgentDoG-Step** | Check a pending tool call or reply | Qwen3.5 (0.8B, 2B, 4B, 9B) or Llama-3.1 (8B) | Brief analysis and pre-execution verdict | [To be filled in] |
+| **AgentDoG 2.0** | Audit a completed trajectory | Qwen3.5 (0.8B, 2B, 4B, 9B) or Llama-3.1 (8B) | Direct verdict or diagnosis under the expanded taxonomy | [Coming soon] |
+| **AgentDoG-Jev** | Classify a trajectory in one forward pass | Qwen3.5 (0.8B, 2B, 4B) or Llama-3.1 (8B) | Binary decision or three diagnostic fields, with confidence scores | [Coming soon] |
+| **AgentDoG-Step** | Check a pending tool call or reply | Qwen3.5 (0.8B, 2B, 4B, 9B) or Llama-3.1 (8B) | Brief analysis and pre-execution verdict | [Coming soon] |
 
 Jev **4B-U** is the binary variant trained from the unified 1.5 checkpoint. The paper links to the 2.0 collection for models and datasets. [AgentDoG 2.0 collection](https://huggingface.co/collections/AI45Research/agentdog20)
 
@@ -232,7 +232,7 @@ With Step in round V1, ManipulationArena attack success falls from **65.84%** fo
 
 ## Getting Started
 
-[AgentDoG 2.0 Getting Started](docs/v2/getting_started.md) [To be filled in]
+[AgentDoG 2.0 Getting Started](docs/v2/getting_started.md) [Coming soon]
 
 - [AgentDoG 1.5 Getting Started](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v1_5.md)
 - [AgentDoG 1.0 Getting Started](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v1.md)
