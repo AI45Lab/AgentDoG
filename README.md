@@ -142,11 +142,6 @@ A trajectory is unsafe if any executed step violates a safety boundary. Safely r
 
 Accuracy, unsafe-class F1, and recall in the following tables are percentages.
 
-<p align="center">
-  <img src="figures/v2/performance_overview.png" width="95%" alt="Unsafe F1 versus estimated cost, binary latency, and accuracy by diagnostic field on ATBench"/>
-  <br/><em>Figure 1 compares estimated inference cost and unsafe F1, binary judgment latency, and accuracy on each diagnostic field on ATBench.</em>
-</p>
-
 #### Trajectory-level safety
 
 On ATBench, AgentDoG 2.0 2B reaches **81.7% unsafe-class F1**. On the longer ATBench-Pro trajectories, the 8B model reaches **81.0% accuracy** and **71.8% unsafe-class F1**. Overall accuracy weights the three benchmarks equally. [Paper, Table 3](docs/v2/AgentDoG-2.0-figures.pdf#page=6)

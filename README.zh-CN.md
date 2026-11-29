@@ -142,11 +142,6 @@ ManipulationArena 在来自 AppWorld、GAIA2、τ-bench、MedAgent 和 HealthAge
 
 下列表格中的准确率、不安全类 F1 和召回率均以百分比表示。
 
-<p align="center">
-  <img src="figures/v2/performance_overview.png" width="95%" alt="ATBench 上不安全类 F1 与估算成本、二分类延迟，以及三个诊断字段的准确率"/>
-  <br/><em>图 1 在 ATBench 上比较了推理成本与不安全类 F1、二分类耗时，以及各诊断字段的准确率。</em>
-</p>
-
 #### 轨迹级安全判定
 
 在 ATBench 上，AgentDoG 2.0 2B 的不安全类 F1 为 **81.7%**。在上下文更长的 ATBench-Pro 上，8B 版本的准确率为 **81.0%**，不安全类 F1 为 **71.8%**。总体准确率是三个基准准确率的等权平均。 [论文表 3](docs/v2/AgentDoG-2.0-figures.pdf#page=6)
