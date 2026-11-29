@@ -32,6 +32,10 @@ AgentDoG 2.0 是面向长程任务的智能体安全护栏框架。一次授权�
 - 🛡️ **三款护栏**分别用于直接诊断完整轨迹（AgentDoG 2.0）、一次前向计算完成轨迹分类（AgentDoG-Jev），以及在执行前判断单个动作是否安全（AgentDoG-Step）。
 - 🔁 **SafeRSI** 将递归自我改进（RSI）用于智能体安全训练。执行框架（harness）与策略模型根据失败轨迹协同自进化，每轮同时评估安全性和任务完成能力。
 
+<p align="center">
+  <a href="figures/v2/abstract.png"><img src="figures/v2/abstract.png" width="100%" alt="AgentDoG 2.0 摘要总览图：ATBench F1 与成本、推理延迟及细粒度风险诊断"/></a>
+</p>
+
 ## 案例演示
 
 两段 22 秒的案例重现，展示了智能体在何处越过用户授权范围。画面用摘要呈现越权操作和内部记录。点击预览可打开完整视频。

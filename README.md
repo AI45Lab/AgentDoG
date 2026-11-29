@@ -32,6 +32,10 @@ AgentDoG 2.0 is a guardrail framework for long-running agent tasks. An approval 
 - 🛡️ **Three guardrails** cover direct trajectory diagnosis (AgentDoG 2.0), single-pass trajectory classification (AgentDoG-Jev), and pre-execution action checks (AgentDoG-Step).
 - 🔁 **SafeRSI** applies recursive self-improvement (RSI) to both the harness and the policy model. Failure traces guide each round, and evaluation tracks safety alongside task utility.
 
+<p align="center">
+  <a href="figures/v2/abstract.png"><img src="figures/v2/abstract.png" width="100%" alt="AgentDoG 2.0 abstract overview: ATBench F1 and cost, inference latency, and fine-grained risk diagnosis"/></a>
+</p>
+
 ## Demos
 
 Two 22-second case reconstructions show where the agent exceeds the scope of a user request. The videos summarize the tool actions and internal records on screen. Select a preview to open the full video.
