@@ -198,7 +198,7 @@ The three pre-execution benchmarks are TS-Bench-Dojo (1,220 steps), TS-Bench-ASB
 
 ---
 
-## Agentic Safety Training
+## SafeRSI
 
 SafeRSI uses failure traces for two forms of recursive self-improvement (RSI). **Harness self-improvement** translates observed failures into rules or runtime checks and validates them on held-out cases. **Policy model self-improvement** preserves the history before a failure and trains the model on reviewed, safer continuations. AgentDoG-Step can check the updated policy’s proposed actions before execution.
 
