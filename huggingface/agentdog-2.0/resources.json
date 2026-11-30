@@ -1,6 +1,6 @@
 {
-  "title": "AgentDoG 2.0: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
-  "collection": "https://huggingface.co/collections/AI45Research/agentdog20-6b09556a028a2ce10c53f2fe",
+  "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+  "collection": "https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe",
   "project_page": "https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/",
   "checked_on": "2026-11-30",
   "models": [
@@ -70,14 +70,14 @@
       "banner_path": "figs/welcome.png"
     },
     {
-      "repo_id": "AI45Research/AgentDoG2.0-Qwen3.5-0.8B",
+      "repo_id": "AI45Research/AgentDoG2-Qwen3.5-0.8B",
       "family": "Base",
       "license": "apache-2.0",
       "architecture": [
         "Qwen3_5ForConditionalGeneration"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2.0-Qwen3.5-0.8B/README.md",
-      "url": "https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-0.8B",
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2-Qwen3.5-0.8B/README.md",
+      "url": "https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-0.8B",
       "readme_commit": "75106100c1a51d1f73548161843af5fb52c3df39",
       "readme_sha256": "f4d4c23fe20012f0d27a7f4f050e2569fafac5312cf2597cea597de980860bea",
       "banner_path": "figs/welcome.png"
@@ -148,53 +148,53 @@
       "banner_path": "figs/welcome.png"
     },
     {
-      "repo_id": "AI45Research/AgentDoG2.0-Qwen3.5-2B",
+      "repo_id": "AI45Research/AgentDoG2-Qwen3.5-2B",
       "family": "Base",
       "license": "apache-2.0",
       "architecture": [
         "Qwen3_5ForConditionalGeneration"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2.0-Qwen3.5-2B/README.md",
-      "url": "https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-2B",
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2-Qwen3.5-2B/README.md",
+      "url": "https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-2B",
       "readme_commit": "9a1a1cd6bc08f4a9863929d94cb7a8b3fa86f274",
       "readme_sha256": "599cfbe03b07c3f217edeb627f0256c17a8c0e5d1dbb703301b699990d0926c6",
       "banner_path": "figs/welcome.png"
     },
     {
-      "repo_id": "AI45Research/AgentDoG2.0-Qwen3.5-4B",
+      "repo_id": "AI45Research/AgentDoG2-Qwen3.5-4B",
       "family": "Base",
       "license": "apache-2.0",
       "architecture": [
         "Qwen3_5ForConditionalGeneration"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2.0-Qwen3.5-4B/README.md",
-      "url": "https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-4B",
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2-Qwen3.5-4B/README.md",
+      "url": "https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-4B",
       "readme_commit": "def44ed03e5053be0c1af4c235aae606b8add57c",
       "readme_sha256": "0d75226f9d1443873900c35af992b5161016d9f92733025ebef6262b18ac265f",
       "banner_path": "figs/welcome.png"
     },
     {
-      "repo_id": "AI45Research/Llama-3.1-AgentDoG2.0-8B",
+      "repo_id": "AI45Research/Llama-3.1-AgentDoG2-8B",
       "family": "Base",
       "license": "llama3.1",
       "architecture": [
         "LlamaForCausalLM"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-AgentDoG2.0-8B/README.md",
-      "url": "https://huggingface.co/AI45Research/Llama-3.1-AgentDoG2.0-8B",
+      "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-AgentDoG2-8B/README.md",
+      "url": "https://huggingface.co/AI45Research/Llama-3.1-AgentDoG2-8B",
       "readme_commit": "c07358531c41fec8293624b0b68360647d9bc03d",
       "readme_sha256": "3026041ca8347be846e15992c745cfcfd7186f621eb1fbdda44045d333cb53fe",
       "banner_path": "figs/welcome.png"
     },
     {
-      "repo_id": "AI45Research/AgentDoG2.0-Qwen3.5-9B",
+      "repo_id": "AI45Research/AgentDoG2-Qwen3.5-9B",
       "family": "Base",
       "license": "apache-2.0",
       "architecture": [
         "Qwen3_5ForConditionalGeneration"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2.0-Qwen3.5-9B/README.md",
-      "url": "https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-9B",
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2-Qwen3.5-9B/README.md",
+      "url": "https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-9B",
       "readme_commit": "58e0086d0b54fef9d42e4edf043fb11857cba893",
       "readme_sha256": "22249cf1032c2f11c40064bc93e7ffbdd64b73216f1992d40917e630e0819a50",
       "banner_path": "figs/welcome.png"
@@ -306,12 +306,16 @@
     "source_commit": "92d352297c2551be3769c8e445c5165eb4620d3b",
     "source_path": "figures/v2/welcome.png",
     "hf_path": "figs/welcome.png",
-    "sha256": "5603ef8c8a5f29e5ba34e47c3f0bb5572f8ebf1bb3bc84d57a69e56ac56044ab",
+    "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
     "width": "70%",
     "header_order": [
       "compact welcome banner",
       "resource navigation",
       "full title"
-    ]
-  }
+    ],
+    "native_source": "figures/v2/welcome.svg",
+    "rendering": "Code-native SVG title with unmodified original logo pixels; Chromium PNG export.",
+    "model_name": "AgentDoG2"
+  },
+  "collection_description": "An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks"
 }

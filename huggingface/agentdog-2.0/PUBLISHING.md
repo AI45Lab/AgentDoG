@@ -1,10 +1,10 @@
-# Maintaining AgentDoG 2.0 on Hugging Face
+# Maintaining AgentDoG2 on Hugging Face
 
 ## Canonical title and release state
 
-**AgentDoG 2.0: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks**
+**AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks**
 
-This title is shared by the collection description, model-card headers, GitHub README and project-page heading. The public collection is [AgentDoG2.0](https://huggingface.co/collections/AI45Research/agentdog20-6b09556a028a2ce10c53f2fe).
+This title is shared by the collection description, model-card headers, GitHub README and project-page heading. The public collection is [AgentDoG2](https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe).
 
 The 21 model repositories have weights, configurations and tokenizers. All 21 model READMEs and both benchmark cards are published on Hugging Face and mirrored in this GitHub directory. The collection contains all 23 resources. Dataset files, packaged splits/schema and data-specific licenses remain in preparation. Do not reuse the old blanket “models in preparation” statement.
 
@@ -36,6 +36,6 @@ The new technical report has no verified public arXiv URL or final BibTeX entry.
 
 ## Header alignment
 
-The visual reference is the official 2.0 README at `Qin-Roy/AgentDoG`, commit `92d352297c2551be3769c8e445c5165eb4620d3b`. Every model and dataset card packages the exact `figures/v2/welcome.png` artwork as `figs/welcome.png` and displays it at 70% width before the resource navigation and title. Large architecture figures belong in the method section. Source-code links remain `AI45Lab/AgentDoG`, matching the official README.
+The visual reference is the official AgentDoG2 README at `Qin-Roy/AgentDoG`, commit `92d352297c2551be3769c8e445c5165eb4620d3b`. Every model and dataset card packages the exact `figures/v2/welcome.png` artwork as `figs/welcome.png` and displays it at 70% width before the resource navigation and title. Large architecture figures belong in the method section. Source-code links remain `AI45Lab/AgentDoG`, matching the official README.
 
-Keep real checkpoint Quickstarts and checkpoint-specific license metadata. The reference's 2.0 Getting Started file and technical report are still marked Coming soon; older paper citations are not 2.0 report citations. Model-wide evaluation scopes remain explicit, including 319 fully labeled unsafe trajectories for Jev's ATBench-Pro fine-grained evaluation.
+Keep real checkpoint Quickstarts and checkpoint-specific license metadata. The reference's AgentDoG2 Getting Started file and technical report are still marked Coming soon; older paper citations are not AgentDoG2 report citations. Model-wide evaluation scopes remain explicit, including 319 fully labeled unsafe trajectories for Jev's ATBench-Pro fine-grained evaluation.

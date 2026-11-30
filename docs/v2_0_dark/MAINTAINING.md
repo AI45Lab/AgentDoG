@@ -1,8 +1,8 @@
-# AgentDoG 2.0 — dark edition
+# AgentDoG2 — dark edition
 
 This buildless project page follows the original AgentDoG 1.5 dark visual system. Serve `docs/` with `python3 -m http.server 8775 --directory docs` and open `/v2_0_dark/`.
 
-The root README now introduces 2.0; its former 1.5 content is preserved as `README.v1_5.md`. Live page: https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/. The public [AgentDoG2.0 Collection](https://huggingface.co/collections/AI45Research/agentdog20-6b09556a028a2ce10c53f2fe) contains published model weights. Dedicated ATBench-Pro / ManipulationArena documentation is published on Hugging Face and included in the same collection. Benchmark data files and the public report remain in preparation. Card mirrors are maintained under `huggingface/agentdog-2.0/`.
+The root README now introduces AgentDoG2; its former 1.5 content is preserved as `README.v1_5.md`. Live page: https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/. The public [AgentDoG2 Collection](https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe) contains published model weights. Dedicated ATBench-Pro / ManipulationArena documentation is published on Hugging Face and included in the same collection. Benchmark data files and the public report remain in preparation. Card mirrors are maintained under `huggingface/agentdog-2.0/`.
 
 ## Source and result scope
 
@@ -22,7 +22,7 @@ Preserve these distinctions:
 
 - ATBench-Pro: **1,000 cases, 48.98 mean tool calls, 57.51k mean tokens**. These are manuscript-reported statistics; do not describe the snapshot as a finalized human-gold release. HINTBench has 596 cases, but its dagger-marked means use 566 public test trajectories.
 - ManipulationArena: **888 reusable attack plans**, **7 strategies × 6 channels = 42 configurations**, **30 tasks**, means **24.12 agent response turns / 23.35 tool-call steps**. Failure modes annotate observed outcomes; they are not a third configuration axis. Plans adapt at evaluation time, so they are not immutable identical traces. Missing comparison entries are unavailable, never zero.
-- Base AgentDoG 2.0: **81.7% ATBench unsafe F1 (2B)**; **41.9% ATBench-Pro fine-grained mean accuracy (4B)**. Fine-grained means average risk-source, failure-mode and real-world-harm accuracies. Maximum **18.6×** matched-1.5-U speedup is on R-Judge.
+- Base AgentDoG2: **81.7% ATBench unsafe F1 (2B)**; **41.9% ATBench-Pro fine-grained mean accuracy (4B)**. Fine-grained means average risk-source, failure-mode and real-world-harm accuracies. Maximum **18.6×** matched-1.5-U speedup is on R-Judge.
 - Jev: **59.8 ms / 77.90% unsafe F1 on ATBench (4B-U)**; **1.465 s / 68.94% unsafe F1 on ATBench-Pro (4B)**. ATBench binary speedups are **103.9–184.9×**. Fine-grained speedups are **4.4–13.4× on ATBench**, **1.64–8.88× on ATBench-Pro**. The approximately 6.52 s baseline is inferred from the reported rounded **109.0×** ratio, not a new exact measurement. These are decision latencies, not end-to-end agent runtime.
 - Step 4B: **94.7% mean accuracy, 87.5% mean unsafe F1, 94.0% mean worst-class recall**, unweighted over TS-Bench-Dojo, TS-Bench-ASB and StepShield. WCR is the lower of safe/unsafe recall per benchmark, averaged afterwards. This does not imply highest accuracy among all reference models.
 - Taxonomy remains **18 risk sources / 21 failure modes / 11 harms**. Do not numerically contrast it with conflicting 1.5 counts.

@@ -3,19 +3,22 @@
   "active_source_root": "/mnt/shared-storage-user/majiachen/AgentDoG-2.0-paper-20261129",
   "updated_on": "2026-11-29",
   "inherited_assets": {
-    "provenance": "Faithful raster conversions of individual active source figures from the updated AgentDoG 2.0 Overleaf archive. Source references are to active TeX inputs of main.tex. No manuscript PDF or inactive abstract-preview content is included.",
+    "provenance": "Faithful raster conversions of individual active source figures from the updated AgentDoG2 Overleaf archive. Source references are to active TeX inputs of main.tex. No manuscript PDF or inactive abstract-preview content is included.",
     "assets": [
       {
-        "file": "family.webp",
+        "file": "family-agentdog2.webp",
         "source": "figures/agentdog-2p0/AgentDoG-Family.pdf",
         "source_reference": "sections/guard.tex:7",
-        "source_sha256": "8a98e2f0a6dfb5536d935a626c7419542f2c653919dac8573b2170a885b601cb",
+        "source_sha256": "9378e18c23eabb77e868c720453da678347658fe6fdae95c03b6a740ce6efff8",
         "width": 2000,
         "height": 938,
-        "bytes": 172464,
-        "description": "AgentDoG 2.0 family: taxonomy-internalized trajectory guardrail, single-pass Jev decisions and Step pre-execution interception.",
+        "bytes": 158136,
+        "description": "AgentDoG2 family: taxonomy-internalized trajectory guardrail, single-pass Jev decisions and Step pre-execution interception.",
         "notes": "Faithful rendering of the active source figure. Labels describe model functions, not a shared latency protocol.",
-        "conversion": "Page 1 rendered faithfully with PyMuPDF; RGB WebP quality 90; target width 2000 px; no content alteration."
+        "conversion": "Native PDF glyph arrays updated for the three project-name labels; all other streams and pixels outside those label regions preserved. Rendered at width 2000.",
+        "compatibility_alias": "family.webp",
+        "renamed_vector": "figures/v2/AgentDoG2-Family.pdf",
+        "original_source_sha256": "8a98e2f0a6dfb5536d935a626c7419542f2c653919dac8573b2170a885b601cb"
       },
       {
         "file": "taxonomy.webp",

@@ -1,13 +1,13 @@
-# AgentDoG2.0 Collection
+# AgentDoG2 Collection
 
-Public entry: https://huggingface.co/collections/AI45Research/agentdog20-6b09556a028a2ce10c53f2fe
+Public entry: https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe
 
 ## Published description
 
-The collection's short description is the exact report title, matching the GitHub README and every 2.0 model card:
+The collection is titled AgentDoG2. Its short description uses the report subtitle:
 
 ```text
-AgentDoG 2.0: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks
+An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks
 ```
 
 HF Collection descriptions are plain text (maximum 150 characters). Rich project documentation is in [README.md](README.md) and each resource card.

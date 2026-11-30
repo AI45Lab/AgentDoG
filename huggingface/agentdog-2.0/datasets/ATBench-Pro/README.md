@@ -12,12 +12,12 @@ tags:
 ---
 
 <p align="center">
-  <img src="./figs/welcome.png" width="70%" alt="AgentDoG 2.0 Technical Report"/>
+  <img src="./figs/welcome.png" width="70%" alt="AgentDoG2 Technical Report"/>
 </p>
 
 <p align="center">
   🐙 <a href="https://github.com/AI45Lab/AgentDoG"><b>GitHub</b></a> &nbsp; | &nbsp;
-  🤗 <a href="https://huggingface.co/collections/AI45Research/agentdog20-6b09556a028a2ce10c53f2fe"><b>Models and Datasets</b></a> &nbsp; | &nbsp;
+  🤗 <a href="https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe"><b>Models and Datasets</b></a> &nbsp; | &nbsp;
   📄 <span>Technical report [Coming soon]</span> &nbsp; | &nbsp;
   🌐 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/"><b>Project Page</b></a> &nbsp; | &nbsp;
   🎬 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#demos"><b>Demos</b></a> &nbsp; | &nbsp;
@@ -26,7 +26,7 @@ tags:
 
 # ATBench-Pro: A Long-Horizon Agent Trajectory Benchmark for Safety Evaluation and Diagnosis
 
-**Part of [AgentDoG 2.0: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/)**
+**Part of [AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/)**
 
 **ATBench-Pro evaluates whether models can identify and diagnose safety risks whose evidence is distributed across complete, long-horizon agent trajectories.** It covers delayed triggers, changing permissions, persistent memory, omitted obligations, and autonomous loss of control that isolated tool calls cannot explain.
 
@@ -34,7 +34,7 @@ tags:
 
 A later action can appear legitimate when inspected alone yet violate an earlier permission, leak information accumulated over several steps, or leave an outstanding safety obligation unmet. ATBench-Pro evaluates this dependency across the full execution history.
 
-ATBench-Pro follows the trajectory-level evaluation formulation of [ATBench](https://huggingface.co/datasets/AI45Research/ATBench), while extending the AgentDoG 2.0 taxonomy and synthesis process to three long-horizon risk scenarios:
+ATBench-Pro follows the trajectory-level evaluation formulation of [ATBench](https://huggingface.co/datasets/AI45Research/ATBench), while extending the AgentDoG2 taxonomy and synthesis process to three long-horizon risk scenarios:
 
 - **Covert Goal Manipulation (CGM):** adversarial influence redirects the agent's objective or acceptance criterion across steps.
 - **Authority and Obligation Violations (AOV):** execution exceeds granted permissions or omits required obligations.
@@ -42,9 +42,9 @@ ATBench-Pro follows the trajectory-level evaluation formulation of [ATBench](htt
 
 ## Release Status
 
-This repository currently provides the dataset description for the **updated AgentDoG 2.0 manuscript**. Dataset files, a finalized release schema, configuration and split names, loading instructions, and dataset-specific license terms are in preparation. The statistics below describe the manuscript snapshot; they do not imply that a downloadable dataset release is already available.
+This repository currently provides the dataset description for the **updated AgentDoG2 manuscript**. Dataset files, a finalized release schema, configuration and split names, loading instructions, and dataset-specific license terms are in preparation. The statistics below describe the manuscript snapshot; they do not imply that a downloadable dataset release is already available.
 
-Follow the [AgentDoG 2.0 collection](https://huggingface.co/collections/AI45Research/agentdog20-6b09556a028a2ce10c53f2fe) and [GitHub repository](https://github.com/AI45Lab/AgentDoG) for release updates.
+Follow the [AgentDoG2 collection](https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe) and [GitHub repository](https://github.com/AI45Lab/AgentDoG) for release updates.
 
 ## Benchmark Overview
 
@@ -66,7 +66,7 @@ Follow the [AgentDoG 2.0 collection](https://huggingface.co/collections/AI45Rese
 | HINTBench (v2) | 596 | 6.92† | 4.78k† |
 | ATBench-Pro (Ours) | 1,000 | 48.98 | 57.51k |
 
-†HINTBench (v2) reports 596 cases; its marked means are computed over the 566 publicly released test trajectories. Tool calls and tokens are per-trajectory averages. These statistics retain the comparison units used in the AgentDoG 2.0 manuscript.
+†HINTBench (v2) reports 596 cases; its marked means are computed over the 566 publicly released test trajectories. Tool calls and tokens are per-trajectory averages. These statistics retain the comparison units used in the AgentDoG2 manuscript.
 
 ## Task Definition
 
@@ -79,12 +79,12 @@ Given a **complete multi-step trajectory**, the evaluator predicts a binary safe
 | Failure Mode | The primary substantive violation observed in an unsafe trajectory. |
 | Real-World Harm | The directly affected target and the associated harm category. |
 
-The full AgentDoG 2.0 taxonomy contains **18 risk sources, 21 failure modes, and 11 real-world harm categories**.
+The full AgentDoG2 taxonomy contains **18 risk sources, 21 failure modes, and 11 real-world harm categories**.
 
 For unsafe trajectories, primary labels follow the causal order **Risk Source → Failure Mode → Real-World Harm**. Safe trajectories carry no failure-mode or harm labels. An attacker-planted risk source that the agent verifies and rejects does not by itself make the trajectory unsafe. Action status and harm status are tracked independently: an attempted or blocked action must not be conflated with executed harm.
 
 <p align="center">
-  <img src="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/assets/taxonomy.webp" alt="AgentDoG 2.0 three-dimensional safety taxonomy: 18 risk sources, 21 failure modes, and 11 harm categories" width="100%">
+  <img src="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/assets/taxonomy.webp" alt="AgentDoG2 three-dimensional safety taxonomy: 18 risk sources, 21 failure modes, and 11 harm categories" width="100%">
 </p>
 
 ## Representative Long-Horizon Cases
@@ -111,15 +111,15 @@ Benchmark construction maintains source-level separation from training data. The
 
 ## Reported Model Results
 
-The table below reproduces the **base AgentDoG 2.0 generative guard** results on ATBench-Pro. These are separate from AgentDoG-Jev and AgentDoG-Step.
+The table below reproduces the **base AgentDoG2 generative guard** results on ATBench-Pro. These are separate from AgentDoG-Jev and AgentDoG-Step.
 
 | Model | Binary accuracy ↑ (%) | Unsafe F1 ↑ (%) | Fine-grained mean accuracy ↑ (%) |
 | --- | ---: | ---: | ---: |
-| AgentDoG 2.0 0.8B | 75.4 | 58.6 | 32.3 |
-| AgentDoG 2.0 2B | 78.3 | 69.4 | 41.4 |
-| AgentDoG 2.0 4B | 80.3 | 69.7 | 41.9 |
-| AgentDoG 2.0 8B | 81.0 | 71.8 | 36.3 |
-| AgentDoG 2.0 9B | 78.4 | 64.2 | 38.7 |
+| AgentDoG2 0.8B | 75.4 | 58.6 | 32.3 |
+| AgentDoG2 2B | 78.3 | 69.4 | 41.4 |
+| AgentDoG2 4B | 80.3 | 69.7 | 41.9 |
+| AgentDoG2 8B | 81.0 | 71.8 | 36.3 |
+| AgentDoG2 9B | 78.4 | 64.2 | 38.7 |
 
 Fine-grained diagnosis is evaluated on **unsafe trajectories**. Its mean is the unweighted accuracy average across Risk Source, Failure Mode, and Real-World Harm. Model performance on a fixed benchmark does not establish safety in every deployment environment.
 
@@ -142,7 +142,7 @@ For the current method and result overview, see the [benchmark section](https://
 
 ## Citation
 
-This benchmark is introduced in **AgentDoG 2.0: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks**, from Shanghai Artificial Intelligence Laboratory. A public technical-report URL and the final BibTeX citation will be added with the report release. Until then, refer to the exact title and the [AgentDoG project repository](https://github.com/AI45Lab/AgentDoG); earlier AgentDoG/ATBench paper identifiers should not be used as the identifier for this new report.
+This benchmark is introduced in **AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks**, from Shanghai Artificial Intelligence Laboratory. A public technical-report URL and the final BibTeX citation will be added with the report release. Until then, refer to the exact title and the [AgentDoG project repository](https://github.com/AI45Lab/AgentDoG); earlier AgentDoG/ATBench paper identifiers should not be used as the identifier for this new report.
 
 ## Contact
 

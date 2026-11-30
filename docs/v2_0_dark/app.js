@@ -112,8 +112,8 @@
       .getElementById("back-to-top")
       .setAttribute("aria-label", t("Back to top", "回到顶部"));
     document.title = t(
-      "AgentDoG 2.0 | Long-Horizon Agent Safety & Security",
-      "AgentDoG 2.0 | 面向长程任务的智能体安全",
+      "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+      "AgentDoG2 | 面向长程任务的智能体安全",
     );
     renderCase();
     window.AgentDoGDemo?.setPageLanguage(language);
