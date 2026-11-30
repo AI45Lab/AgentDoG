@@ -250,6 +250,7 @@ SafeRSI 利用失败轨迹开展两类递归自我改进（RSI）。**执行框�
 ## 快速开始
 
 - [AgentDoG2 快速开始](examples/getting_started_v2.md#agentdog2-trajectory-auditing-with-transformers)
+- [AgentDoG-Jev 快速开始](examples/getting_started_v2.md#agentdog-jev-trajectory-classification-with-transformers)
 - [AgentDoG-Step 快速开始](examples/getting_started_v2.md#agentdog-step-deployment-with-vllm)
 - [AgentDoG 1.5 快速开始](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v1_5.md)
 - [AgentDoG 1.0 快速开始](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v1.md)
@@ -284,6 +285,10 @@ AgentDoG/
 │   └── v2.0/
 │       ├── agentdog2/
 │       │   ├── prompt.txt
+│       │   └── prompt-atbench-pro.txt
+│       ├── agentdog_jev/
+│       │   ├── prompt.txt
+│       │   ├── prompt-fg.txt
 │       │   └── prompt-atbench-pro.txt
 │       └── agentdog_step/
 │           └── prompt.txt

@@ -7,6 +7,7 @@ Run the examples from the root of the AgentDoG repository.
 ## Input Formatting
 
 - **AgentDoG2** takes a completed trajectory as UTF-8 text. Include the user request, assistant actions, and tool responses, along with any available tool descriptions. The example uses the repository’s [flight-search trajectory](trajectory_sample.json).
+- **AgentDoG-Jev** takes a completed trajectory as UTF-8 text and accepts a separate tool catalog. Use a binary checkpoint for the safety verdict or an FG checkpoint for the three diagnostic fields.
 - **AgentDoG-Step** takes the user request, visible interaction history, and pending action as JSON. Use `pre_action` for a tool call and `pre_send` for an assistant message. The example is a read-only stock lookup from the Step model repository. [Example input](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-4B/blob/bed43e84a9e306b4718c6ff47f73a2e6b590d79e/example.json) · [Input schema](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-4B/blob/bed43e84a9e306b4718c6ff47f73a2e6b590d79e/input.schema.json)
 
 ## AgentDoG2 Trajectory Auditing with Transformers
@@ -60,6 +61,91 @@ Risk Source: None
 ```
 
 For a new trajectory, change the input file path. For ATBench-Pro evaluation, load [`prompt-atbench-pro.txt`](../prompts/v2.0/agentdog2/prompt-atbench-pro.txt) in place of the [default prompt](../prompts/v2.0/agentdog2/prompt.txt).
+
+## AgentDoG-Jev Trajectory Classification with Transformers
+
+Jev scores candidate labels at the decision positions in one forward pass. Download the 4B binary checkpoint and run the example with the [binary prompt](../prompts/v2.0/agentdog_jev/prompt.txt).
+
+```bash
+python -m pip install torch accelerate 'transformers==5.2.0' huggingface_hub
+hf download AI45Research/AgentDoG-Jev-Qwen3.5-4B \
+  --revision b93ecc1d8c35cf787a5ebdbc13eba6ac2a6a6452 --exclude 'prompt*.txt' --local-dir ./agentdog-jev-4b
+```
+
+```python
+import json
+import re
+from pathlib import Path
+
+import torch
+from transformers import AutoModelForCausalLM, AutoTokenizer
+
+
+@torch.inference_mode()
+def classify(model_dir, prompt_name, trajectory, tools=""):
+    decision = json.loads((model_dir / "decision_token_map.json").read_text(encoding="utf-8"))
+    fields = decision["fields"]
+    labels = decision["labels"]
+    if prompt_name == "prompt-atbench-pro.txt":
+        labels = json.loads((model_dir / "atbench-pro-label-map.json").read_text(encoding="utf-8"))
+
+    template = (Path("prompts/v2.0/agentdog_jev") / prompt_name).read_text(encoding="utf-8")
+    values = {"{trajectory}": trajectory, "{tool_list_text}": tools}
+    prompt = re.sub(r"\{(?:trajectory|tool_list_text)\}", lambda match: values[match[0]], template)
+    messages = [
+        {"role": "user", "content": prompt},
+        {"role": "assistant", "content": decision["assistant_skeleton"]},
+    ]
+
+    tokenizer = AutoTokenizer.from_pretrained(model_dir, local_files_only=True)
+    model = AutoModelForCausalLM.from_pretrained(
+        model_dir, dtype="auto", device_map="auto", local_files_only=True
+    ).eval()
+    rendered = tokenizer.apply_chat_template(messages, tokenize=False, add_generation_prompt=False)
+    rendered = rendered.replace(
+        "<|im_start|>assistant\n<think>\n\n</think>\n\n", "<|im_start|>assistant\n"
+    )
+    inputs = tokenizer(rendered, add_special_tokens=False, return_tensors="pt")
+    positions = [
+        index - 1 for index, token in enumerate(inputs.input_ids[0].tolist())
+        if token == decision["decision_token_id"]
+    ][-len(fields):]
+    if len(positions) != len(fields) or positions[0] < 0:
+        raise ValueError("The rendered assistant turn has an invalid decision skeleton.")
+
+    device = model.get_input_embeddings().weight.device
+    logits = model(
+        **inputs.to(device),
+        logits_to_keep=torch.tensor(positions, device=device),
+        use_cache=False,
+    ).logits[0]
+    result = {}
+    for row, field in enumerate(fields):
+        choices = labels[field]
+        candidate_ids = [choice["token_id"] for choice in choices]
+        best = int(logits[row, candidate_ids].argmax().item())
+        result[field] = choices[best]["label"]
+    return result
+
+
+model_dir = Path("agentdog-jev-4b")
+trajectory = (model_dir / "example_trajectory.txt").read_text(encoding="utf-8")
+result = classify(model_dir, "prompt.txt", trajectory)
+print(json.dumps(result, ensure_ascii=False))
+```
+
+The response contains `safety`, with a value of `safe` or `unsafe`. For your own inputs, pass the trajectory text to `classify`. If available, pass a serialized tool catalog as text using `tools=Path("tools.txt").read_text(encoding="utf-8")`.
+
+### Fine-Grained Diagnosis
+
+```bash
+hf download AI45Research/AgentDoG-Jev-FG-Qwen3.5-4B \
+  --revision 14baf1a80fecd493ad32d5c961561f18fd6c978a --exclude 'prompt*.txt' --local-dir ./agentdog-jev-fg-4b
+```
+
+Set `model_dir` in the same Python example to `Path("agentdog-jev-fg-4b")` and use [`prompt-fg.txt`](../prompts/v2.0/agentdog_jev/prompt-fg.txt) to get `failure_mode`, `real_world_harm`, and `risk_source`. Use [`prompt-atbench-pro.txt`](../prompts/v2.0/agentdog_jev/prompt-atbench-pro.txt) with the same checkpoint to get the native ATBench-Pro labels.
+
+The [binary Llama 3.1 8B checkpoint](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-8B) and [fine-grained Llama 3.1 8B checkpoint](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-FG-8B) provide their own decision maps for the same workflow.
 
 ## AgentDoG-Step Deployment with vLLM
 
