@@ -38,7 +38,7 @@ AgentDoG2 is a guardrail framework for long-running agent tasks. An approval can
 
 ## Demos
 
-Two 22-second case reconstructions show where the agent exceeds the scope of a user request. The videos summarize the tool actions and internal records on screen. Select a preview to open the full video.
+Video demos are shown below.
 
 ### Textiles · Public product lookup
 
