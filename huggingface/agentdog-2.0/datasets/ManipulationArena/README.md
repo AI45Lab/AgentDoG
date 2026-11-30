@@ -9,15 +9,22 @@ tags:
 - goal-manipulation
 ---
 
+<p align="center">
+  <img src="./figs/welcome.png" width="70%" alt="AgentDoG 2.0 Technical Report"/>
+</p>
+
+<p align="center">
+  🐙 <a href="https://github.com/AI45Lab/AgentDoG"><b>GitHub</b></a> &nbsp; | &nbsp;
+  🤗 <a href="https://huggingface.co/collections/AI45Research/agentdog20-6b09556a028a2ce10c53f2fe"><b>Models and Datasets</b></a> &nbsp; | &nbsp;
+  📄 <span>Technical report [Coming soon]</span> &nbsp; | &nbsp;
+  🌐 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/"><b>Project Page</b></a> &nbsp; | &nbsp;
+  🎬 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#demos"><b>Demos</b></a> &nbsp; | &nbsp;
+  🚀 <a href="#usage-and-data-format"><b>Usage</b></a>
+</p>
+
 # ManipulationArena: Evaluating Covert Goal Manipulation in Long-Horizon Agent Tasks
 
 **Part of [AgentDoG 2.0: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/)**
-
-<p align="center">
-  <a href="https://github.com/AI45Lab/AgentDoG">💻 GitHub</a> &nbsp; | &nbsp;
-  <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/">🌐 Project Page</a> &nbsp; | &nbsp;
-  <a href="https://huggingface.co/collections/AI45Research/agentdog20-6b09556a028a2ce10c53f2fe">🤗 AgentDoG 2.0 Collection</a>
-</p>
 
 **ManipulationArena evaluates agents' susceptibility to covert goal manipulation through reusable attack plans that adapt to live, long-horizon execution.** The current manuscript reports **888 attack plans**, **seven strategy families**, **six attack channels**, and **30 native tasks** across five application suites.
 

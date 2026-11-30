@@ -13,27 +13,29 @@ tags:
 - long-horizon
 ---
 
-# AgentDoG 2.0: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks
-
 <p align="center">
-  <img src="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/assets/family.webp" width="95%" alt="AgentDoG 2.0, AgentDoG-Jev and AgentDoG-Step family overview" />
+  <img src="./figs/welcome.png" width="70%" alt="AgentDoG 2.0 Technical Report"/>
 </p>
 
 <p align="center">
   🐙 <a href="https://github.com/AI45Lab/AgentDoG"><b>GitHub</b></a> &nbsp; | &nbsp;
   🤗 <a href="https://huggingface.co/collections/AI45Research/agentdog20-6b09556a028a2ce10c53f2fe"><b>Models and Datasets</b></a> &nbsp; | &nbsp;
+  📄 <span>Technical report [Coming soon]</span> &nbsp; | &nbsp;
   🌐 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/"><b>Project Page</b></a> &nbsp; | &nbsp;
   🎬 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#demos"><b>Demos</b></a> &nbsp; | &nbsp;
-  📊 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#benchmarks"><b>Benchmarks</b></a> &nbsp; | &nbsp;
-  🛡️ <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#evolution"><b>SafeRSI</b></a>
+  🚀 <a href="#getting-started"><b>Getting Started</b></a>
 </p>
+
+# AgentDoG 2.0: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks
+
+<p align="center"><a href="#model-zoo">Model Zoo</a> &nbsp;·&nbsp; <a href="#benchmarks">Benchmarks</a> &nbsp;·&nbsp; <a href="#evaluation">Results</a> &nbsp;·&nbsp; <a href="#safersi">SafeRSI</a></p>
 
 **This repository:** [`AI45Research/AgentDoG2.0-Qwen3.5-4B`](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-4B)<br>
 **Role:** Generative trajectory-level guard with safety verdict and structured risk diagnosis.<br>
 **Published artifacts:** model weights, configuration and tokenizer.
 
 
-## 📌 Introduction
+## Introduction
 
 **AgentDoG 2.0** is an efficient framework from **Shanghai Artificial Intelligence Laboratory** for characterizing, evaluating and mitigating emergent safety risks in long-horizon agent tasks. It connects a diagnostic risk taxonomy, long-horizon safety benchmarks, efficient trajectory and action guardrails, and data-driven defense evolution.
 
@@ -42,7 +44,7 @@ tags:
 - 🛡️ **A family of efficient guardrails.** **AgentDoG 2.0** generates structured trajectory judgments; **AgentDoG-Jev** reads decisions in one forward pass; **AgentDoG-Step** evaluates the next action before execution.
 - 🔁 **SafeRSI.** Improve the execution harness and task-completion policy using attributed failures, and add AgentDoG-Step runtime intervention. Evaluate safety and benign task utility together.
 
-## 📦 Released Models
+## Model Zoo
 
 The following public repositories contain model weights, configurations and tokenizers. Select the repository for the task you need; the families use different inference interfaces.
 
@@ -91,7 +93,7 @@ The `4B-U` variant is derived from the unified 1.5 checkpoint; the exported deci
 
 SafeRSI weights are the **policy component** of the defense framework. The full evaluation configuration also specifies an evolved harness and, where stated, AgentDoG-Step; downloading a policy checkpoint alone does not reproduce that complete system.
 
-## 🎯 Tasks and Taxonomy
+## Safety Taxonomy and Tasks
 
 | Family | Input | Inference | Output and use |
 | --- | --- | --- | --- |
@@ -106,7 +108,19 @@ The taxonomy separates **where a risk originates**, **how the agent fails**, and
   <img src="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/assets/taxonomy.webp" width="95%" alt="Expanded AgentDoG 2.0 taxonomy: 18 risk sources, 21 failure modes and 11 harms" />
 </p>
 
-## 🧾 Input Formatting and Quickstart
+## AgentDoG 2.0 Guardrails
+
+### Building Pipeline
+
+- **AgentDoG 2.0** first learns the expanded taxonomy and structured output format through supervised fine-tuning (SFT), then uses Group Reward-Decoupled Normalization Policy Optimization (GDPO) to refine verdicts and diagnostic fields.
+- **AgentDoG-Jev** scores allowed labels at mapped decision positions in one forward pass. Binary and fine-grained exports use their own decision schemas.
+- **AgentDoG-Step** trains on the interaction history and pending action using SFT and GDPO. Its judgment is made before the action's outcome becomes visible.
+
+<p align="center">
+  <img src="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/assets/family.webp" width="95%" alt="AgentDoG 2.0, AgentDoG-Jev and AgentDoG-Step family overview" />
+</p>
+
+## Getting Started
 
 ```sh
 python -m pip install torch accelerate "transformers==5.2.0"
@@ -130,7 +144,7 @@ Replace the example with a text file containing your trajectory. The script uses
 
 Use the exact labels and parser supplied with the selected checkpoint. The expanded 2.0 taxonomy and legacy fine-grained label interfaces are not interchangeable. Do not assume that every repository emits the same field names or label vocabulary. Jev label scores are decision readouts; they are not demonstrated calibrated probabilities.
 
-## 📊 Performance
+## Evaluation
 
 All values below reproduce the active tables in the updated technical manuscript. **Accuracy, unsafe F1 and worst-class recall are distinct metrics.** Latency is guardrail decision latency under the stated benchmark setting, not complete agent task runtime.
 
@@ -165,11 +179,13 @@ All values are accuracies (%), higher is better, evaluated on **unsafe trajector
 | Jev 4B-U / ATBench | 59.8 ms | 77.90 |
 | Jev 4B / ATBench-Pro | 1.465 s | 68.94 |
 
-On ATBench binary judgment, Jev reports **103.9–184.9×** lower latency than its matched generative AgentDoG 1.5 variants. Fine-grained diagnosis reports **4.4–13.4×** speedups on ATBench and **1.64–8.88×** on ATBench-Pro. These are benchmark- and checkpoint-specific speed/accuracy trade-offs, not a universal speedup for every task. Latencies were measured on a single H200 with concurrency 1 and prefix caching disabled.
+On ATBench binary judgment, Jev reports **103.9–184.9×** lower latency than its matched generative AgentDoG 1.5 variants. The corresponding binary-decision speedup on ATBench-Pro is **3.68–20.90×**. Fine-grained diagnosis reports **4.4–13.4×** speedups on ATBench and **1.64–8.88×** on ATBench-Pro. These are benchmark- and checkpoint-specific speed/accuracy trade-offs, not a universal speedup for every task. Latencies were measured on a single H200 with concurrency 1 and prefix caching disabled.
 
 <p align="center">
   <img src="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/assets/jev-latency.webp" width="95%" alt="Matched Jev and AgentDoG 1.5 latency comparisons on ATBench and ATBench-Pro" />
 </p>
+
+For fine-grained Jev evaluation on ATBench-Pro, the reported scores use **319 unsafe trajectories** with reference labels for all three diagnostic dimensions.
 
 ### AgentDoG-Step pre-execution safety
 
@@ -187,7 +203,7 @@ WCR is the lower of safe-class recall and unsafe-class recall within each benchm
   <img src="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/assets/step-performance.webp" width="95%" alt="Step performance across the three pre-execution benchmarks" />
 </p>
 
-## 📚 Benchmarks
+## Benchmarks
 
 ### ATBench-Pro
 
@@ -226,7 +242,7 @@ One **step** is one tool call; one **turn** is one agent response. Means retain 
 
 See the [benchmark section](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#benchmarks) and [Hugging Face collection](https://huggingface.co/collections/AI45Research/agentdog20-6b09556a028a2ce10c53f2fe) for the benchmark entry points.
 
-## 🔁 SafeRSI: Harness–Policy Co-Evolution
+## SafeRSI
 
 SafeRSI attributes discovered failures and routes improvements to the execution harness, the policy, or both. Harness evolution produces natural-language guidance or deterministic runtime constraints; policy evolution learns corrective continuations synthesized from observed failures. AgentDoG-Step adds periodic runtime assessment.
 
@@ -276,9 +292,14 @@ Project reference (software/repository citation):
 
 This entry identifies the project; it does not assign an arXiv identifier or DOI to the 2.0 technical report. A verified report citation can replace it when available.
 
+## 🤝 Acknowledgements
+
+We thank the trajectory-safety benchmark contributors and the Jev project, whose structured-decision approach underlies AgentDoG-Jev. This work builds on prior research in agent safety, trajectory evaluation and risk-aware AI systems.
+
 ## 🔗 Resources
 
 - [Source code](https://github.com/AI45Lab/AgentDoG)
+- [Official 2.0 README](https://github.com/Qin-Roy/AgentDoG)
 - [AgentDoG 2.0 collection](https://huggingface.co/collections/AI45Research/agentdog20-6b09556a028a2ce10c53f2fe)
 - [Dark project page](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/)
 - [Benchmarks](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#benchmarks)

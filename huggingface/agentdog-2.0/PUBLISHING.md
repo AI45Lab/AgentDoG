@@ -33,3 +33,9 @@ Use active sections included by the updated Overleaf `main.tex`; the bundled `ma
 ATBench-Pro statistics are manuscript-reported, not a finalized human-gold release claim. ManipulationArena has 888 reusable plans and 7×6=42 configurations; preserve turn/step units. Fine-grained diagnosis uses unsafe trajectories. Jev speed ranges depend on benchmark and readout task. SafeRSI V2 is not uniformly better than V1, and safety gains come with measured BFCL utility changes. Keep red-team diagnostic and blue-team aggregates separate where the manuscript differs.
 
 The new technical report has no verified public arXiv URL or final BibTeX entry. Do not relabel 1.5 paper IDs as 2.0. Retain checkpoint-specific license declarations; SafeRSI licensing and benchmark terms need explicit maintainer documentation.
+
+## Header alignment
+
+The visual reference is the official 2.0 README at `Qin-Roy/AgentDoG`, commit `92d352297c2551be3769c8e445c5165eb4620d3b`. Every model and dataset card packages the exact `figures/v2/welcome.png` artwork as `figs/welcome.png` and displays it at 70% width before the resource navigation and title. Large architecture figures belong in the method section. Source-code links remain `AI45Lab/AgentDoG`, matching the official README.
+
+Keep real checkpoint Quickstarts and checkpoint-specific license metadata. The reference's 2.0 Getting Started file and technical report are still marked Coming soon; older paper citations are not 2.0 report citations. Model-wide evaluation scopes remain explicit, including 319 fully labeled unsafe trajectories for Jev's ATBench-Pro fine-grained evaluation.
