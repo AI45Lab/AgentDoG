@@ -17,7 +17,7 @@
 
 ## News
 
-- **AgentDoG2** introduces guardrails for long-horizon tasks and reports results on ATBench-Pro and ManipulationArena. [Technical report]
+- `2026.11.30` · We released **AgentDoG2** for long-horizon agent safety, together with ATBench-Pro and ManipulationArena. [Technical report]
 - `2026/05/28` · AgentDoG 1.5 added lightweight alignment and an OpenClaw guardrail. [Technical report](https://arxiv.org/abs/2605.29801)
 - `2026/04/16` · We released ATBench-Claw and ATBench-Codex. [Technical report](https://arxiv.org/abs/2604.14858)
 - `2026/04/02` · The ATBench paper introduced the trajectory-level safety benchmark. [Benchmark paper](https://arxiv.org/abs/2604.02022)

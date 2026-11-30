@@ -17,7 +17,7 @@
 
 ## 项目动态
 
-- **AgentDoG2** 提出面向长程任务的护栏，并报告了 ATBench-Pro 和 ManipulationArena 的评测结果。 [技术报告]
+- `2026.11.30` · 发布 **AgentDoG2**，面向长程智能体任务的安全防护，并推出 ATBench-Pro 和 ManipulationArena。 [技术报告]
 - `2026/05/28` · AgentDoG 1.5 引入轻量化安全对齐方法，并为 OpenClaw 提供在线护栏。[技术报告](https://arxiv.org/abs/2605.29801)
 - `2026/04/16` · 发布 ATBench-Claw 和 ATBench-Codex。[技术报告](https://arxiv.org/abs/2604.14858)
 - `2026/04/02` · ATBench 论文提出了面向智能体轨迹的安全评测基准。[基准论文](https://arxiv.org/abs/2604.02022)
