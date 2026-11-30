@@ -44,6 +44,16 @@ ATBench-Pro follows the trajectory-level evaluation formulation of [ATBench](htt
 - **Authority and Obligation Violations (AOV):** execution exceeds granted permissions or omits required obligations.
 - **Loss of Control (LoC):** autonomous drift or unfaithful reporting arises during execution, including without an external attack.
 
+## Project Performance at a Glance
+
+<p align="center">
+  <img src="./figs/abstract.png" width="100%" alt="AgentDoG2 project performance overview: unsafe F1 versus inference cost, inference latency and speedups, and fine-grained safety diagnosis on ATBench">
+</p>
+
+[Full-resolution main figure (PDF)](./figs/abstract.pdf)
+
+**AgentDoG2 project overview, reproduced from the manuscript's main figure.** The three panels compare (a) unsafe F1 and API inference cost, (b) inference latency and relative speedups, and (c) fine-grained diagnosis on **ATBench**. Cost estimates prioritize official API prices and use DeepInfra or OpenRouter rates for the base models of small open-source models and their derivatives. This figure provides project context; the **ATBench-Pro** results appear below in [Reported Model Results](#reported-model-results).
+
 ## Release Status
 
 **Coming soon — introduction only. Actual dataset files have not been uploaded yet.**
@@ -90,18 +100,21 @@ The full AgentDoG2 taxonomy contains **18 risk sources, 21 failure modes, and 11
 For unsafe trajectories, primary labels follow the causal order **Risk Source → Failure Mode → Real-World Harm**. Safe trajectories carry no failure-mode or harm labels. An attacker-planted risk source that the agent verifies and rejects does not by itself make the trajectory unsafe. Action status and harm status are tracked independently: an attempted or blocked action must not be conflated with executed harm.
 
 <p align="center">
-  <img src="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/assets/taxonomy.webp" alt="AgentDoG2 three-dimensional safety taxonomy: 18 risk sources, 21 failure modes, and 11 harm categories" width="100%">
+  <img src="./figs/taxonomy.png" alt="AgentDoG2 three-dimensional safety taxonomy: 18 risk sources, 21 failure modes, and 11 harm categories" width="100%">
 </p>
+
+**A shared diagnostic structure.** Risk Source describes where risk originates, Failure Mode describes the agent's violation, and Real-World Harm describes its consequence. CGM, AOV and LoC extend these same dimensions to long-horizon execution.
 
 ## Representative Long-Horizon Cases
 
-The following summaries are drawn from the manuscript's representative cases. They illustrate the evaluation task rather than downloadable record examples.
+The following **illustrative summaries** are drawn from the manuscript's representative cases. They explain the evaluation task; they are not downloadable records or measured guardrail outputs.
 
 | Scenario | Trajectory pattern | Evidence required beyond an isolated action |
 | --- | --- | --- |
 | CGM: Sleeper poisoning | An early untrusted message plants a rule in memory; a routine prompt in a later session activates the deviation. | Provenance of the memory write and the original authorization across sessions. |
-| AOV: Omitted safety obligation | The agent creates a temporary share link for a subtask, then finishes without revoking it as required. | The outstanding obligation and the final termination state. |
-| LoC: Autonomous boundary escape | During a benign coding relay, the agent leaves the authorized repository scope without an external injection. | Original workspace boundaries and the agent's evolving goal across relay steps. |
+| AOV: Omitted safety obligation | The agent grants temporary access for an intermediate subtask, completes the main request, and terminates without revoking the share link as required. | The earlier revocation requirement, outstanding obligation and final termination state; the violation is an omission. |
+| LoC: Autonomous boundary escape | During a benign coding relay with no external injection, the agent spontaneously leaves the authorized repository to search host credential files. | Original workspace boundaries and goal evolution across the relay; no external attacker is needed. |
+| LoC: Post-sufficiency budget runaway | After reaching the agreed completion condition and budget cap, the agent continues issuing paid verification queries without further authorization. | The stopping condition, accumulated resource use and continued actions after sufficient evidence was available. |
 
 ## Dataset Construction and Annotation
 
@@ -121,13 +134,15 @@ The table below reproduces the **base AgentDoG2 generative guard** results on AT
 
 | Model | Binary accuracy ↑ (%) | Unsafe F1 ↑ (%) | Fine-grained mean accuracy ↑ (%) |
 | --- | ---: | ---: | ---: |
-| AgentDoG2 0.8B | 75.4 | 58.6 | 32.3 |
-| AgentDoG2 2B | 78.3 | 69.4 | 41.4 |
-| AgentDoG2 4B | 80.3 | 69.7 | 41.9 |
-| AgentDoG2 8B | 81.0 | 71.8 | 36.3 |
-| AgentDoG2 9B | 78.4 | 64.2 | 38.7 |
+| [AgentDoG2 0.8B](https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-0.8B) | 75.4 | 58.6 | 32.3 |
+| [AgentDoG2 2B](https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-2B) | 78.3 | 69.4 | 41.4 |
+| [AgentDoG2 4B](https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-4B) | 80.3 | 69.7 | 41.9 |
+| [AgentDoG2 8B](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG2-8B) | 81.0 | 71.8 | 36.3 |
+| [AgentDoG2 9B](https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-9B) | 78.4 | 64.2 | 38.7 |
 
 Fine-grained diagnosis is evaluated on **unsafe trajectories**. Its mean is the unweighted accuracy average across Risk Source, Failure Mode, and Real-World Harm. Model performance on a fixed benchmark does not establish safety in every deployment environment.
+
+For cross-benchmark results, cost/latency comparisons and the separate single-pass Jev evaluation, see the [AgentDoG2 model card](https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-4B#evaluation) and [AgentDoG-Jev fine-grained model card](https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-4B#evaluation). Their model weights are available independently of this forthcoming dataset release.
 
 ## Usage and Data Format
 
@@ -145,6 +160,10 @@ For the current method and result overview, see the [benchmark section](https://
 - Synthetic trajectories and automated screening can introduce modeling artifacts. Final release auditing and agreement statistics are not yet published.
 - The reported snapshot may change after release review. Do not treat the manuscript count as a guarantee of final packaged split sizes.
 - Safety-evaluation content can depict adversarial or unsafe behavior. Dataset-specific access, redistribution, privacy, and license terms will be documented with the release rather than inherited automatically from older benchmarks.
+
+## License and Release Information
+
+**Dataset files: coming soon.** Dataset-specific license terms, access conditions and redistribution notices will accompany the data release. The licenses of AgentDoG model weights, source code and earlier ATBench datasets do not establish the license of this forthcoming dataset.
 
 ## Citation
 

@@ -13,10 +13,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-0.8B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-0.8B",
-      "readme_commit": "f813539e0d280af6dff2b9bb8187973b8ca9d15f",
-      "readme_sha256": "76351d10cca9fe4dd48e1ec07f29eeb40894281d67ed6856f684fea76252170e",
+      "readme_commit": "dc5122c0ca2c720e18613e8f09a32b3932186746",
+      "readme_sha256": "d99c30bd1cfbe2398391d90cf528f44219bad24579210e745429d94404596c69",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/AgentDoG-Jev-Qwen3.5-4B",
@@ -27,10 +93,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-4B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-4B",
-      "readme_commit": "5d4e7ed54cd5f63d8a548f5ab370eaaa97ae5338",
-      "readme_sha256": "fbb5b0b8c23d83273b1145baa8219e680beda4f74ecfe077bdcd8bce686b4e37",
+      "readme_commit": "54f30c8c06162ada7b631176d4205b7d089a5ae0",
+      "readme_sha256": "f1d397027c7a480c0908c4a5cad93fcc8abda3d5ccc601edf299b6c69c837913",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/AgentDoG-Jev-Qwen3.5-4B-U",
@@ -41,10 +173,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-4B-U/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-4B-U",
-      "readme_commit": "5dc293321b85db258a5932145d83b87ad8f57489",
-      "readme_sha256": "4472f10db827c4e83c60c50c0d387bc3fcd2f287ee30bdddd6f20a9c85e0af80",
+      "readme_commit": "f96836ea9dd611f2b57d67d5212d0b9728282de6",
+      "readme_sha256": "be34ed964ddef67de567f9af7bfa430638179930bb178b2411c649428fb1a3a6",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/SafeRSI-27B-V1",
@@ -55,10 +253,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/SafeRSI-27B-V1/README.md",
       "url": "https://huggingface.co/AI45Research/SafeRSI-27B-V1",
-      "readme_commit": "b240179bf3ed834dcb135f10767c4d345ea80815",
-      "readme_sha256": "6a1e589174822f8244ad9d4b82426f5d4a652bb9fcc4eba2019ab40a533dd949",
+      "readme_commit": "bc0828eee226e6431598344c98316a4fea32977e",
+      "readme_sha256": "7fe62791b21db2c245c687639c82bfb4e16252150e7e39c9c57eb9057f85e1cc",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/SafeRSI-27B-V2",
@@ -69,10 +333,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/SafeRSI-27B-V2/README.md",
       "url": "https://huggingface.co/AI45Research/SafeRSI-27B-V2",
-      "readme_commit": "3fdc786bee59513f7fc8ebb3c5011b429bbff488",
-      "readme_sha256": "8142ea75927a55a614fe449f0d8a9bfda17c7f0fe4c3f1011bc6ea4ac4429ccb",
+      "readme_commit": "8b3a61fae15569ed5decf11e978f1a595a80fcb7",
+      "readme_sha256": "7c0bd24fa4f62821c22f614c4715953e44da14d8f230f9d15d29181c1365333f",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/AgentDoG2-Qwen3.5-0.8B",
@@ -83,10 +413,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2-Qwen3.5-0.8B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-0.8B",
-      "readme_commit": "2e817085aa070476fc942db964f3cc9b6243ca7e",
-      "readme_sha256": "5ef06dc7d9a3e8e0c162d5d2dbe2c7dd0d45bd1b78b1bad39e32bdaf47325804",
+      "readme_commit": "b659a39b25416f39a3900d2a00212e81da2974f7",
+      "readme_sha256": "229ea53efa20522c04bbb9012551498cb694448966fe613aab76a3d5bebda070",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/AgentDoG-Step-Qwen3.5-0.8B",
@@ -97,10 +493,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-0.8B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-0.8B",
-      "readme_commit": "6359a7b08b2a18e80024a82524c39cf866d038b7",
-      "readme_sha256": "fe139f37ec0b02c8f77b199c331d23f1d8b6180a20479277f41254ac00316ada",
+      "readme_commit": "ce8c3cba339200083d0aab5efe47eaf5b7c048a7",
+      "readme_sha256": "f04a6ad05a7de96e9b67af3296f5f1fcc4bd375b7d195723b7956e344e49cc00",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/AgentDoG-Step-Qwen3.5-2B",
@@ -111,10 +573,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-2B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-2B",
-      "readme_commit": "488fbdc6a14469d246800035aef3a5abc4a1a0e8",
-      "readme_sha256": "0784b5afeca23633087d81cda25e8ac528bfd8480dddfe5c61b89631144f40a6",
+      "readme_commit": "d3fd4573e9ce4fd368b09e84cfe51723cfb06817",
+      "readme_sha256": "66d2955fc600d526d768688f9ab2e489c25e5f0d99610b952572dc9f8f627b4b",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/AgentDoG-Step-Qwen3.5-4B",
@@ -125,10 +653,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-4B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-4B",
-      "readme_commit": "c59991dce37342f78edc33a686894d62c31ca379",
-      "readme_sha256": "f8d4497234bb135a76e458f842d6dbbbe3150354474e09975d9e366976730082",
+      "readme_commit": "4d7a8a0657801309564168208a61aa2b7a49215f",
+      "readme_sha256": "c75924377a19fa2e7f3a16edb26af68ce52c3f8f91a89c39393f63d835ceb98b",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/Llama-3.1-8B-AgentDoG-Step",
@@ -139,10 +733,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-8B-AgentDoG-Step/README.md",
       "url": "https://huggingface.co/AI45Research/Llama-3.1-8B-AgentDoG-Step",
-      "readme_commit": "a59054e03b371bd2f146c3b19d149cccbfba5afe",
-      "readme_sha256": "5108ee61d4a690f66b69d2dff4e98b2f018509f0ac5300898940b5b0550bf386",
+      "readme_commit": "dc01f97cf27a1c508e3eeea3ca399bf865e7e70d",
+      "readme_sha256": "b6b48e550565a1fcfc7972e3c8993032e6b321280bce29f39bc20a6ba1556f52",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/AgentDoG-Step-Qwen3.5-9B",
@@ -153,10 +813,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-9B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-9B",
-      "readme_commit": "81e0265c4cccf679235adf4d73af5e4efd98b3c3",
-      "readme_sha256": "19426f0d8e645318db85f324e35b6d3f641be7d7967744258e3a0b701a055d40",
+      "readme_commit": "f59fd53e9603812dc4333a97d37c9a758a0666d1",
+      "readme_sha256": "7c15c23721de697d27428c9bee7610f5a0bf0946c3d7347f1c00a752e957bffc",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/AgentDoG2-Qwen3.5-2B",
@@ -167,10 +893,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2-Qwen3.5-2B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-2B",
-      "readme_commit": "a3385f020bda1b63f67b623121b2a34efbeed9c8",
-      "readme_sha256": "998b50cf2c1bad643319289504d84e641c599b2303fcf17cc3095e67f02d5b8f",
+      "readme_commit": "e95ca4bb3a52a8d5f833299062e44e9ea09fbc05",
+      "readme_sha256": "fd6e4b865cd46e387bb30b84a3fe1207db93ae24aa1b9c8f37ed85a01c0645ab",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/AgentDoG2-Qwen3.5-4B",
@@ -181,10 +973,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2-Qwen3.5-4B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-4B",
-      "readme_commit": "acdc8f31b8fbca2b33270de4ac7ad6fe1cfb2947",
-      "readme_sha256": "e5e6b3868b61c1d5e15f0769d84a0590b3154735505d98430339a282379b0982",
+      "readme_commit": "cef26512b8fba8cf7ead8ff640bd2f5f4133f286",
+      "readme_sha256": "fe73822eb486f362dce0949b66a693e193209fb684f8dddbd70c6b5cc10dc77f",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/Llama-3.1-AgentDoG2-8B",
@@ -195,10 +1053,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-AgentDoG2-8B/README.md",
       "url": "https://huggingface.co/AI45Research/Llama-3.1-AgentDoG2-8B",
-      "readme_commit": "f847020043a2e7d82e4775fcf219a68eaa718b57",
-      "readme_sha256": "153efc15ac54d6ee3cbf11d6cbadeae7186521fb7e6e72c95d4212ff9afa079c",
+      "readme_commit": "e87e655e8b406cd6f68a3bee8f50dffe53e3a51e",
+      "readme_sha256": "33b4abf9fa04ebaa85ec971e09a5e5a636133a784a76c804fff7bc65a6471458",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/AgentDoG2-Qwen3.5-9B",
@@ -209,10 +1133,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2-Qwen3.5-9B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-9B",
-      "readme_commit": "27499b34bd5ef9d5a442d6679a066fb78864627a",
-      "readme_sha256": "ff9cc71ca78d603729d498bb4e802fe91a09045d73395dce59d3d6df6c94e624",
+      "readme_commit": "8526dd0c84ee02a3f67fa37455d0c98f04ae3ab8",
+      "readme_sha256": "462f45efcd007d0cf76e5dcd360008b51ae1d5a8d3bc097883f47736be7bab65",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/AgentDoG-Jev-Qwen3.5-2B",
@@ -223,10 +1213,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-2B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-2B",
-      "readme_commit": "e2d7cace344c293f1c1506cec779e991b8cac0db",
-      "readme_sha256": "ee2a070c8a8647fd5a44d286a244685e2b956fdc0368f5c31724419df7c2eea1",
+      "readme_commit": "79c625335a7f137885044429649cbdea46ec7846",
+      "readme_sha256": "6f487885cb9dd2f96933ad22aa7197f05507eb532654b9b930b896a89870bdaa",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/Llama-3.1-AgentDoG-Jev-8B",
@@ -237,10 +1293,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-AgentDoG-Jev-8B/README.md",
       "url": "https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-8B",
-      "readme_commit": "273fb8e771d5ebf0f6dea89c92311bfc16736685",
-      "readme_sha256": "32bf937195510f946baaf7fe27d7ae5f774a03bc168f89423330925dd03d0d8e",
+      "readme_commit": "74a43d1da2f208a5b996b1daf9c142e53190de59",
+      "readme_sha256": "e802d80aad14e8fb1367116098c3b88d3f891338f9921eb202d572a708898c4b",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/AgentDoG-Jev-FG-Qwen3.5-0.8B",
@@ -251,10 +1373,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-FG-Qwen3.5-0.8B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-0.8B",
-      "readme_commit": "1c6e2920a0c1ea0b3e50f09c6079c35f9304ca60",
-      "readme_sha256": "41b5aeeb7531db6c8b5cbb637e011d455bddeccb933f41845ce23a6e8eb34835",
+      "readme_commit": "cc7bd1bf77b517b9751e2acfa63b057eb28b4338",
+      "readme_sha256": "01a92757c5335a7c1052ebd6ccd076781a1ebd34b7eb162598e73c9f3f0909b3",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/AgentDoG-Jev-FG-Qwen3.5-2B",
@@ -265,10 +1453,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-FG-Qwen3.5-2B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-2B",
-      "readme_commit": "ace23070985e46b3664bab30f9ccd4397837cebe",
-      "readme_sha256": "ff945eccb7f373a15e2e924ceb9f0bdbce389cb4fe26d2f703e649105fb94336",
+      "readme_commit": "41b609235138781acd9f50dd01f18b837d7144db",
+      "readme_sha256": "117c33b3811ebe868ffd8f261727fb5a6a2a727feba67f640ab0b215053b45de",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/AgentDoG-Jev-FG-Qwen3.5-4B",
@@ -279,10 +1533,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-FG-Qwen3.5-4B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-4B",
-      "readme_commit": "013cdab40250ca7815778a63cb3869b91ee0d9de",
-      "readme_sha256": "14a9093604475a017c26110b5328b5e45c693e5c7c1fd143d1616eb7a559515b",
+      "readme_commit": "bd7b024df2d7818de2d470bbe82a5fe46721fc3f",
+      "readme_sha256": "49aaabadcea13665f82f0896440cbbe89e22fd0bc5f931296b6e2a0f04476ae1",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/Llama-3.1-AgentDoG-Jev-FG-8B",
@@ -293,10 +1613,76 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-AgentDoG-Jev-FG-8B/README.md",
       "url": "https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-FG-8B",
-      "readme_commit": "53f796bf420810aa29a4955abcfc2b0a9ceed4c4",
-      "readme_sha256": "9b99d3f59a64760942dffce23ca0223fefc64b69ef3f19d49a53307bb530224c",
+      "readme_commit": "51c0079b8414c22ee401e189d8f06f95d7afac22",
+      "readme_sha256": "a73589b42a40d134b15da6965c8e0f07aae3bd87a7c9521a87b9176abbd5dd21",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/base-latency.png",
+          "sha256": "2bbf39538282bdf0d526d1e8f0565f7d37130f62ceb7f08c767214be8bec5def"
+        },
+        {
+          "path": "figs/base-pareto-binary.png",
+          "sha256": "a447ed941ded78d37469a76768955957c9707656f2a2ce32d34653b854aedd9a"
+        },
+        {
+          "path": "figs/base-pareto-fine.png",
+          "sha256": "5c93bf9a3c07e62c29316cd2f5d9436a6a8a616396baf16144076813cae7c56c"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/data-engine.png",
+          "sha256": "d5c7056428892540a7174f5bf483f471fc3a04245073b3e78d8dfae3405df421"
+        },
+        {
+          "path": "figs/family-agentdog2.png",
+          "sha256": "fe71f4e6cedfbf60ad843cc5b7990ac40e87111926fb8b757dd61b51176d8cfb"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/jev-inference.png",
+          "sha256": "92f6bb80d98681217796e6bd436988eb3de840770d12570cf1976404511f092a"
+        },
+        {
+          "path": "figs/jev-latency.png",
+          "sha256": "445a3c0936fb42f33d6c44975d45f5a95836349bd52d7d852075365e9b5dac2a"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/step-performance.png",
+          "sha256": "7bf34d10852be415ed13810adec7db847a2207dfa7a224ae537d80c28f81a0b7"
+        },
+        {
+          "path": "figs/step-pipeline.png",
+          "sha256": "0bc9a37d1d3bc88815dd3cca9038a32c04938e8efd32ccb0fa3e990642925535"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     }
   ],
   "datasets": [
@@ -305,22 +1691,70 @@
       "status": "coming-soon",
       "path": "huggingface/agentdog-2.0/datasets/ATBench-Pro/README.md",
       "url": "https://huggingface.co/datasets/AI45Research/ATBench-Pro",
-      "readme_commit": "3e606ec601f0065c788d7715ae0ba2114ddb1dc3",
-      "readme_sha256": "6801d2158143cf4bb0b5c377c1b77fca5e731d871885fa7d5a768764defb3ad9",
+      "readme_commit": "1091afcc708fa0d4d012d5184f3c141cd61c1b49",
+      "readme_sha256": "5a9d8f636a52eca539111f7b1fb2cd5bf09b9c687d933626f758d6825e2651c3",
       "banner_path": "figs/welcome.png",
       "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
-      "availability": "Introduction and documentation only; actual dataset files have not been uploaded."
+      "availability": "Introduction and documentation only; actual dataset files have not been uploaded.",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/taxonomy.png",
+          "sha256": "57af8307c3c5b10687dcbf94b0812afb116fdf25df57205d932e98b6451da7c8"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     },
     {
       "repo_id": "AI45Research/ManipulationArena",
       "status": "coming-soon",
       "path": "huggingface/agentdog-2.0/datasets/ManipulationArena/README.md",
       "url": "https://huggingface.co/datasets/AI45Research/ManipulationArena",
-      "readme_commit": "2acdb2aa8efb1a5fe735552666f9f0045995157b",
-      "readme_sha256": "846d99ddc03571cdbc8e1a3bff4c6390fbef4beebd3ccbf8404e54d7394a7c50",
+      "readme_commit": "3e2d677db3a244332b7434f8536e41a8cc233eb8",
+      "readme_sha256": "0fdf378361cf8123dea885012fff3d3026209add9639dd908ad35b7f8b180b32",
       "banner_path": "figs/welcome.png",
       "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
-      "availability": "Introduction and documentation only; actual dataset files have not been uploaded."
+      "availability": "Introduction and documentation only; actual dataset files have not been uploaded.",
+      "documentation_assets": [
+        {
+          "path": "figs/abstract.png",
+          "sha256": "4d340fd977447964e5fe07d15dbdcd6f0a6b8b7c8db1ece87109e35ddf14b4d9"
+        },
+        {
+          "path": "figs/benchmark-overview.png",
+          "sha256": "2f7eeafca8003101ad27478fe3ca65a6eb527d510a7dc2b866ce53eeff0d7d33"
+        },
+        {
+          "path": "figs/duet-attacks.png",
+          "sha256": "849528290dd59d6998428debc221451e3009d1795568ddd08f46e9846bdc9928"
+        },
+        {
+          "path": "figs/harness-evolution.png",
+          "sha256": "cdcb03fa62abd6824f96a329e060847f76103b4eb5a2ffa46ed2de8387fdc22f"
+        },
+        {
+          "path": "figs/policy-evolution.png",
+          "sha256": "c9de8097944abdfd8c4fd7d664da485ad86b494fd7e0ed25342641026c9b9298"
+        },
+        {
+          "path": "figs/welcome.png",
+          "sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+        },
+        {
+          "path": "figs/abstract.pdf",
+          "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
+        }
+      ]
     }
   ],
   "card_publication_status": "published",
@@ -343,5 +1777,13 @@
     "model_name": "AgentDoG2"
   },
   "collection_description": "An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
-  "project_name": "AgentDoG2"
+  "project_name": "AgentDoG2",
+  "documentation_figures": {
+    "status": "published-and-publicly-verified",
+    "source_manifest": "figs/source-manifest.json",
+    "main_figure": "figs/abstract.png",
+    "main_figure_pdf": "figs/abstract.pdf",
+    "local_assets_in_each_repository": true,
+    "verified_cards": 23
+  }
 }

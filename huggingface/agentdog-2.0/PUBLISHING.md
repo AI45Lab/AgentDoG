@@ -22,7 +22,7 @@ The former root README is preserved as `README.v1_5.md`. GitHub `main` in the us
 
 Read each repository's current README, configuration, prompts, inference helpers and license before editing. Preserve checkpoint-specific metadata, actual repository IDs, prompt schemas and decision mappings. Base Qwen guards, Jev and Step do not share one interchangeable loader. Jev binary exports (including 4B-U) expose safety; fine-grained exports expose risk-source/failure-mode/harm fields. SafeRSI weights are policy components; full-system safety results also require the named harness and optional Step guard.
 
-Update the local mirror and the corresponding HF README together. Publish README-only commits against the inspected parent SHA to avoid overwriting concurrent changes; leave weights/configuration untouched. Preserve original cards and commit hashes in a review snapshot. Use credentials only in memory or hidden stdin.
+Update the local mirror and the corresponding HF README together. Publish the README and referenced local figure assets in one commit against the inspected parent SHA to avoid overwriting concurrent changes; leave weights/configuration untouched. HF may append LFS tracking entries for newly uploaded figure paths to `.gitattributes`; verify that its existing rules are preserved. Preserve original cards and commit hashes in a review snapshot. Use credentials only in memory or hidden stdin.
 
 Validate metadata, code-block syntax, links, numeric tables, title consistency, model-specific usage and remote README hashes. Copying the common structure from 1.5 does not justify copying its placeholder documentation URL, incorrect historical repository spellings or one blanket license.
 
@@ -39,3 +39,10 @@ The new technical report has no verified public arXiv URL or final BibTeX entry.
 The visual reference is the official AgentDoG2 README at `Qin-Roy/AgentDoG`, commit `92d352297c2551be3769c8e445c5165eb4620d3b`. Every model and dataset card packages the exact `figures/v2/welcome.png` artwork as `figs/welcome.png` and displays it at 70% width before the resource navigation and title. Large architecture figures belong in the method section. Source-code links remain `AI45Lab/AgentDoG`, matching the official README.
 
 Keep real checkpoint Quickstarts and checkpoint-specific license metadata. The reference's AgentDoG2 Getting Started file and technical report are still marked Coming soon; older paper citations are not AgentDoG2 report citations. Model-wide evaluation scopes remain explicit, including 319 fully labeled unsafe trajectories for Jev's ATBench-Pro fine-grained evaluation.
+
+
+## Manuscript figures and completeness
+
+Keep the compact welcome image at the top. Display `figs/abstract.png` in Performance Overview immediately after Introduction and provide `figs/abstract.pdf` as a full-resolution link. This main figure covers ATBench API cost, binary-decision latency and fine-grained diagnosis; do not present its configuration-specific speedup as a universal result.
+
+All body figures are packaged in each HF repository and referenced with `./figs/...`, rather than hotlinked to GitHub Pages. Shared source assets and provenance are in `figs/` and `figs/source-manifest.json`. The method overview includes the contrastive data engine, Jev inference, Step construction and SafeRSI harness/policy evolution. Full baseline and Jev tables use collapsible sections. Usage examples follow actual repository prompts and mappings, and are labeled as illustrative where they are not measured model traces.
