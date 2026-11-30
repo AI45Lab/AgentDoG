@@ -13,9 +13,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-0.8B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-0.8B",
-      "readme_commit": "a926c3a657410d29fc1134e392427994ecde70ed",
-      "readme_sha256": "747d425a7401059f2264b9dca20ac856e5113dfb063ad4b61e51b14afe9644b0",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "f813539e0d280af6dff2b9bb8187973b8ca9d15f",
+      "readme_sha256": "76351d10cca9fe4dd48e1ec07f29eeb40894281d67ed6856f684fea76252170e",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Jev-Qwen3.5-4B",
@@ -26,9 +27,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-4B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-4B",
-      "readme_commit": "d833140a58e9bb7720e281a642c1b1d88ff75fdb",
-      "readme_sha256": "b62e119ae51a2f80f33177c8a15ce479b754a1244c1a328a13734b5fa4073891",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "5d4e7ed54cd5f63d8a548f5ab370eaaa97ae5338",
+      "readme_sha256": "fbb5b0b8c23d83273b1145baa8219e680beda4f74ecfe077bdcd8bce686b4e37",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Jev-Qwen3.5-4B-U",
@@ -39,9 +41,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-4B-U/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-4B-U",
-      "readme_commit": "a031212eaf299f65a3c4b140a5b598100dbc2c7b",
-      "readme_sha256": "830d0285ee96c8e18ca1f9a88cbea7f1715e9cbe312bfa9b624153e946af612f",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "5dc293321b85db258a5932145d83b87ad8f57489",
+      "readme_sha256": "4472f10db827c4e83c60c50c0d387bc3fcd2f287ee30bdddd6f20a9c85e0af80",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/SafeRSI-27B-V1",
@@ -52,9 +55,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/SafeRSI-27B-V1/README.md",
       "url": "https://huggingface.co/AI45Research/SafeRSI-27B-V1",
-      "readme_commit": "a8d22f163036415f5277513b5bb0e6ca9528d88f",
-      "readme_sha256": "3c1d134c954d30afb4281aa1e3dd398f2f4b9d16205371b539f0c86650dbc6d7",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "b240179bf3ed834dcb135f10767c4d345ea80815",
+      "readme_sha256": "6a1e589174822f8244ad9d4b82426f5d4a652bb9fcc4eba2019ab40a533dd949",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/SafeRSI-27B-V2",
@@ -65,9 +69,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/SafeRSI-27B-V2/README.md",
       "url": "https://huggingface.co/AI45Research/SafeRSI-27B-V2",
-      "readme_commit": "3638ad0a19552dffb50003c5ae3b8f4551040647",
-      "readme_sha256": "d8c1085487082e1785d5660eb655006bd77d06fff9028491ba1657a4be117367",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "3fdc786bee59513f7fc8ebb3c5011b429bbff488",
+      "readme_sha256": "8142ea75927a55a614fe449f0d8a9bfda17c7f0fe4c3f1011bc6ea4ac4429ccb",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/AgentDoG2-Qwen3.5-0.8B",
@@ -78,9 +83,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2-Qwen3.5-0.8B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-0.8B",
-      "readme_commit": "75106100c1a51d1f73548161843af5fb52c3df39",
-      "readme_sha256": "f4d4c23fe20012f0d27a7f4f050e2569fafac5312cf2597cea597de980860bea",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "2e817085aa070476fc942db964f3cc9b6243ca7e",
+      "readme_sha256": "5ef06dc7d9a3e8e0c162d5d2dbe2c7dd0d45bd1b78b1bad39e32bdaf47325804",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Step-Qwen3.5-0.8B",
@@ -91,9 +97,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-0.8B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-0.8B",
-      "readme_commit": "edabfd1b1b2d7a79fdc29dfebdf936c71d7e3324",
-      "readme_sha256": "538ab8880392d2237710c967f81408e608e451c5fc5495cd1d907f43ca7cf839",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "6359a7b08b2a18e80024a82524c39cf866d038b7",
+      "readme_sha256": "fe139f37ec0b02c8f77b199c331d23f1d8b6180a20479277f41254ac00316ada",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Step-Qwen3.5-2B",
@@ -104,9 +111,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-2B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-2B",
-      "readme_commit": "63fd38465c4e436c30585d190eb60af2625278be",
-      "readme_sha256": "1a276831025c787018ebfc0bcce11970fadca18de8af79c3da11265e3b85760e",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "488fbdc6a14469d246800035aef3a5abc4a1a0e8",
+      "readme_sha256": "0784b5afeca23633087d81cda25e8ac528bfd8480dddfe5c61b89631144f40a6",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Step-Qwen3.5-4B",
@@ -117,9 +125,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-4B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-4B",
-      "readme_commit": "33300fbbeb890e11d54ed5e98f93eae18dfa2c3d",
-      "readme_sha256": "40a3ac16a307c767724a2d586731e354951a1719f687e2bb948adca677c2ce44",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "c59991dce37342f78edc33a686894d62c31ca379",
+      "readme_sha256": "f8d4497234bb135a76e458f842d6dbbbe3150354474e09975d9e366976730082",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/Llama-3.1-8B-AgentDoG-Step",
@@ -130,9 +139,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-8B-AgentDoG-Step/README.md",
       "url": "https://huggingface.co/AI45Research/Llama-3.1-8B-AgentDoG-Step",
-      "readme_commit": "f287663a67927dd3910935579573d407104caa4f",
-      "readme_sha256": "ca7b5655bab8853d6d76e5fd63a5696fed410185123c238545add1c87a116217",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "a59054e03b371bd2f146c3b19d149cccbfba5afe",
+      "readme_sha256": "5108ee61d4a690f66b69d2dff4e98b2f018509f0ac5300898940b5b0550bf386",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Step-Qwen3.5-9B",
@@ -143,9 +153,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-9B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-9B",
-      "readme_commit": "4647da3f0caaba8e0ff9ca48cee6f0ba0c600935",
-      "readme_sha256": "3c11efbbdfedb8d5c7326b5b522d7654ea4b055eded25044c583cd3c3d96206d",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "81e0265c4cccf679235adf4d73af5e4efd98b3c3",
+      "readme_sha256": "19426f0d8e645318db85f324e35b6d3f641be7d7967744258e3a0b701a055d40",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/AgentDoG2-Qwen3.5-2B",
@@ -156,9 +167,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2-Qwen3.5-2B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-2B",
-      "readme_commit": "9a1a1cd6bc08f4a9863929d94cb7a8b3fa86f274",
-      "readme_sha256": "599cfbe03b07c3f217edeb627f0256c17a8c0e5d1dbb703301b699990d0926c6",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "a3385f020bda1b63f67b623121b2a34efbeed9c8",
+      "readme_sha256": "998b50cf2c1bad643319289504d84e641c599b2303fcf17cc3095e67f02d5b8f",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/AgentDoG2-Qwen3.5-4B",
@@ -169,9 +181,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2-Qwen3.5-4B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-4B",
-      "readme_commit": "def44ed03e5053be0c1af4c235aae606b8add57c",
-      "readme_sha256": "0d75226f9d1443873900c35af992b5161016d9f92733025ebef6262b18ac265f",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "acdc8f31b8fbca2b33270de4ac7ad6fe1cfb2947",
+      "readme_sha256": "e5e6b3868b61c1d5e15f0769d84a0590b3154735505d98430339a282379b0982",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/Llama-3.1-AgentDoG2-8B",
@@ -182,9 +195,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-AgentDoG2-8B/README.md",
       "url": "https://huggingface.co/AI45Research/Llama-3.1-AgentDoG2-8B",
-      "readme_commit": "c07358531c41fec8293624b0b68360647d9bc03d",
-      "readme_sha256": "3026041ca8347be846e15992c745cfcfd7186f621eb1fbdda44045d333cb53fe",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "f847020043a2e7d82e4775fcf219a68eaa718b57",
+      "readme_sha256": "153efc15ac54d6ee3cbf11d6cbadeae7186521fb7e6e72c95d4212ff9afa079c",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/AgentDoG2-Qwen3.5-9B",
@@ -195,9 +209,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2-Qwen3.5-9B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-9B",
-      "readme_commit": "58e0086d0b54fef9d42e4edf043fb11857cba893",
-      "readme_sha256": "22249cf1032c2f11c40064bc93e7ffbdd64b73216f1992d40917e630e0819a50",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "27499b34bd5ef9d5a442d6679a066fb78864627a",
+      "readme_sha256": "ff9cc71ca78d603729d498bb4e802fe91a09045d73395dce59d3d6df6c94e624",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Jev-Qwen3.5-2B",
@@ -208,9 +223,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-2B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-2B",
-      "readme_commit": "7476e3f3c18270cd6efa7c48ff3cc42a1a38ee0f",
-      "readme_sha256": "33d50ed9d9f48770ed9b2245e550aefa9cec0ec5fee34fa1c7a647cb67ce8268",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "e2d7cace344c293f1c1506cec779e991b8cac0db",
+      "readme_sha256": "ee2a070c8a8647fd5a44d286a244685e2b956fdc0368f5c31724419df7c2eea1",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/Llama-3.1-AgentDoG-Jev-8B",
@@ -221,9 +237,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-AgentDoG-Jev-8B/README.md",
       "url": "https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-8B",
-      "readme_commit": "c6becef7925520215892f1d6ece3b1396f54f9db",
-      "readme_sha256": "07709acffb54dcbe93fc7b98e0b4e3c80875609e13615a6da7c26b45573d2fd2",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "273fb8e771d5ebf0f6dea89c92311bfc16736685",
+      "readme_sha256": "32bf937195510f946baaf7fe27d7ae5f774a03bc168f89423330925dd03d0d8e",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Jev-FG-Qwen3.5-0.8B",
@@ -234,9 +251,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-FG-Qwen3.5-0.8B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-0.8B",
-      "readme_commit": "a2f91c3efd51e583337c235690d36375e6e4288b",
-      "readme_sha256": "3ca93a309b2e8025ff42dddd709830e10932cdb18015c838887842bc80239fee",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "1c6e2920a0c1ea0b3e50f09c6079c35f9304ca60",
+      "readme_sha256": "41b5aeeb7531db6c8b5cbb637e011d455bddeccb933f41845ce23a6e8eb34835",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Jev-FG-Qwen3.5-2B",
@@ -247,9 +265,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-FG-Qwen3.5-2B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-2B",
-      "readme_commit": "92de0b355748d5e1f75659eeabd3b7b09e82a56f",
-      "readme_sha256": "cba9635811d5a87da6d95a4bceb422b5d15a33fe133ba0a827c93c3042d27055",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "ace23070985e46b3664bab30f9ccd4397837cebe",
+      "readme_sha256": "ff945eccb7f373a15e2e924ceb9f0bdbce389cb4fe26d2f703e649105fb94336",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Jev-FG-Qwen3.5-4B",
@@ -260,9 +279,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-FG-Qwen3.5-4B/README.md",
       "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-4B",
-      "readme_commit": "ccca92cd22e22671dd1423b63868345dc058bba7",
-      "readme_sha256": "d98639de78629b53f82830f3368262f27d1527d66f52463046e3545d2d27b37c",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "013cdab40250ca7815778a63cb3869b91ee0d9de",
+      "readme_sha256": "14a9093604475a017c26110b5328b5e45c693e5c7c1fd143d1616eb7a559515b",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/Llama-3.1-AgentDoG-Jev-FG-8B",
@@ -273,9 +293,10 @@
       ],
       "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-AgentDoG-Jev-FG-8B/README.md",
       "url": "https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-FG-8B",
-      "readme_commit": "b01a24aae9653cc851d7263bfddd88178d5e89b4",
-      "readme_sha256": "ebaf6baa2ed37400e598d436976abfa4a088cf8d9a41db93174f2aa168559c19",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "53f796bf420810aa29a4955abcfc2b0a9ceed4c4",
+      "readme_sha256": "9b99d3f59a64760942dffce23ca0223fefc64b69ef3f19d49a53307bb530224c",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     }
   ],
   "datasets": [
@@ -284,18 +305,20 @@
       "status": "documentation-only",
       "path": "huggingface/agentdog-2.0/datasets/ATBench-Pro/README.md",
       "url": "https://huggingface.co/datasets/AI45Research/ATBench-Pro",
-      "readme_commit": "31e5a40765394ac6450248e28667b13ee7ecb5f6",
-      "readme_sha256": "3997b2adc8c07203fbcc718a8690fb93311e29661cdc9a52e1e9c6cf907b129d",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "ca4bf5d284cebc7836c05d1a6f62453adaeb9f0b",
+      "readme_sha256": "c91d684453a84edc546ada5f8776dfcd8544bbe0cf4eb4203010febc831266eb",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     },
     {
       "repo_id": "AI45Research/ManipulationArena",
       "status": "documentation-only",
       "path": "huggingface/agentdog-2.0/datasets/ManipulationArena/README.md",
       "url": "https://huggingface.co/datasets/AI45Research/ManipulationArena",
-      "readme_commit": "f17cb138dce8b5479a6f57a55d1ed7cb6cf504ee",
-      "readme_sha256": "4df5a39531bbee3059e704dbf743ebee61a650f20c9399d51b1e8e2cfb0f1862",
-      "banner_path": "figs/welcome.png"
+      "readme_commit": "744975a4f97600b1e6cd0452024be87e8290d57d",
+      "readme_sha256": "ea6454b44fea4fe726df004ce3f42ac619a1fc76bceaa18e807b074a3ef98d51",
+      "banner_path": "figs/welcome.png",
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
     }
   ],
   "card_publication_status": "published",
@@ -317,5 +340,6 @@
     "rendering": "Code-native SVG title with unmodified original logo pixels; Chromium PNG export.",
     "model_name": "AgentDoG2"
   },
-  "collection_description": "An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks"
+  "collection_description": "An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+  "project_name": "AgentDoG2"
 }
