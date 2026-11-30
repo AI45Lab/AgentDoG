@@ -2,33 +2,18 @@
 
 Public entry: https://huggingface.co/collections/AI45Research/agentdog20-6b09556a028a2ce10c53f2fe
 
-Owner: `AI45Research`. The Collection is public and currently has no items; model and dataset artifacts are in preparation.
+## Published description
 
-## Published HF description
-
-HF's description field is plain text with a 150-character maximum. The current description is 142 characters:
+The collection's short description is the exact report title, matching the GitHub README and every 2.0 model card:
 
 ```text
-Long-horizon agent safety with structured diagnosis, single-pass guardrails, and pre-execution protection. Models and datasets in preparation.
+AgentDoG 2.0: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks
 ```
 
-## Optional external introduction
+HF Collection descriptions are plain text (maximum 150 characters). Rich project documentation is in [README.md](README.md) and each resource card.
 
-The following longer Markdown copy is for the project page or other documentation. HF Collections do not provide a Markdown body for this introduction.
+## Resources
 
-### AgentDoG 2.0
+The collection contains 21 published model repositories. The ATBench-Pro / ManipulationArena cards are ready in this GitHub directory; their HF publication is pending token permissions. Models contain weights, configuration and tokenizer files. The two benchmark repositories currently publish documentation; dataset files remain in preparation.
 
-A framework for characterizing, evaluating, and mitigating safety risks in long-horizon agent tasks, from Shanghai Artificial Intelligence Laboratory.
-
-AgentDoG 2.0 connects a diagnostic taxonomy, long-horizon evaluation, efficient guardrails, and adaptive defenses for agents that plan, use tools, and retain state.
-
-- **Diagnose the cause.** Organize risks across 18 risk sources, 21 failure modes, and 11 real-world harm categories.
-- **Choose the guardrail for the task.** AgentDoG 2.0 produces structured trajectory judgments; AgentDoG-Jev predicts decisions and field confidences in one forward pass; AgentDoG-Step evaluates proposed actions before execution.
-- **Evaluate risks that unfold over time.** ATBench-Pro targets long, stateful workflows. ManipulationArena studies covert goal manipulation across seven attack strategies, six task-native channels, and seven targeted failure modes.
-- **Improve defenses from observed failures.** Harness evolution strengthens execution boundaries, while policy evolution trains safer task completion.
-
-[Project page](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/) · [Source repository](https://github.com/AI45Lab/AgentDoG)
-
-This description summarizes the AgentDoG 2.0 technical-report manuscript. Attach only verified 2.0 artifacts to this collection; model weights, datasets, and their access conditions should be documented in each attached resource's card.
-
-Earlier releases remain available in the separate [AgentDoG 1.5 collection](https://huggingface.co/collections/AI45Research/agentdog15) and [AgentDoG 1.0 collection](https://huggingface.co/collections/AI45Research/agentdog).
+See the [model-card mirrors](model-cards/), [ATBench-Pro card](datasets/ATBench-Pro/README.md) and [ManipulationArena card](datasets/ManipulationArena/README.md).

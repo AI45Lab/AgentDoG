@@ -3550,3 +3550,8 @@ footer {
 .redteam-results .result-table { min-width: 1160px; }
 @media(max-width: 900px) { .result-metrics.four { grid-template-columns: repeat(2,minmax(0,1fr)); } .safersi-visual { grid-template-columns: 1fr; } .safersi-insight { border-left: 0; border-top: 1px solid #303443; } }
 @media(max-width: 600px) { .result-metrics.three { grid-template-columns: 1fr; gap: 10px; } .result-metric { padding: 20px; } .result-metrics.three .result-metric { display: flex; align-items: center; gap: 20px; } .result-metrics.three .result-metric > strong { flex: 0 0 125px; font-size: 2rem; } .result-metrics.three .result-metric > span { margin: 0; } .result-metrics.four { gap: 10px; } .result-metrics.four .result-metric { padding: 18px 14px; } .result-metrics.four .result-metric > strong { font-size: 1.9rem; } .result-observations { grid-template-columns: 1fr; } .asr-chart, .safersi-insight { padding: 24px 20px; } }
+
+.hero h2.paper-title { max-width: 1060px; margin-inline: auto; font-size: clamp(1.65rem, 3.5vw, 2.65rem); line-height: 1.35; letter-spacing: -.035em; }
+
+.resources-grid { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+@media(max-width: 700px) { .resources-grid { grid-template-columns: 1fr; } }

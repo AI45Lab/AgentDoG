@@ -2,7 +2,7 @@
 
 This buildless project page follows the original AgentDoG 1.5 dark visual system. Serve `docs/` with `python3 -m http.server 8775 --directory docs` and open `/v2_0_dark/`.
 
-The root README remains unchanged. Live page: https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/. The public [AgentDoG2.0 Collection](https://huggingface.co/collections/AI45Research/agentdog20-6b09556a028a2ce10c53f2fe) remains the HF entry point while dedicated 2.0 models and datasets are in preparation. Do not add checkpoint links until those resources exist.
+The root README now introduces 2.0; its former 1.5 content is preserved as `README.v1_5.md`. Live page: https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/. The public [AgentDoG2.0 Collection](https://huggingface.co/collections/AI45Research/agentdog20-6b09556a028a2ce10c53f2fe) contains published model weights. Dedicated ATBench-Pro / ManipulationArena documentation is linked from GitHub while HF publication permissions are pending. Benchmark data files and the public report remain in preparation. Card mirrors are maintained under `huggingface/agentdog-2.0/`.
 
 ## Source and result scope
 

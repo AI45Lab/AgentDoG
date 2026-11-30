@@ -1,0 +1,211 @@
+{
+  "title": "AgentDoG 2.0: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
+  "collection": "https://huggingface.co/collections/AI45Research/agentdog20-6b09556a028a2ce10c53f2fe",
+  "project_page": "https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/",
+  "checked_on": "2026-11-30",
+  "models": [
+    {
+      "repo_id": "AI45Research/AgentDoG-Jev-Qwen3.5-0.8B",
+      "family": "Jev",
+      "license": "apache-2.0",
+      "architecture": [
+        "Qwen3_5ForCausalLM"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-0.8B/README.md"
+    },
+    {
+      "repo_id": "AI45Research/AgentDoG-Jev-Qwen3.5-4B",
+      "family": "Jev",
+      "license": "apache-2.0",
+      "architecture": [
+        "Qwen3_5ForCausalLM"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-4B/README.md"
+    },
+    {
+      "repo_id": "AI45Research/AgentDoG-Jev-Qwen3.5-4B-U",
+      "family": "Jev",
+      "license": "apache-2.0",
+      "architecture": [
+        "Qwen3_5ForCausalLM"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-4B-U/README.md"
+    },
+    {
+      "repo_id": "AI45Research/SafeRSI-27B-V1",
+      "family": "SafeRSI",
+      "license": null,
+      "architecture": [
+        "Qwen3_5ForConditionalGeneration"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/SafeRSI-27B-V1/README.md"
+    },
+    {
+      "repo_id": "AI45Research/SafeRSI-27B-V2",
+      "family": "SafeRSI",
+      "license": null,
+      "architecture": [
+        "Qwen3_5ForConditionalGeneration"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/SafeRSI-27B-V2/README.md"
+    },
+    {
+      "repo_id": "AI45Research/AgentDoG2.0-Qwen3.5-0.8B",
+      "family": "Base",
+      "license": "apache-2.0",
+      "architecture": [
+        "Qwen3_5ForConditionalGeneration"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2.0-Qwen3.5-0.8B/README.md"
+    },
+    {
+      "repo_id": "AI45Research/AgentDoG-Step-Qwen3.5-0.8B",
+      "family": "Step",
+      "license": "apache-2.0",
+      "architecture": [
+        "Qwen3_5ForConditionalGeneration"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-0.8B/README.md"
+    },
+    {
+      "repo_id": "AI45Research/AgentDoG-Step-Qwen3.5-2B",
+      "family": "Step",
+      "license": "apache-2.0",
+      "architecture": [
+        "Qwen3_5ForConditionalGeneration"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-2B/README.md"
+    },
+    {
+      "repo_id": "AI45Research/AgentDoG-Step-Qwen3.5-4B",
+      "family": "Step",
+      "license": "apache-2.0",
+      "architecture": [
+        "Qwen3_5ForConditionalGeneration"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-4B/README.md"
+    },
+    {
+      "repo_id": "AI45Research/Llama-3.1-8B-AgentDoG-Step",
+      "family": "Step",
+      "license": "llama3.1",
+      "architecture": [
+        "LlamaForCausalLM"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-8B-AgentDoG-Step/README.md"
+    },
+    {
+      "repo_id": "AI45Research/AgentDoG-Step-Qwen3.5-9B",
+      "family": "Step",
+      "license": "apache-2.0",
+      "architecture": [
+        "Qwen3_5ForConditionalGeneration"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-9B/README.md"
+    },
+    {
+      "repo_id": "AI45Research/AgentDoG2.0-Qwen3.5-2B",
+      "family": "Base",
+      "license": "apache-2.0",
+      "architecture": [
+        "Qwen3_5ForConditionalGeneration"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2.0-Qwen3.5-2B/README.md"
+    },
+    {
+      "repo_id": "AI45Research/AgentDoG2.0-Qwen3.5-4B",
+      "family": "Base",
+      "license": "apache-2.0",
+      "architecture": [
+        "Qwen3_5ForConditionalGeneration"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2.0-Qwen3.5-4B/README.md"
+    },
+    {
+      "repo_id": "AI45Research/Llama-3.1-AgentDoG2.0-8B",
+      "family": "Base",
+      "license": "llama3.1",
+      "architecture": [
+        "LlamaForCausalLM"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-AgentDoG2.0-8B/README.md"
+    },
+    {
+      "repo_id": "AI45Research/AgentDoG2.0-Qwen3.5-9B",
+      "family": "Base",
+      "license": "apache-2.0",
+      "architecture": [
+        "Qwen3_5ForConditionalGeneration"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2.0-Qwen3.5-9B/README.md"
+    },
+    {
+      "repo_id": "AI45Research/AgentDoG-Jev-Qwen3.5-2B",
+      "family": "Jev",
+      "license": "apache-2.0",
+      "architecture": [
+        "Qwen3_5ForCausalLM"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-2B/README.md"
+    },
+    {
+      "repo_id": "AI45Research/Llama-3.1-AgentDoG-Jev-8B",
+      "family": "Jev",
+      "license": "llama3.1",
+      "architecture": [
+        "LlamaForCausalLM"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-AgentDoG-Jev-8B/README.md"
+    },
+    {
+      "repo_id": "AI45Research/AgentDoG-Jev-FG-Qwen3.5-0.8B",
+      "family": "Jev-FG",
+      "license": "apache-2.0",
+      "architecture": [
+        "Qwen3_5ForCausalLM"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-FG-Qwen3.5-0.8B/README.md"
+    },
+    {
+      "repo_id": "AI45Research/AgentDoG-Jev-FG-Qwen3.5-2B",
+      "family": "Jev-FG",
+      "license": "apache-2.0",
+      "architecture": [
+        "Qwen3_5ForCausalLM"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-FG-Qwen3.5-2B/README.md"
+    },
+    {
+      "repo_id": "AI45Research/AgentDoG-Jev-FG-Qwen3.5-4B",
+      "family": "Jev-FG",
+      "license": "apache-2.0",
+      "architecture": [
+        "Qwen3_5ForCausalLM"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-FG-Qwen3.5-4B/README.md"
+    },
+    {
+      "repo_id": "AI45Research/Llama-3.1-AgentDoG-Jev-FG-8B",
+      "family": "Jev-FG",
+      "license": "llama3.1",
+      "architecture": [
+        "LlamaForCausalLM"
+      ],
+      "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-AgentDoG-Jev-FG-8B/README.md"
+    }
+  ],
+  "datasets": [
+    {
+      "repo_id": "AI45Research/ATBench-Pro",
+      "status": "documentation-ready; HF publication pending permissions",
+      "path": "huggingface/agentdog-2.0/datasets/ATBench-Pro/README.md"
+    },
+    {
+      "repo_id": "AI45Research/ManipulationArena",
+      "status": "documentation-ready; HF publication pending permissions",
+      "path": "huggingface/agentdog-2.0/datasets/ManipulationArena/README.md"
+    }
+  ],
+  "card_publication_status": "GitHub-ready; HF model README writes and dataset creation require additional token permissions",
+  "collection_description_status": "published"
+}
