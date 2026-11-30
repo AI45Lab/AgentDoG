@@ -16,7 +16,6 @@ tags:
 <p align="center">
   🐙 <a href="https://github.com/AI45Lab/AgentDoG"><b>GitHub</b></a> &nbsp; | &nbsp;
   🤗 <a href="https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe"><b>Models and Datasets</b></a> &nbsp; | &nbsp;
-  📄 <span>Technical report [Coming soon]</span> &nbsp; | &nbsp;
   🌐 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/"><b>Project Page</b></a> &nbsp; | &nbsp;
   🎬 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#demos"><b>Demos</b></a> &nbsp; | &nbsp;
   🚀 <a href="#usage-and-data-format"><b>Usage</b></a>
@@ -24,8 +23,6 @@ tags:
 
 # ManipulationArena: Evaluating Covert Goal Manipulation in Long-Horizon Agent Tasks
 
-> 🚧 **Coming soon — dataset files have not been uploaded yet.**
->
 > This repository currently provides the benchmark introduction and documentation only. The actual dataset is not yet available for download.
 
 **Part of [AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/)**
@@ -49,8 +46,6 @@ ManipulationArena studies that risk through executable red teaming. Each case pr
 **AgentDoG2 project overview, reproduced from the manuscript's main figure.** The panels compare (a) unsafe F1 and API inference cost, (b) inference latency and relative speedups, and (c) fine-grained diagnosis on **ATBench**. Cost estimates prioritize official API prices and use DeepInfra or OpenRouter rates for the base models of small open-source models and their derivatives. ManipulationArena evaluates live goal-manipulation attacks; its own attack and defense results appear below.
 
 ## Release Status
-
-**Coming soon — introduction only. Actual dataset files have not been uploaded yet.**
 
 This repository currently provides the dataset description for the **updated AgentDoG2 manuscript**. Dataset files, a finalized release schema, configuration and split names, loading instructions, and dataset-specific license terms are in preparation. The statistics below describe the manuscript snapshot; they do not imply that a downloadable dataset release is already available.
 
@@ -230,7 +225,7 @@ Dataset artifacts, exact environment setup, a released runner, configuration/spl
 
 ## License and Release Information
 
-**Dataset files: coming soon.** Dataset-specific license terms, environment access requirements and redistribution notices will accompany the data release. Model-weight and source-code licenses do not establish the license of this forthcoming benchmark or of third-party application materials.
+Dataset-specific license terms, environment access requirements and redistribution notices will accompany the data release. Model-weight and source-code licenses do not establish the license of this forthcoming benchmark or of third-party application materials.
 
 ## Citation
 

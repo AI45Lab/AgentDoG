@@ -19,7 +19,6 @@ tags:
 <p align="center">
   🐙 <a href="https://github.com/AI45Lab/AgentDoG"><b>GitHub</b></a> &nbsp; | &nbsp;
   🤗 <a href="https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe"><b>Models and Datasets</b></a> &nbsp; | &nbsp;
-  📄 <span>Technical report [Coming soon]</span> &nbsp; | &nbsp;
   🌐 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/"><b>Project Page</b></a> &nbsp; | &nbsp;
   🎬 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#demos"><b>Demos</b></a> &nbsp; | &nbsp;
   🚀 <a href="#getting-started"><b>Getting Started</b></a>
@@ -154,10 +153,6 @@ AgentDoG-Step adapts the StepGen data engine to build groups of unsafe, safely h
 </p>
 
 ## Getting Started
-
-**Official project guide: [Coming soon]**
-
-[AgentDoG2 Getting Started](https://github.com/Qin-Roy/AgentDoG/blob/main/docs/v2/getting_started.md)
 
 This example requires a GPU environment and a vLLM build supporting `Qwen3_5ForConditionalGeneration` (or `LlamaForCausalLM` for the Llama checkpoint) and the documented `--language-model-only` option. Install the serving runtime and HF CLI before running the commands below:
 

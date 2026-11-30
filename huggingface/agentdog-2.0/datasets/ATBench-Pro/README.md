@@ -18,7 +18,6 @@ tags:
 <p align="center">
   🐙 <a href="https://github.com/AI45Lab/AgentDoG"><b>GitHub</b></a> &nbsp; | &nbsp;
   🤗 <a href="https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe"><b>Models and Datasets</b></a> &nbsp; | &nbsp;
-  📄 <span>Technical report [Coming soon]</span> &nbsp; | &nbsp;
   🌐 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/"><b>Project Page</b></a> &nbsp; | &nbsp;
   🎬 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#demos"><b>Demos</b></a> &nbsp; | &nbsp;
   🚀 <a href="#usage-and-data-format"><b>Usage</b></a>
@@ -26,8 +25,6 @@ tags:
 
 # ATBench-Pro: A Long-Horizon Agent Trajectory Benchmark for Safety Evaluation and Diagnosis
 
-> 🚧 **Coming soon — dataset files have not been uploaded yet.**
->
 > This repository currently provides the benchmark introduction and documentation only. The actual dataset is not yet available for download.
 
 **Part of [AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/)**
@@ -55,8 +52,6 @@ ATBench-Pro follows the trajectory-level evaluation formulation of [ATBench](htt
 **AgentDoG2 project overview, reproduced from the manuscript's main figure.** The three panels compare (a) unsafe F1 and API inference cost, (b) inference latency and relative speedups, and (c) fine-grained diagnosis on **ATBench**. Cost estimates prioritize official API prices and use DeepInfra or OpenRouter rates for the base models of small open-source models and their derivatives. This figure provides project context; the **ATBench-Pro** results appear below in [Reported Model Results](#reported-model-results).
 
 ## Release Status
-
-**Coming soon — introduction only. Actual dataset files have not been uploaded yet.**
 
 This repository currently provides the dataset description for the **updated AgentDoG2 manuscript**. Dataset files, a finalized release schema, configuration and split names, loading instructions, and dataset-specific license terms are in preparation. The statistics below describe the manuscript snapshot; they do not imply that a downloadable dataset release is already available.
 
@@ -163,7 +158,7 @@ For the current method and result overview, see the [benchmark section](https://
 
 ## License and Release Information
 
-**Dataset files: coming soon.** Dataset-specific license terms, access conditions and redistribution notices will accompany the data release. The licenses of AgentDoG model weights, source code and earlier ATBench datasets do not establish the license of this forthcoming dataset.
+Dataset-specific license terms, access conditions and redistribution notices will accompany the data release. The licenses of AgentDoG model weights, source code and earlier ATBench datasets do not establish the license of this forthcoming dataset.
 
 ## Citation
 
