@@ -249,8 +249,7 @@ With Step in round V1, ManipulationArena attack success falls from **65.84%** fo
 
 ## Getting Started
 
-[AgentDoG2 Getting Started](docs/v2/getting_started.md) [Coming soon]
-
+- [AgentDoG2 Getting Started](docs/v2/getting_started.md) [Coming soon]
 - [AgentDoG 1.5 Getting Started](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v1_5.md)
 - [AgentDoG 1.0 Getting Started](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v1.md)
 

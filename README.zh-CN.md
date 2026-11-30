@@ -249,8 +249,7 @@ SafeRSI 利用失败轨迹开展两类递归自我改进（RSI）。**执行框�
 
 ## 快速开始
 
-[AgentDoG2 快速开始](docs/v2/getting_started.zh-CN.md) [待填写]
-
+- [AgentDoG2 快速开始](docs/v2/getting_started.zh-CN.md) [待填写]
 - [AgentDoG 1.5 快速开始](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v1_5.md)
 - [AgentDoG 1.0 快速开始](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v1.md)
 
