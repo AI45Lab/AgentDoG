@@ -72,7 +72,10 @@ Jev **4B-U** 是使用 1.5 统一检查点训练的二分类变体。上表列�
 
 ### SafeRSI
 
-策略模型权重下载 · [27B V1](https://huggingface.co/AI45Research/SafeRSI-27B-V1) · [27B V2](https://huggingface.co/AI45Research/SafeRSI-27B-V2)
+| 模型 | 参数量 | 权重下载 |
+| --- | ---: | --- |
+| SafeRSI-27B-V1 | 27B | [Hugging Face](https://huggingface.co/AI45Research/SafeRSI-27B-V1) |
+| SafeRSI-27B-V2 | 27B | [Hugging Face](https://huggingface.co/AI45Research/SafeRSI-27B-V2) |
 
 ### 历史版本
 
