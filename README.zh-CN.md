@@ -318,32 +318,84 @@ AgentDoG 项目采用 **Apache 2.0 许可证**。
 
 ---
 
+## 团队相关项目
+
+<div align="center">
+
+### 🧬 dot-skill（同事.skill）
+
+#### *"You folks building LLMs are all code-sages! Flesh is weak! Ascend to cyberspace!"*
+
+[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://github.com/titanwings/colleague-skill/blob/main/LICENSE)
+[![Python 3.9+](https://img.shields.io/badge/Python-3.9%2B-blue.svg)](https://python.org)
+[![AgentSkills](https://img.shields.io/badge/AgentSkills-Standard-green)](https://agentskills.io)
+[![Stars](https://img.shields.io/github/stars/titanwings/colleague-skill?style=social)](https://github.com/titanwings/colleague-skill/stargazers)
+
+[![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-blueviolet)](https://claude.ai/code)
+[![Hermes](https://img.shields.io/badge/Hermes-Skill-orange)](https://github.com/titanwings/colleague-skill)
+[![OpenClaw](https://img.shields.io/badge/OpenClaw-Skill-teal)](https://github.com/titanwings/colleague-skill)
+[![Codex](https://img.shields.io/badge/Codex-Skill-black)](https://github.com/titanwings/colleague-skill)
+
+[![Discord](https://img.shields.io/badge/Discord-Join%20Community-5865F2?logo=discord&logoColor=white)](https://discord.gg/NVX66RxWZv)
+
+<br>
+
+<a href="https://github.com/titanwings/colleague-skill">GitHub</a>&nbsp;&nbsp; | &nbsp;&nbsp;
+<a href="https://arxiv.org/pdf/2605.31264">📄 Technical Report</a>&nbsp;&nbsp; | &nbsp;&nbsp;
+<a href="https://titanwings.github.io/colleague-skill-site/">🌐 Project Page</a>
+
+</div>
+
+<table>
+<tr><td align="left">
+
+🧑‍💼 &nbsp;Your colleague quit, your mentor graduated, your teammate transferred — taking their whole playbook and context with them?<br>
+💞 &nbsp;Your family, old friends, partner drifting apart — and you want to hold on to the way it felt to be with them?<br>
+🌟 &nbsp;Your favorite author, idol, thinker you'll never meet — but you want to know what they'd say about your question?
+
+</td></tr>
+</table>
+
+<div align="center">
+
+### ✨ dot-skill solves all three.
+
+</div>
+
+---
+
 ## 📖 引用
 
 如果你的研究使用了 AgentDoG 或 ATBench，请引用以下文献。
 
 ```bibtex
 @article{liu2026agentdog15,
-  title={{AgentDoG} 1.5: A Lightweight and Scalable Alignment Framework for AI Agent Safety and Security},
+  title={AgentDoG 1.5: A Lightweight and Scalable Alignment Framework for AI Agent Safety and Security},
   author={Liu, Dongrui and Li, Yu and Yang, Zhonghao and Wang, Peng and Chen, Guanxu and Xie, Yuejin and Mao, Qinghua and Qu, Wanying and Zhu, Yanxu and Zhou, Tianyi and others},
   journal={arXiv preprint arXiv:2605.29801},
   year={2026}
 }
 
 @article{liu2026agentdog,
-  title={{AgentDoG}: A Diagnostic Guardrail Framework for AI Agent Safety and Security},
+  title={AgentDoG: A Diagnostic Guardrail Framework for AI Agent Safety and Security},
   author={Liu, Dongrui and Ren, Qihan and Qian, Chen and Shao, Shuai and Xie, Yuejin and Li, Yu and Yang, Zhonghao and Luo, Haoyu and Wang, Peng and Liu, Qingyu and others},
   journal={arXiv preprint arXiv:2601.18491},
   year={2026}
 }
 
 @article{li2026atbench,
-  title={{ATBench}: A Diverse and Realistic Agent Trajectory Benchmark for Safety Evaluation and Diagnosis},
-  author={Li, Yu and Luo, Haoyu and Xie, Yuejin and Fu, Yuqian and Yang, Zhonghao and Shao, Shuai and Ren, Qihan and Qu, Wanying and Fu, Yanwei and Yang, Yujiu and Shao, Jing and Hu, Xia and Liu, Dongrui},
+  title={ATBench: A Diverse and Realistic Trajectory Benchmark for Long-Horizon Agent Safety},
+  author={Li, Yu and Luo, Haoyu and Xie, Yuejin and Fu, Yuqian and Yang, Zhonghao and Shao, Shuai and Ren, Qihan and Qu, Wanying and Fu, Yanwei and Yang, Yujiu and others},
   journal={arXiv preprint arXiv:2604.02022},
   year={2026}
 }
 
+@misc{qian2026behind,
+      title={The Why Behind the Action: Unveiling Internal Drivers via Agentic Attribution},
+      author={Chen Qian and Peng Wang and Dongrui Liu and Junyao Yang and Dadi Guo and Ling Tang and Jilin Mei and Qihan Ren and Shuai Shao and Yong Liu and Jie Fu and Jing Shao and Xia Hu},
+      year={2026},
+      journal={arXiv preprint arXiv:2601.15075}
+}
 ```
 
 ---
