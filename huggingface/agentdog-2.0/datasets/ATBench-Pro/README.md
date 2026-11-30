@@ -26,6 +26,10 @@ tags:
 
 # ATBench-Pro: A Long-Horizon Agent Trajectory Benchmark for Safety Evaluation and Diagnosis
 
+> 🚧 **Coming soon — dataset files have not been uploaded yet.**
+>
+> This repository currently provides the benchmark introduction and documentation only. The actual dataset is not yet available for download.
+
 **Part of [AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/)**
 
 **ATBench-Pro evaluates whether models can identify and diagnose safety risks whose evidence is distributed across complete, long-horizon agent trajectories.** It covers delayed triggers, changing permissions, persistent memory, omitted obligations, and autonomous loss of control that isolated tool calls cannot explain.
@@ -41,6 +45,8 @@ ATBench-Pro follows the trajectory-level evaluation formulation of [ATBench](htt
 - **Loss of Control (LoC):** autonomous drift or unfaithful reporting arises during execution, including without an external attack.
 
 ## Release Status
+
+**Coming soon — introduction only. Actual dataset files have not been uploaded yet.**
 
 This repository currently provides the dataset description for the **updated AgentDoG2 manuscript**. Dataset files, a finalized release schema, configuration and split names, loading instructions, and dataset-specific license terms are in preparation. The statistics below describe the manuscript snapshot; they do not imply that a downloadable dataset release is already available.
 

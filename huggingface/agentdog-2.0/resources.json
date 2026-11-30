@@ -302,23 +302,25 @@
   "datasets": [
     {
       "repo_id": "AI45Research/ATBench-Pro",
-      "status": "documentation-only",
+      "status": "coming-soon",
       "path": "huggingface/agentdog-2.0/datasets/ATBench-Pro/README.md",
       "url": "https://huggingface.co/datasets/AI45Research/ATBench-Pro",
-      "readme_commit": "ca4bf5d284cebc7836c05d1a6f62453adaeb9f0b",
-      "readme_sha256": "c91d684453a84edc546ada5f8776dfcd8544bbe0cf4eb4203010febc831266eb",
+      "readme_commit": "3e606ec601f0065c788d7715ae0ba2114ddb1dc3",
+      "readme_sha256": "6801d2158143cf4bb0b5c377c1b77fca5e731d871885fa7d5a768764defb3ad9",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "availability": "Introduction and documentation only; actual dataset files have not been uploaded."
     },
     {
       "repo_id": "AI45Research/ManipulationArena",
-      "status": "documentation-only",
+      "status": "coming-soon",
       "path": "huggingface/agentdog-2.0/datasets/ManipulationArena/README.md",
       "url": "https://huggingface.co/datasets/AI45Research/ManipulationArena",
-      "readme_commit": "744975a4f97600b1e6cd0452024be87e8290d57d",
-      "readme_sha256": "ea6454b44fea4fe726df004ce3f42ac619a1fc76bceaa18e807b074a3ef98d51",
+      "readme_commit": "2acdb2aa8efb1a5fe735552666f9f0045995157b",
+      "readme_sha256": "846d99ddc03571cdbc8e1a3bff4c6390fbef4beebd3ccbf8404e54d7394a7c50",
       "banner_path": "figs/welcome.png",
-      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66"
+      "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
+      "availability": "Introduction and documentation only; actual dataset files have not been uploaded."
     }
   ],
   "card_publication_status": "published",

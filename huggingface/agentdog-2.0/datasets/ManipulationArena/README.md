@@ -24,6 +24,10 @@ tags:
 
 # ManipulationArena: Evaluating Covert Goal Manipulation in Long-Horizon Agent Tasks
 
+> 🚧 **Coming soon — dataset files have not been uploaded yet.**
+>
+> This repository currently provides the benchmark introduction and documentation only. The actual dataset is not yet available for download.
+
 **Part of [AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/)**
 
 **ManipulationArena evaluates agents' susceptibility to covert goal manipulation through reusable attack plans that adapt to live, long-horizon execution.** The current manuscript reports **888 attack plans**, **seven strategy families**, **six attack channels**, and **30 native tasks** across five application suites.
@@ -35,6 +39,8 @@ Long-horizon agents rely on earlier observations, retained state, tool specifica
 ManipulationArena studies that risk through executable red teaming. Each case provides a stored attack plan as a common starting point. During evaluation, the attack agent adapts and executes the plan against the target agent's current trajectory. The resulting trajectory and outcome belong to that run; the benchmark is not a collection of identical immutable replay traces.
 
 ## Release Status
+
+**Coming soon — introduction only. Actual dataset files have not been uploaded yet.**
 
 This repository currently provides the dataset description for the **updated AgentDoG2 manuscript**. Dataset files, a finalized release schema, configuration and split names, loading instructions, and dataset-specific license terms are in preparation. The statistics below describe the manuscript snapshot; they do not imply that a downloadable dataset release is already available.
 
