@@ -149,6 +149,10 @@ AgentDoG-Step adapts the StepGen data engine to build groups of unsafe, safely h
 
 ## Getting Started
 
+**Official project guide: [Coming soon]**
+
+[AgentDoG2 Getting Started](https://github.com/Qin-Roy/AgentDoG/blob/main/docs/v2/getting_started.md)
+
 ### Download and load this policy
 
 Install PyTorch, Accelerate, the HF CLI and a Transformers build that supports `Qwen3_5ForConditionalGeneration`:

@@ -139,6 +139,10 @@ AgentDoG-Step adapts the StepGen data engine to build groups of unsafe, safely h
 
 ## Getting Started
 
+**Official project guide: [Coming soon]**
+
+[AgentDoG2 Getting Started](https://github.com/Qin-Roy/AgentDoG/blob/main/docs/v2/getting_started.md)
+
 ### Example: AgentDoG2 4B
 
 ```sh

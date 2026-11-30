@@ -156,6 +156,10 @@ AgentDoG-Step adapts the StepGen data engine to build groups of unsafe, safely h
 
 ## Getting Started
 
+**Official project guide: [Coming soon]**
+
+[AgentDoG2 Getting Started](https://github.com/Qin-Roy/AgentDoG/blob/main/docs/v2/getting_started.md)
+
 ```sh
 python -m pip install torch accelerate "transformers==5.2.0"
 hf download AI45Research/Llama-3.1-AgentDoG2-8B --local-dir ./model

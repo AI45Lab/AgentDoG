@@ -155,6 +155,10 @@ AgentDoG-Step adapts the StepGen data engine to build groups of unsafe, safely h
 
 ## Getting Started
 
+**Official project guide: [Coming soon]**
+
+[AgentDoG2 Getting Started](https://github.com/Qin-Roy/AgentDoG/blob/main/docs/v2/getting_started.md)
+
 This example requires a GPU environment and a vLLM build supporting `Qwen3_5ForConditionalGeneration` (or `LlamaForCausalLM` for the Llama checkpoint) and the documented `--language-model-only` option. Install the serving runtime and HF CLI before running the commands below:
 
 ```bash
