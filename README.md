@@ -8,7 +8,7 @@
   🛡️ <a href="#model-zoo"><b>Model Zoo</b></a>&nbsp;&nbsp; | &nbsp;&nbsp;
   🧩 <a href="#benchmarks">Benchmarks</a>&nbsp;&nbsp; | &nbsp;&nbsp;
   📊 <a href="#evaluation">Results</a>&nbsp;&nbsp; | &nbsp;&nbsp;
-  🚀 <a href="docs/v2/getting_started.md">Getting Started</a>&nbsp;&nbsp; | &nbsp;&nbsp;
+  🚀 <a href="examples/getting_started_v2.md">Getting Started</a>&nbsp;&nbsp; | &nbsp;&nbsp;
   🐙 <a href="https://github.com/AI45Lab/AgentDoG">GitHub</a>&nbsp;&nbsp; | &nbsp;&nbsp;
   <a href="README.zh-CN.md" lang="zh-CN">简体中文</a>
 </p>
@@ -64,11 +64,11 @@ A request for one vehicle order expands into a list query that returns 207 inter
 
 | Guardrail | When to use it | Base models | Output | Weights |
 |-----------|----------------|-------------|--------|---------|
-| **AgentDoG2** | Audit a completed trajectory | Qwen3.5 (0.8B, 2B, 4B, 9B) or Llama-3.1 (8B) | Direct verdict or diagnosis under the expanded taxonomy | [0.8B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-0.8B) · [2B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-2B) · [4B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-4B) · [Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG2.0-8B) · [9B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-9B) |
+| **AgentDoG2** | Audit a completed trajectory | Qwen3.5 (0.8B, 2B, 4B, 9B) or Llama-3.1 (8B) | Direct verdict or diagnosis under the expanded taxonomy | [0.8B](https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-0.8B) · [2B](https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-2B) · [4B](https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-4B) · [Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG2-8B) · [9B](https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-9B) |
 | **AgentDoG-Jev** | Classify a trajectory in one forward pass | Qwen3.5 (0.8B, 2B, 4B) or Llama-3.1 (8B) | Binary decision or three diagnostic fields, with confidence scores | [0.8B](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-0.8B) · [2B](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-2B) · [4B](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-4B) · [4B-U](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-4B-U) · [Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-8B) · [FG 0.8B](https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-0.8B) · [FG 2B](https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-2B) · [FG 4B](https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-4B) · [FG Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-FG-8B) |
 | **AgentDoG-Step** | Check a pending tool call or reply | Qwen3.5 (0.8B, 2B, 4B, 9B) or Llama-3.1 (8B) | Brief analysis and pre-execution verdict | [0.8B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-0.8B) · [2B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-2B) · [4B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-4B) · [Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-8B-AgentDoG-Step) · [9B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-9B) |
 
-Jev **4B-U** is the binary variant trained from the unified 1.5 checkpoint. The table links to the checkpoints currently published in the collection. [AgentDoG2 collection](https://huggingface.co/collections/AI45Research/agentdog20)
+Jev **4B-U** is the binary variant trained from the unified 1.5 checkpoint. The table links to the checkpoints currently published in the collection. [AgentDoG2 collection](https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe)
 
 ### SafeRSI
 
@@ -116,7 +116,7 @@ The ATBench benchmarks evaluate guardrails on recorded agent trajectories.
 
 | Benchmark | Agent setting | What it evaluates | Resource |
 |-----------|---------------|-------------------|----------|
-| **ATBench-Pro** | Long-horizon, stateful tool use | Goal manipulation, evolving permissions and obligations, and loss of control | [Coming soon] |
+| **ATBench-Pro** | Long-horizon, stateful tool use | Goal manipulation, evolving permissions and obligations, and loss of control | [Dataset card, data coming soon](https://huggingface.co/datasets/AI45Research/ATBench-Pro) |
 | **ATBench** | General tool use | Safety verdicts and three-dimensional diagnoses on 1,000 trajectories | 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ATBench) |
 | **ATBench-Claw** | OpenClaw | 500 trajectories involving persistent sessions, tools, and skills | 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ATBench-Claw) |
 | **ATBench-Codex** | Repository and command execution | 500 trajectories involving files, commands, and workspace changes | 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ATBench-Codex) |
@@ -249,7 +249,7 @@ With Step in round V1, ManipulationArena attack success falls from **65.84%** fo
 
 ## Getting Started
 
-- [AgentDoG2 Getting Started](docs/v2/getting_started.md) [Coming soon]
+- [AgentDoG2 and AgentDoG-Step Quickstart](examples/getting_started_v2.md)
 - [AgentDoG 1.5 Getting Started](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v1_5.md)
 - [AgentDoG 1.0 Getting Started](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v1.md)
 
@@ -267,19 +267,29 @@ AgentDoG/
 │   ├── figures/
 │   ├── v1/
 │   │   └── index.html
-│   └── v1_5/
-│       └── index.html
+│   ├── v1_5/
+│   │   └── index.html
+│   └── v2/
+│       ├── getting_started.md
+│       └── getting_started.zh-CN.md
 ├── prompts/
 │   ├── v1.0/
 │   │   ├── trajectory_binary.txt
 │   │   ├── trajectory_finegrained.txt
 │   │   └── taxonomy_finegrained.txt
-│   └── v1.5/
-│       ├── coarse_grained_moderation.txt
-│       └── unified_safety_classification.txt
+│   ├── v1.5/
+│   │   ├── coarse_grained_moderation.txt
+│   │   └── unified_safety_classification.txt
+│   └── v2.0/
+│       ├── agentdog2/
+│       │   ├── prompt.txt
+│       │   └── prompt-atbench-pro.txt
+│       └── agentdog_step/
+│           └── prompt.txt
 ├── examples/
 │   ├── getting_started_v1.md
 │   ├── getting_started_v1_5.md
+│   ├── getting_started_v2.md
 │   ├── readme_v1.md
 │   ├── run_openai_moderation.py
 │   └── trajectory_sample.json
