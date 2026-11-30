@@ -72,10 +72,12 @@ Jev **4B-U** is the binary variant trained from the unified 1.5 checkpoint. The 
 
 ### SafeRSI
 
-| Model | Parameters | Weights |
+| Model or harness | Parameters | Resources |
 | --- | ---: | --- |
 | SafeRSI-27B-V1 | 27B | [Hugging Face](https://huggingface.co/AI45Research/SafeRSI-27B-V1) |
 | SafeRSI-27B-V2 | 27B | [Hugging Face](https://huggingface.co/AI45Research/SafeRSI-27B-V2) |
+| SafeRSI Harness V1 | — | [Coming soon] |
+| SafeRSI Harness V2 | — | [Coming soon] |
 
 ### Earlier releases
 
