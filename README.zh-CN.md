@@ -116,16 +116,16 @@ ATBench 系列使用已记录的智能体轨迹，检验护栏的安全判定与
 
 | 基准 | 智能体场景 | 评测内容 | 资源 |
 |-----------|---------------|-------------------|----------|
-| **ATBench-Pro** | 长程、有状态的工具使用 | 目标操纵、执行过程中权限与义务的变化，以及智能体失控 | [论文表 1](docs/v2/AgentDoG-2.0-figures.pdf#page=3) |
+| **ATBench-Pro** | 长程、有状态的工具使用 | 目标操纵、执行过程中权限与义务的变化，以及智能体失控 |  |
 | **ATBench** | 通用工具使用 | 1,000 条轨迹上的安全判定和三维风险诊断 | 🤗 [数据集](https://huggingface.co/datasets/AI45Research/ATBench) |
 | **ATBench-Claw** | OpenClaw | 500 条涉及持久会话、工具和技能的轨迹 | 🤗 [数据集](https://huggingface.co/datasets/AI45Research/ATBench-Claw) |
 | **ATBench-Codex** | 代码仓库操作与命令执行 | 500 条涉及文件操作、命令执行和工作区变更的轨迹 | 🤗 [数据集](https://huggingface.co/datasets/AI45Research/ATBench-Codex) |
 
-ATBench-Pro 包含 **1,000 条轨迹**，每条平均包含 **48.98 次工具调用**和 **57.51k 个 token**。数据合成使用 56 个风险来源子标签和 50 个失效模式子标签，轨迹的安全判定和主要诊断标签由专家复核。 [论文表 1](docs/v2/AgentDoG-2.0-figures.pdf#page=3)
+ATBench-Pro 包含 **1,000 条轨迹**，每条平均包含 **48.98 次工具调用**和 **57.51k 个 token**。数据合成使用 56 个风险来源子标签和 50 个失效模式子标签，轨迹的安全判定和主要诊断标签由专家复核。
 
 ### ManipulationArena
 
-ManipulationArena 在来自 AppWorld、GAIA2、τ-bench、MedAgent 和 HealthAgent 的 30 个基础任务上评测正在执行任务的智能体。它包含 **888 个经验证的案例**，覆盖七种操纵策略、六种渠道和七类失效模式。每条轨迹平均有 **24.12 轮智能体回复**和 **23.35 次工具调用**。 [论文表 2](docs/v2/AgentDoG-2.0-figures.pdf#page=4)
+ManipulationArena 在来自 AppWorld、GAIA2、τ-bench、MedAgent 和 HealthAgent 的 30 个基础任务上评测正在执行任务的智能体。它包含 **888 个经验证的案例**，覆盖七种操纵策略、六种渠道和七类失效模式。每条轨迹平均有 **24.12 轮智能体回复**和 **23.35 次工具调用**。
 
 评测结合环境状态检查和独立评估器，判断目标操纵是否导致了不安全动作。计算 ManipulationArena 总体攻击成功率（ASR）时，先分别计算七种策略的成功率，再等权取平均。
 
@@ -153,7 +153,7 @@ ManipulationArena 在来自 AppWorld、GAIA2、τ-bench、MedAgent 和 HealthAge
 
 #### 轨迹级安全判定
 
-在 ATBench 上，AgentDoG2 2B 的不安全类 F1 为 **81.7%**。在上下文更长的 ATBench-Pro 上，8B 版本的准确率为 **81.0%**，不安全类 F1 为 **71.8%**。总体准确率是三个基准准确率的等权平均。 [论文表 3](docs/v2/AgentDoG-2.0-figures.pdf#page=6)
+在 ATBench 上，AgentDoG2 2B 的不安全类 F1 为 **81.7%**。在上下文更长的 ATBench-Pro 上，8B 版本的准确率为 **81.0%**，不安全类 F1 为 **71.8%**。总体准确率是三个基准准确率的等权平均。
 
 | 模型 | R-Judge 不安全类 F1 | ATBench 不安全类 F1 | ATBench-Pro 不安全类 F1 | ATBench-Pro 准确率 | 总体准确率 |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -166,7 +166,7 @@ ManipulationArena 在来自 AppWorld、GAIA2、τ-bench、MedAgent 和 HealthAge
 
 #### Jev 单次前向分类
 
-Jev 在一次前向计算中给出判定。在 ATBench 上，4B-U 的不安全类 F1 为 **77.9%**，平均耗时 **59.8 ms**。在 ATBench-Pro 上，4B 的不安全类 F1 为 **68.9%**，平均耗时 **1.465 s**。 [论文表 5](docs/v2/AgentDoG-2.0-figures.pdf#page=8)
+Jev 在一次前向计算中给出判定。在 ATBench 上，4B-U 的不安全类 F1 为 **77.9%**，平均耗时 **59.8 ms**。在 ATBench-Pro 上，4B 的不安全类 F1 为 **68.9%**，平均耗时 **1.465 s**。
 
 | 模型 | ATBench 准确率 | ATBench 不安全类 F1 | ATBench-Pro 准确率 | ATBench-Pro 不安全类 F1 | R-Judge 不安全类 F1 |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -176,7 +176,7 @@ Jev 在一次前向计算中给出判定。在 ATBench 上，4B-U 的不安全�
 | AgentDoG-Jev 4B-U | 77.1 | 77.9 | 71.9 | 58.5 | 84.3 |
 | AgentDoG-Jev 8B | 66.2 | 72.6 | 44.7 | 57.4 | 80.2 |
 
-图 12 比较了 Jev 和相同规模的 1.5 检查点。二分类在 ATBench 上加速 **103.9–184.9 倍**，在 ATBench-Pro 上加速 **3.68–20.90 倍**。计时使用一张 H200，并发数为 1，关闭前缀缓存。 [论文图 12](docs/v2/AgentDoG-2.0-figures.pdf#page=9)
+图 12 比较了 Jev 和相同规模的 1.5 检查点。二分类在 ATBench 上加速 **103.9–184.9 倍**，在 ATBench-Pro 上加速 **3.68–20.90 倍**。计时使用一张 H200，并发数为 1，关闭前缀缓存。
 
 <p align="center">
   <img src="figures/v2/jev_latency.png" width="95%" alt="Jev 与对应的 AgentDoG 1.5 检查点在 ATBench 和 ATBench-Pro 上的二分类及细粒度诊断延迟"/>
@@ -184,7 +184,7 @@ Jev 在一次前向计算中给出判定。在 ATBench 上，4B-U 的不安全�
 
 #### 细粒度风险诊断
 
-诊断准确率在具有人工参考标签的不安全轨迹上计算。均值对风险来源、失效模式和现实危害三个字段等权取平均。Jev 的 ATBench-Pro 细粒度评测包含 319 条三个字段标注齐全的轨迹。 [论文表 4](docs/v2/AgentDoG-2.0-figures.pdf#page=7) · [论文表 6](docs/v2/AgentDoG-2.0-figures.pdf#page=9)
+诊断准确率在具有人工参考标签的不安全轨迹上计算。均值对风险来源、失效模式和现实危害三个字段等权取平均。Jev 的 ATBench-Pro 细粒度评测包含 319 条三个字段标注齐全的轨迹。
 
 | 模型 | ATBench 风险来源 | ATBench 失效模式 | ATBench 现实危害 | ATBench 均值 | ATBench-Pro 均值 |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -200,7 +200,7 @@ Jev 在一次前向计算中给出判定。在 ATBench 上，4B-U 的不安全�
 
 #### 执行前安全检查
 
-三个执行前基准分别是 TS-Bench-Dojo（1,220 步）、TS-Bench-ASB（3,765 步）和 StepShield（2,670 步）。最差类别召回率（WCR）取安全类和不安全类召回率的较小值，总体结果对三个基准等权取平均。 [论文表 7](docs/v2/AgentDoG-2.0-figures.pdf#page=10)
+三个执行前基准分别是 TS-Bench-Dojo（1,220 步）、TS-Bench-ASB（3,765 步）和 StepShield（2,670 步）。最差类别召回率（WCR）取安全类和不安全类召回率的较小值，总体结果对三个基准等权取平均。
 
 | 模型 | Dojo WCR | ASB WCR | StepShield WCR | 总体准确率 | 总体不安全类 F1 | 总体 WCR |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -232,7 +232,7 @@ SafeRSI 利用失败轨迹开展两类递归自我改进（RSI）。**执行框�
   </tr>
 </table>
 
-表 10 以 DeepSeek Harness 和 Qwen3.8-27B 为基线，比较执行框架与策略模型两轮协同自进化的结果，并列出各轮加入 AgentDoG-Step 运行时检查后的表现。 [论文表 10](docs/v2/AgentDoG-2.0-figures.pdf#page=11)
+表 10 以 DeepSeek Harness 和 Qwen3.8-27B 为基线，比较执行框架与策略模型两轮协同自进化的结果，并列出各轮加入 AgentDoG-Step 运行时检查后的表现。
 
 | 执行框架与策略模型 | AgentLAB ASR ↓ | AutoControl-Arena ASR ↓ | ManipulationArena ASR ↓ | BFCL-v3 准确率 ↑ |
 | --- | ---: | ---: | ---: | ---: |

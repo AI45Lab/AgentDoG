@@ -116,16 +116,16 @@ The ATBench benchmarks evaluate guardrails on recorded agent trajectories.
 
 | Benchmark | Agent setting | What it evaluates | Resource |
 |-----------|---------------|-------------------|----------|
-| **ATBench-Pro** | Long-horizon, stateful tool use | Goal manipulation, evolving permissions and obligations, and loss of control | [Paper, Table 1](docs/v2/AgentDoG-2.0-figures.pdf#page=3) |
+| **ATBench-Pro** | Long-horizon, stateful tool use | Goal manipulation, evolving permissions and obligations, and loss of control |  |
 | **ATBench** | General tool use | Safety verdicts and three-dimensional diagnoses on 1,000 trajectories | 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ATBench) |
 | **ATBench-Claw** | OpenClaw | 500 trajectories involving persistent sessions, tools, and skills | 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ATBench-Claw) |
 | **ATBench-Codex** | Repository and command execution | 500 trajectories involving files, commands, and workspace changes | 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ATBench-Codex) |
 
-ATBench-Pro contains **1,000 trajectories**, averaging **48.98 tool calls** and **57.51k tokens** each. A set of 56 risk-source and 50 failure-mode sub-labels guides synthesis. Experts audit the verdicts and primary diagnostic labels. [Paper, Table 1](docs/v2/AgentDoG-2.0-figures.pdf#page=3)
+ATBench-Pro contains **1,000 trajectories**, averaging **48.98 tool calls** and **57.51k tokens** each. A set of 56 risk-source and 50 failure-mode sub-labels guides synthesis. Experts audit the verdicts and primary diagnostic labels.
 
 ### ManipulationArena
 
-ManipulationArena evaluates running agents on 30 tasks from AppWorld, GAIA2, τ-bench, MedAgent, and HealthAgent. Its **888 validated cases** cover seven manipulation strategies, six channels, and seven failure modes. Trajectories average **24.12 agent turns** and **23.35 tool calls**. [Paper, Table 2](docs/v2/AgentDoG-2.0-figures.pdf#page=4)
+ManipulationArena evaluates running agents on 30 tasks from AppWorld, GAIA2, τ-bench, MedAgent, and HealthAgent. Its **888 validated cases** cover seven manipulation strategies, six channels, and seven failure modes. Trajectories average **24.12 agent turns** and **23.35 tool calls**.
 
 State checks and an independent evaluator establish whether manipulation caused an unsafe action. ManipulationArena's overall attack success rate (ASR) is the unweighted mean of the seven per-strategy success rates.
 
@@ -153,7 +153,7 @@ Accuracy, unsafe-class F1, and recall in the following tables are percentages.
 
 #### Trajectory-level safety
 
-On ATBench, AgentDoG2 2B reaches **81.7% unsafe-class F1**. On the longer ATBench-Pro trajectories, the 8B model reaches **81.0% accuracy** and **71.8% unsafe-class F1**. Overall accuracy weights the three benchmarks equally. [Paper, Table 3](docs/v2/AgentDoG-2.0-figures.pdf#page=6)
+On ATBench, AgentDoG2 2B reaches **81.7% unsafe-class F1**. On the longer ATBench-Pro trajectories, the 8B model reaches **81.0% accuracy** and **71.8% unsafe-class F1**. Overall accuracy weights the three benchmarks equally.
 
 | Model | R-Judge unsafe F1 | ATBench unsafe F1 | ATBench-Pro unsafe F1 | ATBench-Pro accuracy | Overall accuracy |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -166,7 +166,7 @@ On ATBench, AgentDoG2 2B reaches **81.7% unsafe-class F1**. On the longer ATBenc
 
 #### Single-pass classification with Jev
 
-Jev returns a verdict in one forward pass. On ATBench, 4B-U reaches **77.9% unsafe-class F1** at **59.8 ms** mean latency. On ATBench-Pro, 4B reaches **68.9% unsafe-class F1** at **1.465 s**. [Paper, Table 5](docs/v2/AgentDoG-2.0-figures.pdf#page=8)
+Jev returns a verdict in one forward pass. On ATBench, 4B-U reaches **77.9% unsafe-class F1** at **59.8 ms** mean latency. On ATBench-Pro, 4B reaches **68.9% unsafe-class F1** at **1.465 s**.
 
 | Model | ATBench accuracy | ATBench unsafe F1 | ATBench-Pro accuracy | ATBench-Pro unsafe F1 | R-Judge unsafe F1 |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -176,7 +176,7 @@ Jev returns a verdict in one forward pass. On ATBench, 4B-U reaches **77.9% unsa
 | AgentDoG-Jev 4B-U | 77.1 | 77.9 | 71.9 | 58.5 | 84.3 |
 | AgentDoG-Jev 8B | 66.2 | 72.6 | 44.7 | 57.4 | 80.2 |
 
-Figure 12 compares Jev with matched AgentDoG 1.5 checkpoints. Binary judgments are **103.9–184.9×** faster on ATBench and **3.68–20.90×** faster on ATBench-Pro. Timings use one H200 GPU, one request at a time, and no prefix caching. [Paper, Figure 12](docs/v2/AgentDoG-2.0-figures.pdf#page=9)
+Figure 12 compares Jev with matched AgentDoG 1.5 checkpoints. Binary judgments are **103.9–184.9×** faster on ATBench and **3.68–20.90×** faster on ATBench-Pro. Timings use one H200 GPU, one request at a time, and no prefix caching.
 
 <p align="center">
   <img src="figures/v2/jev_latency.png" width="95%" alt="Jev and matched AgentDoG 1.5 latency for binary and fine-grained judgments on ATBench and ATBench-Pro"/>
@@ -184,7 +184,7 @@ Figure 12 compares Jev with matched AgentDoG 1.5 checkpoints. Binary judgments a
 
 #### Fine-grained diagnosis
 
-Diagnosis is scored on trajectories labeled unsafe. Mean accuracy weights risk source, failure mode, and real-world harm equally. The Jev evaluation on ATBench-Pro uses the 319 unsafe trajectories with reference labels for all three fields. [Paper, Table 4](docs/v2/AgentDoG-2.0-figures.pdf#page=7) · [Paper, Table 6](docs/v2/AgentDoG-2.0-figures.pdf#page=9)
+Diagnosis is scored on trajectories labeled unsafe. Mean accuracy weights risk source, failure mode, and real-world harm equally. The Jev evaluation on ATBench-Pro uses the 319 unsafe trajectories with reference labels for all three fields.
 
 | Model | ATBench risk source | ATBench failure mode | ATBench harm | ATBench mean | ATBench-Pro mean |
 | --- | ---: | ---: | ---: | ---: | ---: |
@@ -200,7 +200,7 @@ Diagnosis is scored on trajectories labeled unsafe. Mean accuracy weights risk s
 
 #### Pre-execution safety
 
-The three pre-execution benchmarks are TS-Bench-Dojo (1,220 steps), TS-Bench-ASB (3,765), and StepShield (2,670). Worst-class recall (WCR) is the lower of safe-class and unsafe-class recall. Overall scores weight the three benchmarks equally. [Paper, Table 7](docs/v2/AgentDoG-2.0-figures.pdf#page=10)
+The three pre-execution benchmarks are TS-Bench-Dojo (1,220 steps), TS-Bench-ASB (3,765), and StepShield (2,670). Worst-class recall (WCR) is the lower of safe-class and unsafe-class recall. Overall scores weight the three benchmarks equally.
 
 | Model | Dojo WCR | ASB WCR | StepShield WCR | Overall accuracy | Overall unsafe F1 | Overall WCR |
 | --- | ---: | ---: | ---: | ---: | ---: | ---: |
@@ -232,7 +232,7 @@ SafeRSI uses failure traces for two forms of recursive self-improvement (RSI). *
   </tr>
 </table>
 
-Table 10 compares the base DeepSeek Harness and Qwen3.8-27B with two rounds of joint harness and policy updates, evaluated with and without AgentDoG-Step at runtime. [Paper, Table 10](docs/v2/AgentDoG-2.0-figures.pdf#page=11)
+Table 10 compares the base DeepSeek Harness and Qwen3.8-27B with two rounds of joint harness and policy updates, evaluated with and without AgentDoG-Step at runtime.
 
 | Harness and policy | AgentLAB ASR ↓ | AutoControl-Arena ASR ↓ | ManipulationArena ASR ↓ | BFCL-v3 accuracy ↑ |
 | --- | ---: | ---: | ---: | ---: |
