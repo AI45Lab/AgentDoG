@@ -70,6 +70,10 @@ AgentDoG2 是面向长程任务的智能体安全护栏框架。一次授权可�
 
 Jev **4B-U** 是使用 1.5 统一检查点训练的二分类变体。上表列出合集内已发布的检查点。 [AgentDoG2 合集](https://huggingface.co/collections/AI45Research/agentdog20)
 
+### SafeRSI
+
+策略模型权重下载 · [27B V1](https://huggingface.co/AI45Research/SafeRSI-27B-V1) · [27B V2](https://huggingface.co/AI45Research/SafeRSI-27B-V2)
+
 ### 历史版本
 
 | 版本 | 可用检查点 | Hugging Face | ModelScope |
@@ -207,8 +211,6 @@ Jev 在一次前向计算中给出判定。在 ATBench 上，4B-U 的不安全�
 ---
 
 ## SafeRSI
-
-策略模型权重下载 · [27B V1](https://huggingface.co/AI45Research/SafeRSI-27B-V1) · [27B V2](https://huggingface.co/AI45Research/SafeRSI-27B-V2)
 
 SafeRSI 利用失败轨迹开展两类递归自我改进（RSI）。**执行框架自进化**根据失败原因补充行为规则或运行时检查，并在留出的案例上验证修复效果。**策略模型自进化**保留出错前的交互历史，用经过审核的安全后续动作训练模型。AgentDoG-Step 还可以在动作执行前检查新策略提出的动作。
 

@@ -70,6 +70,10 @@ A request for one vehicle order expands into a list query that returns 207 inter
 
 Jev **4B-U** is the binary variant trained from the unified 1.5 checkpoint. The table links to the checkpoints currently published in the collection. [AgentDoG2 collection](https://huggingface.co/collections/AI45Research/agentdog20)
 
+### SafeRSI
+
+Policy model checkpoints · [27B V1](https://huggingface.co/AI45Research/SafeRSI-27B-V1) · [27B V2](https://huggingface.co/AI45Research/SafeRSI-27B-V2)
+
 ### Earlier releases
 
 | Release | Available checkpoints | Hugging Face | ModelScope |
@@ -207,8 +211,6 @@ The three pre-execution benchmarks are TS-Bench-Dojo (1,220 steps), TS-Bench-ASB
 ---
 
 ## SafeRSI
-
-Policy model checkpoints · [27B V1](https://huggingface.co/AI45Research/SafeRSI-27B-V1) · [27B V2](https://huggingface.co/AI45Research/SafeRSI-27B-V2)
 
 SafeRSI uses failure traces for two forms of recursive self-improvement (RSI). **Harness self-improvement** translates observed failures into rules or runtime checks and validates them on held-out cases. **Policy model self-improvement** preserves the history before a failure and trains the model on reviewed, safer continuations. AgentDoG-Step can check the updated policy’s proposed actions before execution.
 
