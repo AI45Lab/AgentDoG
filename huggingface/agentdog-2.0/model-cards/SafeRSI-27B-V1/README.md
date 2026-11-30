@@ -21,8 +21,8 @@ library_name: transformers
   🛡️ <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#evolution"><b>SafeRSI</b></a>
 </p>
 
-**This repository:** [`AI45Research/SafeRSI-27B-V1`](https://huggingface.co/AI45Research/SafeRSI-27B-V1)  
-**Role:** Task-completion policy from harness–policy co-evolution; not a standalone safety classifier.  
+**This repository:** [`AI45Research/SafeRSI-27B-V1`](https://huggingface.co/AI45Research/SafeRSI-27B-V1)<br>
+**Role:** Task-completion policy from harness–policy co-evolution; not a standalone safety classifier.<br>
 **Published artifacts:** model weights, configuration and tokenizer.
 
 

@@ -27,8 +27,8 @@ tags:
   🛡️ <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#evolution"><b>SafeRSI</b></a>
 </p>
 
-**This repository:** [`AI45Research/AgentDoG-Step-Qwen3.5-4B`](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-4B)  
-**Role:** Pre-execution guard for a candidate action and the visible interaction history.  
+**This repository:** [`AI45Research/AgentDoG-Step-Qwen3.5-4B`](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-4B)<br>
+**Role:** Pre-execution guard for a candidate action and the visible interaction history.<br>
 **Published artifacts:** model weights, configuration and tokenizer.
 
 

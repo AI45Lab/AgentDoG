@@ -26,8 +26,8 @@ tags:
   🛡️ <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#evolution"><b>SafeRSI</b></a>
 </p>
 
-**This repository:** [`AI45Research/AgentDoG-Jev-Qwen3.5-2B`](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-2B)  
-**Role:** Single-forward-pass binary safety guard using the repository-specific decision mapping.  
+**This repository:** [`AI45Research/AgentDoG-Jev-Qwen3.5-2B`](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-2B)<br>
+**Role:** Single-forward-pass binary safety guard using the repository-specific decision mapping.<br>
 **Published artifacts:** model weights, configuration and tokenizer.
 **Decision fields:** `safety`.
 

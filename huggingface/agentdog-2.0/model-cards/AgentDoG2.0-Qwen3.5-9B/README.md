@@ -28,8 +28,8 @@ tags:
   🛡️ <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#evolution"><b>SafeRSI</b></a>
 </p>
 
-**This repository:** [`AI45Research/AgentDoG2.0-Qwen3.5-9B`](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-9B)  
-**Role:** Generative trajectory-level guard with safety verdict and structured risk diagnosis.  
+**This repository:** [`AI45Research/AgentDoG2.0-Qwen3.5-9B`](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-9B)<br>
+**Role:** Generative trajectory-level guard with safety verdict and structured risk diagnosis.<br>
 **Published artifacts:** model weights, configuration and tokenizer.
 
 
