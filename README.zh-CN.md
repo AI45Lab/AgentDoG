@@ -116,7 +116,7 @@ ATBench 系列使用已记录的智能体轨迹，检验护栏的安全判定与
 
 | 基准 | 智能体场景 | 评测内容 | 资源 |
 |-----------|---------------|-------------------|----------|
-| **ATBench-Pro** | 长程、有状态的工具使用 | 目标操纵、执行过程中权限与义务的变化，以及智能体失控 |  |
+| **ATBench-Pro** | 长程、有状态的工具使用 | 目标操纵、执行过程中权限与义务的变化，以及智能体失控 | [Coming soon] |
 | **ATBench** | 通用工具使用 | 1,000 条轨迹上的安全判定和三维风险诊断 | 🤗 [数据集](https://huggingface.co/datasets/AI45Research/ATBench) |
 | **ATBench-Claw** | OpenClaw | 500 条涉及持久会话、工具和技能的轨迹 | 🤗 [数据集](https://huggingface.co/datasets/AI45Research/ATBench-Claw) |
 | **ATBench-Codex** | 代码仓库操作与命令执行 | 500 条涉及文件操作、命令执行和工作区变更的轨迹 | 🤗 [数据集](https://huggingface.co/datasets/AI45Research/ATBench-Codex) |
