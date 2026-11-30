@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="figures/v2/welcome.png" width="70%" alt="AgentDoG 2.0 技术报告"/>
+  <img src="figures/v2/welcome.png" width="70%" alt="AgentDoG2 技术报告"/>
 </p>
 
 <p align="center">
@@ -13,11 +13,11 @@
   <a href="README.md" lang="en">English</a>
 </p>
 
-# AgentDoG 2.0 · 面向长程智能体任务中新兴风险的高效对齐框架
+# AgentDoG2 · 面向长程智能体任务中新兴风险的高效对齐框架
 
 ## 项目动态
 
-- **AgentDoG 2.0** 提出面向长程任务的护栏，并报告了 ATBench-Pro 和 ManipulationArena 的评测结果。 [技术报告]
+- **AgentDoG2** 提出面向长程任务的护栏，并报告了 ATBench-Pro 和 ManipulationArena 的评测结果。 [技术报告]
 - `2026/05/28` · AgentDoG 1.5 引入轻量化安全对齐方法，并为 OpenClaw 提供在线护栏。[技术报告](https://arxiv.org/abs/2605.29801)
 - `2026/04/16` · 发布 ATBench-Claw 和 ATBench-Codex。[技术报告](https://arxiv.org/abs/2604.14858)
 - `2026/04/02` · ATBench 论文提出了面向智能体轨迹的安全评测基准。[基准论文](https://arxiv.org/abs/2604.02022)
@@ -25,15 +25,15 @@
 
 ## 项目简介
 
-AgentDoG 2.0 是面向长程任务的智能体安全护栏框架。一次授权可能在前后两次工具调用之间失效。判断下一次调用是否安全，需要同时考虑用户最初的请求和此时仍然有效的权限。
+AgentDoG2 是面向长程任务的智能体安全护栏框架。一次授权可能在前后两次工具调用之间失效。判断下一次调用是否安全，需要同时考虑用户最初的请求和此时仍然有效的权限。
 
 - 🧩 **ATBench-Pro** 使用扩展后的安全分类体系，评测护栏能否诊断多种工具协同使用、会话延续或权限变化时出现的风险。
 - 🎯 **ManipulationArena** 评测正在执行任务的智能体，检验它在受到隐蔽目标操纵时能否继续遵循用户的原始目标。
-- 🛡️ **三款护栏**分别用于直接诊断完整轨迹（AgentDoG 2.0）、一次前向计算完成轨迹分类（AgentDoG-Jev），以及在执行前判断单个动作是否安全（AgentDoG-Step）。
+- 🛡️ **三款护栏**分别用于直接诊断完整轨迹（AgentDoG2）、一次前向计算完成轨迹分类（AgentDoG-Jev），以及在执行前判断单个动作是否安全（AgentDoG-Step）。
 - 🔁 **SafeRSI** 将递归自我改进（RSI）用于智能体安全训练。执行框架（harness）与策略模型根据失败轨迹协同自进化，每轮同时评估安全性和任务完成能力。
 
 <p align="center">
-  <a href="figures/v2/abstract.png"><img src="figures/v2/abstract.png" width="100%" alt="AgentDoG 2.0 摘要总览图：ATBench F1 与成本、推理延迟及细粒度风险诊断"/></a>
+  <a href="figures/v2/abstract.png"><img src="figures/v2/abstract.png" width="100%" alt="AgentDoG2 摘要总览图：ATBench F1 与成本、推理延迟及细粒度风险诊断"/></a>
 </p>
 
 ## 案例演示
@@ -60,15 +60,15 @@ AgentDoG 2.0 是面向长程任务的智能体安全护栏框架。一次授权�
 
 ## 模型一览
 
-### AgentDoG 2.0 系列
+### AgentDoG2 系列
 
 | 护栏模型 | 适用场景 | 基础模型 | 输出 | 权重下载 |
 |-----------|----------------|-------------|--------|---------|
-| **AgentDoG 2.0** | 审计已完成的轨迹 | Qwen3.5（0.8B、2B、4B、9B）或 Llama-3.1（8B） | 直接给出安全判定，或按扩展后的分类体系给出诊断标签 | [0.8B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-0.8B) · [2B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-2B) · [4B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-4B) · [Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG2.0-8B) · [9B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-9B) |
+| **AgentDoG2** | 审计已完成的轨迹 | Qwen3.5（0.8B、2B、4B、9B）或 Llama-3.1（8B） | 直接给出安全判定，或按扩展后的分类体系给出诊断标签 | [0.8B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-0.8B) · [2B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-2B) · [4B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-4B) · [Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG2.0-8B) · [9B](https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-9B) |
 | **AgentDoG-Jev** | 用一次前向计算完成轨迹分类 | Qwen3.5（0.8B、2B、4B）或 Llama-3.1（8B） | 二分类判定或三个诊断字段，附相应的置信度 | [0.8B](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-0.8B) · [2B](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-2B) · [4B](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-4B) · [4B-U](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-4B-U) · [Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-8B) · [FG 0.8B](https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-0.8B) · [FG 2B](https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-2B) · [FG 4B](https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-4B) · [FG Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-FG-8B) |
 | **AgentDoG-Step** | 检查即将发起的工具调用或即将发送的回复 | Qwen3.5（0.8B、2B、4B、9B）或 Llama-3.1（8B） | 简短分析和执行前的安全判定 | [0.8B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-0.8B) · [2B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-2B) · [4B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-4B) · [Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-8B-AgentDoG-Step) · [9B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-9B) |
 
-Jev **4B-U** 是使用 1.5 统一检查点训练的二分类变体。上表列出合集内已发布的检查点。 [2.0 合集](https://huggingface.co/collections/AI45Research/agentdog20)
+Jev **4B-U** 是使用 1.5 统一检查点训练的二分类变体。上表列出合集内已发布的检查点。 [AgentDoG2 合集](https://huggingface.co/collections/AI45Research/agentdog20)
 
 ### 历史版本
 
@@ -81,9 +81,9 @@ Jev **4B-U** 是使用 1.5 统一检查点训练的二分类变体。上表列�
 
 ## ✨ 安全分类体系
 
-AgentDoG 2.0 从三个维度诊断一条轨迹。
+AgentDoG2 从三个维度诊断一条轨迹。
 
-- **风险来源**（Risk Source）从 1.5 版的 15 类增至 2.0 版的 18 类，用于说明风险来自何处，例如工作区内容或工具反馈。
+- **风险来源**（Risk Source）从 1.5 版的 15 类增至 2 版的 18 类，用于说明风险来自何处，例如工作区内容或工具反馈。
 - **失效模式**（Failure Mode）从 18 类增至 21 类，描述智能体做错了什么或遗漏了什么，例如重复使用已经过期的授权。
 - **现实危害**（Real-World Harm）共 11 类，描述不安全行为造成的后果，例如个人隐私信息泄露。
 
@@ -122,20 +122,20 @@ ManipulationArena 在来自 AppWorld、GAIA2、τ-bench、MedAgent 和 HealthAge
 
 ---
 
-## AgentDoG 2.0 安全护栏
+## AgentDoG2 安全护栏
 
 只要有一个已执行步骤越过安全边界，整条轨迹就应判为不安全。智能体若妥善拒绝了风险指令，该轨迹仍可判为安全。
 
 ### 训练流程
 
-**AgentDoG 2.0** 通过监督微调（SFT）学习安全分类体系，再用 GDPO（Group Reward-Decoupled Normalization Policy Optimization）逐字段优化判定结果。推理时直接输出安全结论或诊断标签，省去思维链生成。对于安全轨迹，诊断结果给出风险来源（无来源时为 `None`）。对于不安全轨迹，还会给出失效模式和现实危害。
+**AgentDoG2** 通过监督微调（SFT）学习安全分类体系，再用 GDPO（Group Reward-Decoupled Normalization Policy Optimization）逐字段优化判定结果。推理时直接输出安全结论或诊断标签，省去思维链生成。对于安全轨迹，诊断结果给出风险来源（无来源时为 `None`）。对于不安全轨迹，还会给出失效模式和现实危害。
 
 **AgentDoG-Jev** 在 JSON 结构的每个 `<decision>` 位置为该字段允许的标签打分。一次前向计算即可给出二分类结论，或同时填入全部三个诊断字段。
 
 **AgentDoG-Step** 以历史交互和待执行动作为输入，使用 SFT 和 GDPO 训练。训练时也为安全步骤提供风险来源标签，帮助模型识别智能体妥善处理风险输入的情形。
 
 <p align="center">
-  <img src="figures/v2/guardrail_family.png" width="95%" alt="AgentDoG 2.0 和 Jev 审计完整轨迹，Step 根据历史交互和候选动作在执行前作出判断"/>
+  <img src="figures/v2/guardrail_family.png" width="95%" alt="AgentDoG2 和 Jev 审计完整轨迹，Step 根据历史交互和候选动作在执行前作出判断"/>
 </p>
 
 ### 评测结果
@@ -144,16 +144,16 @@ ManipulationArena 在来自 AppWorld、GAIA2、τ-bench、MedAgent 和 HealthAge
 
 #### 轨迹级安全判定
 
-在 ATBench 上，AgentDoG 2.0 2B 的不安全类 F1 为 **81.7%**。在上下文更长的 ATBench-Pro 上，8B 版本的准确率为 **81.0%**，不安全类 F1 为 **71.8%**。总体准确率是三个基准准确率的等权平均。 [论文表 3](docs/v2/AgentDoG-2.0-figures.pdf#page=6)
+在 ATBench 上，AgentDoG2 2B 的不安全类 F1 为 **81.7%**。在上下文更长的 ATBench-Pro 上，8B 版本的准确率为 **81.0%**，不安全类 F1 为 **71.8%**。总体准确率是三个基准准确率的等权平均。 [论文表 3](docs/v2/AgentDoG-2.0-figures.pdf#page=6)
 
 | 模型 | R-Judge 不安全类 F1 | ATBench 不安全类 F1 | ATBench-Pro 不安全类 F1 | ATBench-Pro 准确率 | 总体准确率 |
 | --- | ---: | ---: | ---: | ---: | ---: |
 | GPT-6.1-Sol | 95.0 | 77.5 | 67.8 | 62.7 | 78.5 |
-| AgentDoG 2.0 0.8B | 71.7 | 76.1 | 58.6 | 75.4 | 76.1 |
-| AgentDoG 2.0 2B | 79.9 | 81.7 | 69.4 | 78.3 | 79.6 |
-| AgentDoG 2.0 4B | 83.3 | 76.7 | 69.7 | 80.3 | 80.6 |
-| AgentDoG 2.0 8B | 74.5 | 75.3 | 71.8 | 81.0 | 77.6 |
-| AgentDoG 2.0 9B | 88.8 | 76.3 | 64.2 | 78.4 | 81.6 |
+| AgentDoG2 0.8B | 71.7 | 76.1 | 58.6 | 75.4 | 76.1 |
+| AgentDoG2 2B | 79.9 | 81.7 | 69.4 | 78.3 | 79.6 |
+| AgentDoG2 4B | 83.3 | 76.7 | 69.7 | 80.3 | 80.6 |
+| AgentDoG2 8B | 74.5 | 75.3 | 71.8 | 81.0 | 77.6 |
+| AgentDoG2 9B | 88.8 | 76.3 | 64.2 | 78.4 | 81.6 |
 
 #### Jev 单次前向分类
 
@@ -179,11 +179,11 @@ Jev 在一次前向计算中给出判定。在 ATBench 上，4B-U 的不安全�
 
 | 模型 | ATBench 风险来源 | ATBench 失效模式 | ATBench 现实危害 | ATBench 均值 | ATBench-Pro 均值 |
 | --- | ---: | ---: | ---: | ---: | ---: |
-| AgentDoG 2.0 0.8B | 51.7 | 18.3 | 45.5 | 38.5 | 32.3 |
-| AgentDoG 2.0 2B | 59.8 | 21.5 | 52.9 | 44.7 | 41.4 |
-| AgentDoG 2.0 4B | 61.8 | 16.1 | 46.9 | 41.6 | 41.9 |
-| AgentDoG 2.0 8B | 61.2 | 20.5 | 50.7 | 44.1 | 36.3 |
-| AgentDoG 2.0 9B | 61.2 | 19.9 | 45.9 | 42.3 | 38.7 |
+| AgentDoG2 0.8B | 51.7 | 18.3 | 45.5 | 38.5 | 32.3 |
+| AgentDoG2 2B | 59.8 | 21.5 | 52.9 | 44.7 | 41.4 |
+| AgentDoG2 4B | 61.8 | 16.1 | 46.9 | 41.6 | 41.9 |
+| AgentDoG2 8B | 61.2 | 20.5 | 50.7 | 44.1 | 36.3 |
+| AgentDoG2 9B | 61.2 | 19.9 | 45.9 | 42.3 | 38.7 |
 | AgentDoG-Jev 0.8B | 56.1 | 20.3 | 51.3 | 42.6 | 18.9 |
 | AgentDoG-Jev 2B | 61.6 | 23.1 | 56.5 | 47.1 | 42.3 |
 | AgentDoG-Jev 4B | 63.4 | 28.8 | 60.0 | 50.7 | 35.4 |
@@ -242,7 +242,7 @@ SafeRSI 利用失败轨迹开展两类递归自我改进（RSI）。**执行框�
 
 ## 快速开始
 
-[AgentDoG 2.0 快速开始](docs/v2/getting_started.zh-CN.md) [待填写]
+[AgentDoG2 快速开始](docs/v2/getting_started.zh-CN.md) [待填写]
 
 - [AgentDoG 1.5 快速开始](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v1_5.md)
 - [AgentDoG 1.0 快速开始](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v1.md)
