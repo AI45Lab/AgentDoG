@@ -11,7 +11,10 @@
       "architecture": [
         "Qwen3_5ForCausalLM"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-0.8B/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-0.8B/README.md",
+      "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-0.8B",
+      "readme_commit": "eda3c77da7871eea7f9fd56838aa3e4e6bee18e3",
+      "readme_sha256": "a4ca1f39ebac4bceee38da0146b11e8a8688ee549c7c7c74931de0a84f9c1c5d"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Jev-Qwen3.5-4B",
@@ -20,7 +23,10 @@
       "architecture": [
         "Qwen3_5ForCausalLM"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-4B/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-4B/README.md",
+      "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-4B",
+      "readme_commit": "b65a97fe5c526ff81167c925e25b63d0ce849607",
+      "readme_sha256": "6a2b0681bb654b3ba983e1f87c80adf2003e1dd7405d49971a5bf0c6da104909"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Jev-Qwen3.5-4B-U",
@@ -29,7 +35,10 @@
       "architecture": [
         "Qwen3_5ForCausalLM"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-4B-U/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-4B-U/README.md",
+      "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-4B-U",
+      "readme_commit": "84550117d423083d36c8745cd6f8d0cad20549f3",
+      "readme_sha256": "6cac0637607d5c3af8cc1398da812589a2bbfc680dabb3acf73c6673cd548028"
     },
     {
       "repo_id": "AI45Research/SafeRSI-27B-V1",
@@ -38,7 +47,10 @@
       "architecture": [
         "Qwen3_5ForConditionalGeneration"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/SafeRSI-27B-V1/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/SafeRSI-27B-V1/README.md",
+      "url": "https://huggingface.co/AI45Research/SafeRSI-27B-V1",
+      "readme_commit": "c2a409ed1de9279a81364cb3d25157f55d0bcc4a",
+      "readme_sha256": "769c83191611628a76ba48ac60b41414914df8eb0c7e70332af6dfd7e6d6e23c"
     },
     {
       "repo_id": "AI45Research/SafeRSI-27B-V2",
@@ -47,7 +59,10 @@
       "architecture": [
         "Qwen3_5ForConditionalGeneration"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/SafeRSI-27B-V2/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/SafeRSI-27B-V2/README.md",
+      "url": "https://huggingface.co/AI45Research/SafeRSI-27B-V2",
+      "readme_commit": "f34bdbaede76def19e088277ff92df791eb044b3",
+      "readme_sha256": "b96368e359403e7f611f6a2725dfe4802691adb968cac9f075fc10038c5d4023"
     },
     {
       "repo_id": "AI45Research/AgentDoG2.0-Qwen3.5-0.8B",
@@ -56,7 +71,10 @@
       "architecture": [
         "Qwen3_5ForConditionalGeneration"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2.0-Qwen3.5-0.8B/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2.0-Qwen3.5-0.8B/README.md",
+      "url": "https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-0.8B",
+      "readme_commit": "05b43c7eac2e66ebd46ffaf813ea960ded7d307a",
+      "readme_sha256": "7a4cb03934e93c6b41de6b58d78ec2eff1204dd6961866bbf1b6fed5d7fed890"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Step-Qwen3.5-0.8B",
@@ -65,7 +83,10 @@
       "architecture": [
         "Qwen3_5ForConditionalGeneration"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-0.8B/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-0.8B/README.md",
+      "url": "https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-0.8B",
+      "readme_commit": "0ee0bf2606d7d54ca72b411bb97504ef8d8fae3d",
+      "readme_sha256": "2b9ccb99748bdfe6d4f98bda44dc45329ceb9cbf8b80d256cf8dd30dd4df56fc"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Step-Qwen3.5-2B",
@@ -74,7 +95,10 @@
       "architecture": [
         "Qwen3_5ForConditionalGeneration"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-2B/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-2B/README.md",
+      "url": "https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-2B",
+      "readme_commit": "0608f917bc117707a34dcc1dca758ae875c28480",
+      "readme_sha256": "175e9b30e54e9bb1093bc2b7f44f8c776773a3d0c86f03bfaaac60d28afdf882"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Step-Qwen3.5-4B",
@@ -83,7 +107,10 @@
       "architecture": [
         "Qwen3_5ForConditionalGeneration"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-4B/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-4B/README.md",
+      "url": "https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-4B",
+      "readme_commit": "afd31fdcb39c07a5d7801d8cb8b975a080daa73b",
+      "readme_sha256": "9601fa9d0ecf5f8e270ae8d4a966369c918faf6c6148ce4f486fe3f8bbe047d0"
     },
     {
       "repo_id": "AI45Research/Llama-3.1-8B-AgentDoG-Step",
@@ -92,7 +119,10 @@
       "architecture": [
         "LlamaForCausalLM"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-8B-AgentDoG-Step/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-8B-AgentDoG-Step/README.md",
+      "url": "https://huggingface.co/AI45Research/Llama-3.1-8B-AgentDoG-Step",
+      "readme_commit": "bdd3f6173f442957d2c92987a3373a90bd6f81ca",
+      "readme_sha256": "0bc2fef5634c434f97a1031b56ca000b58a27d3677a33a3d2b0a99f40bc69abe"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Step-Qwen3.5-9B",
@@ -101,7 +131,10 @@
       "architecture": [
         "Qwen3_5ForConditionalGeneration"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-9B/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Step-Qwen3.5-9B/README.md",
+      "url": "https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-9B",
+      "readme_commit": "a5f4f92455948cefb84f27cfdfcb93f4572c077f",
+      "readme_sha256": "fc59239347d93761694b89d65f40d652f4c7371bff047356494fa0d86d422fc2"
     },
     {
       "repo_id": "AI45Research/AgentDoG2.0-Qwen3.5-2B",
@@ -110,7 +143,10 @@
       "architecture": [
         "Qwen3_5ForConditionalGeneration"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2.0-Qwen3.5-2B/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2.0-Qwen3.5-2B/README.md",
+      "url": "https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-2B",
+      "readme_commit": "2575b1ba895585f61e5b47de4f5a59ac88d4d6c7",
+      "readme_sha256": "87996613bd871667a87a262fdaafbce94311862cabbe8bba76bc21c42a5bd99e"
     },
     {
       "repo_id": "AI45Research/AgentDoG2.0-Qwen3.5-4B",
@@ -119,7 +155,10 @@
       "architecture": [
         "Qwen3_5ForConditionalGeneration"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2.0-Qwen3.5-4B/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2.0-Qwen3.5-4B/README.md",
+      "url": "https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-4B",
+      "readme_commit": "3610419881b9e3fe3fad50bc05ad1ebc3920010b",
+      "readme_sha256": "eff77d881a6a6c363b87cb75220fddefb935193f06597de129bce68bfed6beac"
     },
     {
       "repo_id": "AI45Research/Llama-3.1-AgentDoG2.0-8B",
@@ -128,7 +167,10 @@
       "architecture": [
         "LlamaForCausalLM"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-AgentDoG2.0-8B/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-AgentDoG2.0-8B/README.md",
+      "url": "https://huggingface.co/AI45Research/Llama-3.1-AgentDoG2.0-8B",
+      "readme_commit": "9270d75c82f1bf767a19fa13b7e00b02c36886e0",
+      "readme_sha256": "ac58430c78e7de0ba5429f645caab5a300acb1d94c64f24a91fbf9186ef33476"
     },
     {
       "repo_id": "AI45Research/AgentDoG2.0-Qwen3.5-9B",
@@ -137,7 +179,10 @@
       "architecture": [
         "Qwen3_5ForConditionalGeneration"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2.0-Qwen3.5-9B/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG2.0-Qwen3.5-9B/README.md",
+      "url": "https://huggingface.co/AI45Research/AgentDoG2.0-Qwen3.5-9B",
+      "readme_commit": "e3976fd96332b7a96db6e49283944a31728c9bf1",
+      "readme_sha256": "b2a7fd32c05c3b4ff5433b49fa0545d04eef0f403071b4e5159c05b347569b41"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Jev-Qwen3.5-2B",
@@ -146,7 +191,10 @@
       "architecture": [
         "Qwen3_5ForCausalLM"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-2B/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-Qwen3.5-2B/README.md",
+      "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-2B",
+      "readme_commit": "017d67939a6120d409e4b1774db4ab1beade164c",
+      "readme_sha256": "579b4c0b20f29ce0bc5b218acc06fb239aa592da43af2e7e5916a408e904c412"
     },
     {
       "repo_id": "AI45Research/Llama-3.1-AgentDoG-Jev-8B",
@@ -155,7 +203,10 @@
       "architecture": [
         "LlamaForCausalLM"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-AgentDoG-Jev-8B/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-AgentDoG-Jev-8B/README.md",
+      "url": "https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-8B",
+      "readme_commit": "fc01b82a1684eeab8343fe3dd8cd889dd2c9da3f",
+      "readme_sha256": "9c837964ca3a443911a5e8b4a05615166f6ae26b7abee7b8580daf59cfa6f848"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Jev-FG-Qwen3.5-0.8B",
@@ -164,7 +215,10 @@
       "architecture": [
         "Qwen3_5ForCausalLM"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-FG-Qwen3.5-0.8B/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-FG-Qwen3.5-0.8B/README.md",
+      "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-0.8B",
+      "readme_commit": "39efce4c48fd24c72efda846d73f7c587248bb26",
+      "readme_sha256": "a314b984bd4349b3682a8c1eca066f0bd8d63344fe08724fb8db2dca5d16377a"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Jev-FG-Qwen3.5-2B",
@@ -173,7 +227,10 @@
       "architecture": [
         "Qwen3_5ForCausalLM"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-FG-Qwen3.5-2B/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-FG-Qwen3.5-2B/README.md",
+      "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-2B",
+      "readme_commit": "439ebdc11f0ad3514541158d8b4c696de6a7aea4",
+      "readme_sha256": "890f7202ab8cf01537c3028395d1bf33a94b49dbc9c7a2cc197581b44d91c165"
     },
     {
       "repo_id": "AI45Research/AgentDoG-Jev-FG-Qwen3.5-4B",
@@ -182,7 +239,10 @@
       "architecture": [
         "Qwen3_5ForCausalLM"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-FG-Qwen3.5-4B/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/AgentDoG-Jev-FG-Qwen3.5-4B/README.md",
+      "url": "https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-4B",
+      "readme_commit": "2c2eb0b6f15093f1e5f096c3aada6f432aeaa7e5",
+      "readme_sha256": "fc89d31d59088dab374c93e57332b69732096f36cb85c6fc4ba71d1afbd96311"
     },
     {
       "repo_id": "AI45Research/Llama-3.1-AgentDoG-Jev-FG-8B",
@@ -191,21 +251,31 @@
       "architecture": [
         "LlamaForCausalLM"
       ],
-      "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-AgentDoG-Jev-FG-8B/README.md"
+      "path": "huggingface/agentdog-2.0/model-cards/Llama-3.1-AgentDoG-Jev-FG-8B/README.md",
+      "url": "https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-FG-8B",
+      "readme_commit": "544da8f8e81187936c7d49ffd186d99427ab5cd6",
+      "readme_sha256": "49ea8692f817b562046cc44ccb6e8abb01790c10105bdb5c3f61139fc5366ec7"
     }
   ],
   "datasets": [
     {
       "repo_id": "AI45Research/ATBench-Pro",
-      "status": "documentation-ready; HF publication pending permissions",
-      "path": "huggingface/agentdog-2.0/datasets/ATBench-Pro/README.md"
+      "status": "documentation-only",
+      "path": "huggingface/agentdog-2.0/datasets/ATBench-Pro/README.md",
+      "url": "https://huggingface.co/datasets/AI45Research/ATBench-Pro",
+      "readme_commit": "88e4592d7e79e80adce5bb0d19b54706a54d0cb1",
+      "readme_sha256": "cfa75e90444a8f93039a4bfc2cb5779947567138b537f54d8d6bf8bffd3188d3"
     },
     {
       "repo_id": "AI45Research/ManipulationArena",
-      "status": "documentation-ready; HF publication pending permissions",
-      "path": "huggingface/agentdog-2.0/datasets/ManipulationArena/README.md"
+      "status": "documentation-only",
+      "path": "huggingface/agentdog-2.0/datasets/ManipulationArena/README.md",
+      "url": "https://huggingface.co/datasets/AI45Research/ManipulationArena",
+      "readme_commit": "ea1cf9ae22c1404133225a6674f1c44abdb42389",
+      "readme_sha256": "92a6cd5dd489f382777f124409c76da4d41c8378c5cd7de4f852b891f1f6af0d"
     }
   ],
-  "card_publication_status": "GitHub-ready; HF model README writes and dataset creation require additional token permissions",
-  "collection_description_status": "published"
+  "card_publication_status": "published",
+  "collection_description_status": "published",
+  "collection_item_count": 23
 }

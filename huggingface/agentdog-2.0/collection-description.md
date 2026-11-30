@@ -14,6 +14,6 @@ HF Collection descriptions are plain text (maximum 150 characters). Rich project
 
 ## Resources
 
-The collection contains 21 published model repositories. The ATBench-Pro / ManipulationArena cards are ready in this GitHub directory; their HF publication is pending token permissions. Models contain weights, configuration and tokenizer files. The two benchmark repositories currently publish documentation; dataset files remain in preparation.
+The collection contains 21 published model repositories and the two published ATBench-Pro / ManipulationArena dataset documentation pages. Models contain weights, configuration and tokenizer files. The two benchmark repositories currently publish documentation; dataset files remain in preparation.
 
 See the [model-card mirrors](model-cards/), [ATBench-Pro card](datasets/ATBench-Pro/README.md) and [ManipulationArena card](datasets/ManipulationArena/README.md).

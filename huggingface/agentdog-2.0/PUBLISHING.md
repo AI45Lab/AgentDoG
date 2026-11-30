@@ -6,7 +6,7 @@
 
 This title is shared by the collection description, model-card headers, GitHub README and project-page heading. The public collection is [AgentDoG2.0](https://huggingface.co/collections/AI45Research/agentdog20-6b09556a028a2ce10c53f2fe).
 
-The 21 model repositories have weights, configurations and tokenizers. Both benchmark cards are complete locally and on GitHub. HF publication of these cards and updates to the 21 model READMEs are pending token permissions; the API returns 403 for model commits and organization dataset creation. Dataset files, packaged splits/schema and data-specific licenses remain in preparation. Do not reuse the old blanket “models in preparation” statement.
+The 21 model repositories have weights, configurations and tokenizers. All 21 model READMEs and both benchmark cards are published on Hugging Face and mirrored in this GitHub directory. The collection contains all 23 resources. Dataset files, packaged splits/schema and data-specific licenses remain in preparation. Do not reuse the old blanket “models in preparation” statement.
 
 ## Files
 

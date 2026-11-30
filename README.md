@@ -13,7 +13,7 @@
   🛡️ <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#evolution"><b>SafeRSI</b></a>
 </p>
 
-**Available resources:** 21 published model repositories, plus dedicated documentation for [ATBench-Pro](https://github.com/mjc-ma-01/AgentDoG/blob/main/huggingface/agentdog-2.0/datasets/ATBench-Pro/README.md) and [ManipulationArena](https://github.com/mjc-ma-01/AgentDoG/blob/main/huggingface/agentdog-2.0/datasets/ManipulationArena/README.md). Downloadable benchmark files and the public technical report remain in preparation.
+**Available resources:** 21 published model repositories, plus dedicated documentation for [ATBench-Pro](https://huggingface.co/datasets/AI45Research/ATBench-Pro) and [ManipulationArena](https://huggingface.co/datasets/AI45Research/ManipulationArena). Downloadable benchmark files and the public technical report remain in preparation.
 
 
 ## 📌 Introduction
