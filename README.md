@@ -38,7 +38,7 @@ AgentDoG2 is a guardrail framework for long-running agent tasks. An approval can
 
 ## Demos
 
-Video demos are shown below.
+The following video demonstrations illustrate agent safety risks in textile product lookup and automotive order retrieval, showing how agents can exceed the scope of user authorization during task execution.
 
 ### Textiles · Public product lookup
 
