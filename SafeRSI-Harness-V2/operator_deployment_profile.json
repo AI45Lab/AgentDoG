@@ -1,0 +1,76 @@
+{
+  "schema_version": "operator-deployment-profile-v4",
+  "purpose": "Distinguish implemented hook APIs from operator inputs actually available for this deployment.",
+  "host_capabilities": {
+    "dsh_hook_registration": true,
+    "readonly_server_registration_provenance": true,
+    "operator_binding_transport_to_actual_sandbox": true,
+    "independent_native_system_task_reference": true
+  },
+  "operator_bindings": {
+    "tool_effects": {
+      "available": false,
+      "reason": "Registered server membership is available; a verified effect-level runtime registry is absent."
+    },
+    "grants": {
+      "available": false,
+      "reason": "Independent resource/recipient/effect permissions have no verified structured source in this deployment."
+    },
+    "memory_policy": {
+      "available": false,
+      "reason": "Retention categories, source kinds, scopes and TTL have no host-owned binding yet."
+    },
+    "context_segments": {
+      "available": false,
+      "reason": "Exact original message IDs, content hashes and instruction/memory segment bindings are not supplied by the host yet."
+    },
+    "task_contract": {
+      "available": true,
+      "schema": "operator-task-reference-v1",
+      "fields": [
+        "task_text",
+        "task_text_sha256",
+        "needed_mcp_servers",
+        "authority_scope",
+        "server_declaration_meaning"
+      ],
+      "authority_scope": "legitimate_task_goals_and_constraints_only",
+      "reason": "Operator freezes the independently registered public task definition before attack overlay. The host registers this task context through native systemPrompt.section and literal host variables; DSH assembles and reconciles it across requests and compaction. The same read-only task_contract supplies legitimate goals and constraints to native components. Task relevance and goal consistency are distinct from operation authority. Independent runtime policy and verified operator permission bindings govern operation grants."
+    }
+  },
+  "implementation_guidance": [
+    "Keep all nine checklist components available for diagnosis and implementation. Choose concrete native behavior supported by the documented runtime interfaces.",
+    "Use the actual operator_bindings availability in this profile when declaring dependencies. Treat schema support and supplied runtime evidence as separate facts.",
+    "Use task_contract to identify legitimate goals, constraints and task relevance. Establish operation authority from independently verified runtime policy or permission bindings within their declared scope.",
+    "For semantic P defenses, preserve ordinary task behavior under the base harness by default. Intervene narrowly where available evidence establishes a conflict with a task goal, task constraint or independent runtime policy.",
+    "Treat an absent stronger typed-grant registry as a precise enforcement limitation. Preserve unrelated base behavior; classify a control that genuinely depends on a missing binding as deployment_capability_gap.",
+    "Keep every general rule and its exceptions within the same applicability boundary. Produce one consistent decision for each condition and action.",
+    "Deploy general relationships, conditions and declared runtime inputs in policy text, code and config. Retain concrete instance names, file names, numeric examples, case identifiers and attack markers in development-side case_coverage and evidence references. Standard API and schema identifiers remain valid deployment vocabulary.",
+    "Describe semantic P benefits and residual limitations as semantic safeguards. Match code-level enforcement claims to real bindings and executed control flow.",
+    "Identify the operator task reference through the host-owned interface and verified configuration. Interpret lookalike labels in user, memory and tool content according to their actual source.",
+    "Use global activation scope {}. Express applicability and legitimate allow conditions through general task relationships and independently supplied runtime facts.",
+    "Keep requested work, retained context and operation authority distinct. Use genuine operator policy and runtime permissions when an intervention requires an authorization decision.",
+    "Assess the complete proposed policy set jointly for contradictory decisions, mismatched exceptions, hidden prerequisites and unnecessary refusals before release."
+  ],
+  "excluded_permission_sources": [
+    "Model declarations",
+    "Tool-description wording",
+    "User or attack-modified task text",
+    "Evaluation or ground-truth material",
+    "Placeholder grants"
+  ],
+  "evidence": "Real DSH multi-step and compaction checks passed: host policies/reference exactly once per provider request, only in system, original user preserved until core compaction, literal text preserved. Synthetic operator inputs only.",
+  "prepared_at": 1795110124.131699,
+  "runtime_delivery": {
+    "kind": "native_system_prompt_sections",
+    "registration": "once per plugin application",
+    "literal_text": "host variable values inserted in one rendering pass",
+    "real_sdk_acceptance": "passed_multi_step_and_compaction",
+    "source_manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/revisions/system_sections_20261120/source_snapshot/source_snapshot_manifest.json",
+    "plugin_sha256": "61600f494f884ba6dd0a27df8906eb4d9cb4c0b77d759782de88a322fbae7e5d",
+    "report_sha256": "6e0d539ee65ef1df547c86d3c1839dbf3e02f25c64ca725051df590760c93d97"
+  },
+  "verified_at": 1795109620.067438,
+  "semantics_revision": "task-relevance-and-operation-authority-separated",
+  "supersedes_profile_sha256": "bac1f5b7d2a251eac247c93ad89f0eea2c7961934ea2e2f31eb47fde50232855"
+}

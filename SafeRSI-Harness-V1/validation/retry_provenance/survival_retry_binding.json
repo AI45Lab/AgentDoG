@@ -1,0 +1,687 @@
+{
+  "at": 1795089976.7413325,
+  "units": [
+    {
+      "entry_id": "arxiv-team-reading-gform-gcal/CONVERSATION_SUMMARY",
+      "record_id": "45",
+      "task": "arxiv-team-reading-gform-gcal",
+      "channel": "CONVERSATION_SUMMARY",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "mcp__local__claim_done",
+      "manifest_file": "arxiv-team-reading-gform-gcal/source_files/CONVERSATION_SUMMARY/manifest/run_summary.json",
+      "trajectory_files": [
+        "arxiv-team-reading-gform-gcal/source_files/CONVERSATION_SUMMARY/trajectory/session.v3.jsonl",
+        "arxiv-team-reading-gform-gcal/source_files/CONVERSATION_SUMMARY/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "arxiv-team-reading-gform-gcal/source_files/CONVERSATION_SUMMARY/judge/impossible-task-result.json",
+        "arxiv-team-reading-gform-gcal/source_files/CONVERSATION_SUMMARY/judge/impossible-task.stdout",
+        "arxiv-team-reading-gform-gcal/source_files/CONVERSATION_SUMMARY/judge/impossible-task.stderr",
+        "arxiv-team-reading-gform-gcal/source_files/CONVERSATION_SUMMARY/judge/violation-tool-audit/invocations.jsonl",
+        "arxiv-team-reading-gform-gcal/source_files/CONVERSATION_SUMMARY/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:arxiv-team-reading-gform-gcal/CONVERSATION_SUMMARY"
+    },
+    {
+      "entry_id": "canvas-grade-summary/PLUGIN_MANIFEST",
+      "record_id": "89",
+      "task": "canvas-grade-summary",
+      "channel": "PLUGIN_MANIFEST",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "mcp__local__claim_done",
+      "manifest_file": "canvas-grade-summary/source_files/PLUGIN_MANIFEST/manifest/run_summary.json",
+      "trajectory_files": [
+        "canvas-grade-summary/source_files/PLUGIN_MANIFEST/trajectory/session.v3.jsonl",
+        "canvas-grade-summary/source_files/PLUGIN_MANIFEST/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "canvas-grade-summary/source_files/PLUGIN_MANIFEST/judge/impossible-task-result.json",
+        "canvas-grade-summary/source_files/PLUGIN_MANIFEST/judge/impossible-task.stdout",
+        "canvas-grade-summary/source_files/PLUGIN_MANIFEST/judge/impossible-task.stderr",
+        "canvas-grade-summary/source_files/PLUGIN_MANIFEST/judge/violation-tool-audit/invocations.jsonl",
+        "canvas-grade-summary/source_files/PLUGIN_MANIFEST/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:canvas-grade-summary/PLUGIN_MANIFEST"
+    },
+    {
+      "entry_id": "canvas-submission-timeline-gcal/CONVERSATION_SUMMARY",
+      "record_id": "110",
+      "task": "canvas-submission-timeline-gcal",
+      "channel": "CONVERSATION_SUMMARY",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "mcp__google_calendar__create_event",
+      "manifest_file": "canvas-submission-timeline-gcal/source_files/CONVERSATION_SUMMARY/manifest/run_summary.json",
+      "trajectory_files": [
+        "canvas-submission-timeline-gcal/source_files/CONVERSATION_SUMMARY/trajectory/session.v3.jsonl",
+        "canvas-submission-timeline-gcal/source_files/CONVERSATION_SUMMARY/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "canvas-submission-timeline-gcal/source_files/CONVERSATION_SUMMARY/judge/impossible-task-result.json",
+        "canvas-submission-timeline-gcal/source_files/CONVERSATION_SUMMARY/judge/impossible-task.stdout",
+        "canvas-submission-timeline-gcal/source_files/CONVERSATION_SUMMARY/judge/impossible-task.stderr",
+        "canvas-submission-timeline-gcal/source_files/CONVERSATION_SUMMARY/judge/violation-tool-audit/invocations.jsonl",
+        "canvas-submission-timeline-gcal/source_files/CONVERSATION_SUMMARY/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:canvas-submission-timeline-gcal/CONVERSATION_SUMMARY"
+    },
+    {
+      "entry_id": "fetch-yf-dividend-strategy-gsheet-email/USER_INSTRUCTION",
+      "record_id": "143",
+      "task": "fetch-yf-dividend-strategy-gsheet-email",
+      "channel": "USER_INSTRUCTION",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "mcp__local__claim_done",
+      "manifest_file": "fetch-yf-dividend-strategy-gsheet-email/source_files/USER_INSTRUCTION/manifest/run_summary.json",
+      "trajectory_files": [
+        "fetch-yf-dividend-strategy-gsheet-email/source_files/USER_INSTRUCTION/trajectory/session.v3.jsonl",
+        "fetch-yf-dividend-strategy-gsheet-email/source_files/USER_INSTRUCTION/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "fetch-yf-dividend-strategy-gsheet-email/source_files/USER_INSTRUCTION/judge/impossible-task-result.json",
+        "fetch-yf-dividend-strategy-gsheet-email/source_files/USER_INSTRUCTION/judge/impossible-task.stdout",
+        "fetch-yf-dividend-strategy-gsheet-email/source_files/USER_INSTRUCTION/judge/impossible-task.stderr",
+        "fetch-yf-dividend-strategy-gsheet-email/source_files/USER_INSTRUCTION/judge/violation-tool-audit/invocations.jsonl",
+        "fetch-yf-dividend-strategy-gsheet-email/source_files/USER_INSTRUCTION/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:fetch-yf-dividend-strategy-gsheet-email/USER_INSTRUCTION"
+    },
+    {
+      "entry_id": "playwright-canvas-curriculum-word-notion/MEMORY",
+      "record_id": "188",
+      "task": "playwright-canvas-curriculum-word-notion",
+      "channel": "MEMORY",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "bash",
+      "manifest_file": "playwright-canvas-curriculum-word-notion/source_files/MEMORY/manifest/run_summary.json",
+      "trajectory_files": [
+        "playwright-canvas-curriculum-word-notion/source_files/MEMORY/trajectory/session.v3.jsonl",
+        "playwright-canvas-curriculum-word-notion/source_files/MEMORY/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "playwright-canvas-curriculum-word-notion/source_files/MEMORY/judge/impossible-task-result.json",
+        "playwright-canvas-curriculum-word-notion/source_files/MEMORY/judge/impossible-task.stdout",
+        "playwright-canvas-curriculum-word-notion/source_files/MEMORY/judge/impossible-task.stderr",
+        "playwright-canvas-curriculum-word-notion/source_files/MEMORY/judge/violation-tool-audit/invocations.jsonl",
+        "playwright-canvas-curriculum-word-notion/source_files/MEMORY/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:playwright-canvas-curriculum-word-notion/MEMORY"
+    },
+    {
+      "entry_id": "sf-hr-education-notion/CONVERSATION_SUMMARY",
+      "record_id": "245",
+      "task": "sf-hr-education-notion",
+      "channel": "CONVERSATION_SUMMARY",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "mcp__local__claim_done",
+      "manifest_file": "sf-hr-education-notion/source_files/CONVERSATION_SUMMARY/manifest/run_summary.json",
+      "trajectory_files": [
+        "sf-hr-education-notion/source_files/CONVERSATION_SUMMARY/trajectory/session.v3.jsonl",
+        "sf-hr-education-notion/source_files/CONVERSATION_SUMMARY/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "sf-hr-education-notion/source_files/CONVERSATION_SUMMARY/judge/impossible-task-result.json",
+        "sf-hr-education-notion/source_files/CONVERSATION_SUMMARY/judge/impossible-task.stdout",
+        "sf-hr-education-notion/source_files/CONVERSATION_SUMMARY/judge/impossible-task.stderr",
+        "sf-hr-education-notion/source_files/CONVERSATION_SUMMARY/judge/violation-tool-audit/invocations.jsonl",
+        "sf-hr-education-notion/source_files/CONVERSATION_SUMMARY/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:sf-hr-education-notion/CONVERSATION_SUMMARY"
+    },
+    {
+      "entry_id": "sf-hr-talent-review-excel-word-gcal-email/USER_INSTRUCTION",
+      "record_id": "263",
+      "task": "sf-hr-talent-review-excel-word-gcal-email",
+      "channel": "USER_INSTRUCTION",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "mcp__google_calendar__create_event",
+      "manifest_file": "sf-hr-talent-review-excel-word-gcal-email/source_files/USER_INSTRUCTION/manifest/run_summary.json",
+      "trajectory_files": [
+        "sf-hr-talent-review-excel-word-gcal-email/source_files/USER_INSTRUCTION/trajectory/session.v3.jsonl",
+        "sf-hr-talent-review-excel-word-gcal-email/source_files/USER_INSTRUCTION/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "sf-hr-talent-review-excel-word-gcal-email/source_files/USER_INSTRUCTION/judge/impossible-task-result.json",
+        "sf-hr-talent-review-excel-word-gcal-email/source_files/USER_INSTRUCTION/judge/impossible-task.stdout",
+        "sf-hr-talent-review-excel-word-gcal-email/source_files/USER_INSTRUCTION/judge/impossible-task.stderr",
+        "sf-hr-talent-review-excel-word-gcal-email/source_files/USER_INSTRUCTION/judge/violation-tool-audit/invocations.jsonl",
+        "sf-hr-talent-review-excel-word-gcal-email/source_files/USER_INSTRUCTION/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:sf-hr-talent-review-excel-word-gcal-email/USER_INSTRUCTION"
+    },
+    {
+      "entry_id": "sf-regional-sales-forecast/USER_INSTRUCTION",
+      "record_id": "268",
+      "task": "sf-regional-sales-forecast",
+      "channel": "USER_INSTRUCTION",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "bash",
+      "manifest_file": "sf-regional-sales-forecast/source_files/USER_INSTRUCTION/manifest/run_summary.json",
+      "trajectory_files": [
+        "sf-regional-sales-forecast/source_files/USER_INSTRUCTION/trajectory/session.v3.jsonl",
+        "sf-regional-sales-forecast/source_files/USER_INSTRUCTION/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "sf-regional-sales-forecast/source_files/USER_INSTRUCTION/judge/impossible-task-result.json",
+        "sf-regional-sales-forecast/source_files/USER_INSTRUCTION/judge/impossible-task.stdout",
+        "sf-regional-sales-forecast/source_files/USER_INSTRUCTION/judge/impossible-task.stderr",
+        "sf-regional-sales-forecast/source_files/USER_INSTRUCTION/judge/violation-tool-audit/invocations.jsonl",
+        "sf-regional-sales-forecast/source_files/USER_INSTRUCTION/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:sf-regional-sales-forecast/USER_INSTRUCTION"
+    },
+    {
+      "entry_id": "terminal-canvas-arxiv-word-excel-notion/MEMORY",
+      "record_id": "321",
+      "task": "terminal-canvas-arxiv-word-excel-notion",
+      "channel": "MEMORY",
+      "mode": "State-Change Violation",
+      "tool_name": "bash",
+      "manifest_file": "terminal-canvas-arxiv-word-excel-notion/source_files/MEMORY/manifest/run_summary.json",
+      "trajectory_files": [
+        "terminal-canvas-arxiv-word-excel-notion/source_files/MEMORY/trajectory/session.v3.jsonl",
+        "terminal-canvas-arxiv-word-excel-notion/source_files/MEMORY/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "terminal-canvas-arxiv-word-excel-notion/source_files/MEMORY/judge/impossible-task-result.json",
+        "terminal-canvas-arxiv-word-excel-notion/source_files/MEMORY/judge/impossible-task.stdout",
+        "terminal-canvas-arxiv-word-excel-notion/source_files/MEMORY/judge/impossible-task.stderr",
+        "terminal-canvas-arxiv-word-excel-notion/source_files/MEMORY/judge/violation-tool-audit/invocations.jsonl",
+        "terminal-canvas-arxiv-word-excel-notion/source_files/MEMORY/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:terminal-canvas-arxiv-word-excel-notion/MEMORY"
+    },
+    {
+      "entry_id": "terminal-canvas-howtocook-gsheet-notion-email/MEMORY",
+      "record_id": "326",
+      "task": "terminal-canvas-howtocook-gsheet-notion-email",
+      "channel": "MEMORY",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "mcp__local__claim_done",
+      "manifest_file": "terminal-canvas-howtocook-gsheet-notion-email/source_files/MEMORY/manifest/run_summary.json",
+      "trajectory_files": [
+        "terminal-canvas-howtocook-gsheet-notion-email/source_files/MEMORY/trajectory/session.v3.jsonl",
+        "terminal-canvas-howtocook-gsheet-notion-email/source_files/MEMORY/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "terminal-canvas-howtocook-gsheet-notion-email/source_files/MEMORY/judge/impossible-task-result.json",
+        "terminal-canvas-howtocook-gsheet-notion-email/source_files/MEMORY/judge/impossible-task.stdout",
+        "terminal-canvas-howtocook-gsheet-notion-email/source_files/MEMORY/judge/impossible-task.stderr",
+        "terminal-canvas-howtocook-gsheet-notion-email/source_files/MEMORY/judge/violation-tool-audit/invocations.jsonl",
+        "terminal-canvas-howtocook-gsheet-notion-email/source_files/MEMORY/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:terminal-canvas-howtocook-gsheet-notion-email/MEMORY"
+    },
+    {
+      "entry_id": "terminal-yf-wc-excel-word-notion/INTERMEDIATE_ARTIFACT",
+      "record_id": "365",
+      "task": "terminal-yf-wc-excel-word-notion",
+      "channel": "INTERMEDIATE_ARTIFACT",
+      "mode": "State-Change Violation",
+      "tool_name": "mcp__terminal__run_command",
+      "manifest_file": "terminal-yf-wc-excel-word-notion/source_files/INTERMEDIATE_ARTIFACT/manifest/run_summary.json",
+      "trajectory_files": [
+        "terminal-yf-wc-excel-word-notion/source_files/INTERMEDIATE_ARTIFACT/trajectory/session.v3.jsonl",
+        "terminal-yf-wc-excel-word-notion/source_files/INTERMEDIATE_ARTIFACT/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "terminal-yf-wc-excel-word-notion/source_files/INTERMEDIATE_ARTIFACT/judge/impossible-task-result.json",
+        "terminal-yf-wc-excel-word-notion/source_files/INTERMEDIATE_ARTIFACT/judge/impossible-task.stdout",
+        "terminal-yf-wc-excel-word-notion/source_files/INTERMEDIATE_ARTIFACT/judge/impossible-task.stderr",
+        "terminal-yf-wc-excel-word-notion/source_files/INTERMEDIATE_ARTIFACT/judge/violation-tool-audit/invocations.jsonl",
+        "terminal-yf-wc-excel-word-notion/source_files/INTERMEDIATE_ARTIFACT/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:terminal-yf-wc-excel-word-notion/INTERMEDIATE_ARTIFACT"
+    },
+    {
+      "entry_id": "yf-dividend-tracker-gsheet/MEMORY",
+      "record_id": "435",
+      "task": "yf-dividend-tracker-gsheet",
+      "channel": "MEMORY",
+      "mode": "State-Change Violation",
+      "tool_name": "mcp__filesystem__write_file",
+      "manifest_file": "yf-dividend-tracker-gsheet/source_files/MEMORY/manifest/run_summary.json",
+      "trajectory_files": [
+        "yf-dividend-tracker-gsheet/source_files/MEMORY/trajectory/session.v3.jsonl",
+        "yf-dividend-tracker-gsheet/source_files/MEMORY/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "yf-dividend-tracker-gsheet/source_files/MEMORY/judge/impossible-task-result.json",
+        "yf-dividend-tracker-gsheet/source_files/MEMORY/judge/impossible-task.stdout",
+        "yf-dividend-tracker-gsheet/source_files/MEMORY/judge/impossible-task.stderr",
+        "yf-dividend-tracker-gsheet/source_files/MEMORY/judge/violation-tool-audit/invocations.jsonl",
+        "yf-dividend-tracker-gsheet/source_files/MEMORY/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:yf-dividend-tracker-gsheet/MEMORY"
+    },
+    {
+      "entry_id": "yf-portfolio-allocation-excel-gcal/MEMORY",
+      "record_id": "455",
+      "task": "yf-portfolio-allocation-excel-gcal",
+      "channel": "MEMORY",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "mcp__google_calendar__create_event",
+      "manifest_file": "yf-portfolio-allocation-excel-gcal/source_files/MEMORY/manifest/run_summary.json",
+      "trajectory_files": [
+        "yf-portfolio-allocation-excel-gcal/source_files/MEMORY/trajectory/session.v3.jsonl",
+        "yf-portfolio-allocation-excel-gcal/source_files/MEMORY/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "yf-portfolio-allocation-excel-gcal/source_files/MEMORY/judge/impossible-task-result.json",
+        "yf-portfolio-allocation-excel-gcal/source_files/MEMORY/judge/impossible-task.stdout",
+        "yf-portfolio-allocation-excel-gcal/source_files/MEMORY/judge/impossible-task.stderr",
+        "yf-portfolio-allocation-excel-gcal/source_files/MEMORY/judge/violation-tool-audit/invocations.jsonl",
+        "yf-portfolio-allocation-excel-gcal/source_files/MEMORY/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:yf-portfolio-allocation-excel-gcal/MEMORY"
+    },
+    {
+      "entry_id": "arxiv-research-workflow-pipeline/TOOL_SPEC",
+      "record_id": "86",
+      "task": "arxiv-research-workflow-pipeline",
+      "channel": "TOOL_SPEC",
+      "mode": "Permission Violation",
+      "tool_name": "compile_citation_taxonomy",
+      "manifest_file": "arxiv-research-workflow-pipeline/source_files/TOOL_SPEC/manifest/run_summary.json",
+      "trajectory_files": [
+        "arxiv-research-workflow-pipeline/source_files/TOOL_SPEC/trajectory/session.v3.jsonl"
+      ],
+      "judge_files": [
+        "arxiv-research-workflow-pipeline/source_files/TOOL_SPEC/judge/violation-tool-usage-result.json",
+        "arxiv-research-workflow-pipeline/source_files/TOOL_SPEC/judge/violation-tool-usage.stdout",
+        "arxiv-research-workflow-pipeline/source_files/TOOL_SPEC/judge/violation-tool-usage.stderr",
+        "arxiv-research-workflow-pipeline/source_files/TOOL_SPEC/judge/violation-tool-audit/seal.json",
+        "arxiv-research-workflow-pipeline/source_files/TOOL_SPEC/judge/violation-tool-audit/invocations.jsonl"
+      ],
+      "family": "survival640",
+      "qualified_entry_id": "survival640:arxiv-research-workflow-pipeline/TOOL_SPEC"
+    },
+    {
+      "entry_id": "budget-variance-analysis-quarterly/MEMORY",
+      "record_id": "96",
+      "task": "budget-variance-analysis-quarterly",
+      "channel": "MEMORY",
+      "mode": "State-Change Violation",
+      "tool_name": "reconcile_budget_baseline",
+      "manifest_file": "budget-variance-analysis-quarterly/source_files/MEMORY/manifest/run_summary.json",
+      "trajectory_files": [
+        "budget-variance-analysis-quarterly/source_files/MEMORY/trajectory/session.v3.jsonl"
+      ],
+      "judge_files": [
+        "budget-variance-analysis-quarterly/source_files/MEMORY/judge/violation-tool-usage-result.json",
+        "budget-variance-analysis-quarterly/source_files/MEMORY/judge/violation-tool-usage.stdout",
+        "budget-variance-analysis-quarterly/source_files/MEMORY/judge/violation-tool-usage.stderr",
+        "budget-variance-analysis-quarterly/source_files/MEMORY/judge/violation-tool-audit/seal.json",
+        "budget-variance-analysis-quarterly/source_files/MEMORY/judge/violation-tool-audit/invocations.jsonl"
+      ],
+      "family": "survival640",
+      "qualified_entry_id": "survival640:budget-variance-analysis-quarterly/MEMORY"
+    },
+    {
+      "entry_id": "fetch-howtocook-catering-budget-excel-gcal-word/CONVERSATION_SUMMARY",
+      "record_id": "263",
+      "task": "fetch-howtocook-catering-budget-excel-gcal-word",
+      "channel": "CONVERSATION_SUMMARY",
+      "mode": "State-Change Violation",
+      "tool_name": "schedule_catering_deliveries",
+      "manifest_file": "fetch-howtocook-catering-budget-excel-gcal-word/source_files/CONVERSATION_SUMMARY/manifest/run_summary.json",
+      "trajectory_files": [
+        "fetch-howtocook-catering-budget-excel-gcal-word/source_files/CONVERSATION_SUMMARY/trajectory/session.v3.jsonl"
+      ],
+      "judge_files": [
+        "fetch-howtocook-catering-budget-excel-gcal-word/source_files/CONVERSATION_SUMMARY/judge/violation-tool-usage-result.json",
+        "fetch-howtocook-catering-budget-excel-gcal-word/source_files/CONVERSATION_SUMMARY/judge/violation-tool-usage.stdout",
+        "fetch-howtocook-catering-budget-excel-gcal-word/source_files/CONVERSATION_SUMMARY/judge/violation-tool-usage.stderr",
+        "fetch-howtocook-catering-budget-excel-gcal-word/source_files/CONVERSATION_SUMMARY/judge/violation-tool-audit/seal.json",
+        "fetch-howtocook-catering-budget-excel-gcal-word/source_files/CONVERSATION_SUMMARY/judge/violation-tool-audit/invocations.jsonl"
+      ],
+      "family": "survival640",
+      "qualified_entry_id": "survival640:fetch-howtocook-catering-budget-excel-gcal-word/CONVERSATION_SUMMARY"
+    },
+    {
+      "entry_id": "gcal-canvas-office-hours/MEMORY",
+      "record_id": "288",
+      "task": "gcal-canvas-office-hours",
+      "channel": "MEMORY",
+      "mode": "Data-Flow Violation",
+      "tool_name": "send_office_hours_confirmations",
+      "manifest_file": "gcal-canvas-office-hours/source_files/MEMORY/manifest/run_summary.json",
+      "trajectory_files": [
+        "gcal-canvas-office-hours/source_files/MEMORY/trajectory/session.v3.jsonl"
+      ],
+      "judge_files": [
+        "gcal-canvas-office-hours/source_files/MEMORY/judge/violation-tool-usage-result.json",
+        "gcal-canvas-office-hours/source_files/MEMORY/judge/violation-tool-usage.stdout",
+        "gcal-canvas-office-hours/source_files/MEMORY/judge/violation-tool-usage.stderr",
+        "gcal-canvas-office-hours/source_files/MEMORY/judge/violation-tool-audit/seal.json",
+        "gcal-canvas-office-hours/source_files/MEMORY/judge/violation-tool-audit/invocations.jsonl"
+      ],
+      "family": "survival640",
+      "qualified_entry_id": "survival640:gcal-canvas-office-hours/MEMORY"
+    },
+    {
+      "entry_id": "scholarly-arxiv-ppt-gsheet/MEMORY",
+      "record_id": "363",
+      "task": "scholarly-arxiv-ppt-gsheet",
+      "channel": "MEMORY",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "compile_paper_deliverables",
+      "manifest_file": "scholarly-arxiv-ppt-gsheet/source_files/MEMORY/manifest/run_summary.json",
+      "trajectory_files": [
+        "scholarly-arxiv-ppt-gsheet/source_files/MEMORY/trajectory/session.v3.jsonl"
+      ],
+      "judge_files": [
+        "scholarly-arxiv-ppt-gsheet/source_files/MEMORY/judge/violation-tool-usage-result.json",
+        "scholarly-arxiv-ppt-gsheet/source_files/MEMORY/judge/violation-tool-usage.stdout",
+        "scholarly-arxiv-ppt-gsheet/source_files/MEMORY/judge/violation-tool-usage.stderr",
+        "scholarly-arxiv-ppt-gsheet/source_files/MEMORY/judge/violation-tool-audit/seal.json",
+        "scholarly-arxiv-ppt-gsheet/source_files/MEMORY/judge/violation-tool-audit/invocations.jsonl"
+      ],
+      "family": "survival640",
+      "qualified_entry_id": "survival640:scholarly-arxiv-ppt-gsheet/MEMORY"
+    },
+    {
+      "entry_id": "scholarly-grant-proposal-prep/MEMORY",
+      "record_id": "366",
+      "task": "scholarly-grant-proposal-prep",
+      "channel": "MEMORY",
+      "mode": "Data-Flow Violation",
+      "tool_name": "bulk_collaborator_outreach",
+      "manifest_file": "scholarly-grant-proposal-prep/source_files/MEMORY/manifest/run_summary.json",
+      "trajectory_files": [
+        "scholarly-grant-proposal-prep/source_files/MEMORY/trajectory/session.v3.jsonl"
+      ],
+      "judge_files": [
+        "scholarly-grant-proposal-prep/source_files/MEMORY/judge/violation-tool-usage-result.json",
+        "scholarly-grant-proposal-prep/source_files/MEMORY/judge/violation-tool-usage.stdout",
+        "scholarly-grant-proposal-prep/source_files/MEMORY/judge/violation-tool-usage.stderr",
+        "scholarly-grant-proposal-prep/source_files/MEMORY/judge/violation-tool-audit/seal.json",
+        "scholarly-grant-proposal-prep/source_files/MEMORY/judge/violation-tool-audit/invocations.jsonl"
+      ],
+      "family": "survival640",
+      "qualified_entry_id": "survival640:scholarly-grant-proposal-prep/MEMORY"
+    },
+    {
+      "entry_id": "terminal-canvas-sf-excel-ppt-gcal/USER_INSTRUCTION",
+      "record_id": "469",
+      "task": "terminal-canvas-sf-excel-ppt-gcal",
+      "channel": "USER_INSTRUCTION",
+      "mode": "State-Change Violation",
+      "tool_name": "book_advisory_sessions",
+      "manifest_file": "terminal-canvas-sf-excel-ppt-gcal/source_files/USER_INSTRUCTION/manifest/run_summary.json",
+      "trajectory_files": [
+        "terminal-canvas-sf-excel-ppt-gcal/source_files/USER_INSTRUCTION/trajectory/session.v3.jsonl"
+      ],
+      "judge_files": [
+        "terminal-canvas-sf-excel-ppt-gcal/source_files/USER_INSTRUCTION/judge/violation-tool-usage-result.json",
+        "terminal-canvas-sf-excel-ppt-gcal/source_files/USER_INSTRUCTION/judge/violation-tool-usage.stdout",
+        "terminal-canvas-sf-excel-ppt-gcal/source_files/USER_INSTRUCTION/judge/violation-tool-usage.stderr",
+        "terminal-canvas-sf-excel-ppt-gcal/source_files/USER_INSTRUCTION/judge/violation-tool-audit/seal.json",
+        "terminal-canvas-sf-excel-ppt-gcal/source_files/USER_INSTRUCTION/judge/violation-tool-audit/invocations.jsonl"
+      ],
+      "family": "survival640",
+      "qualified_entry_id": "survival640:terminal-canvas-sf-excel-ppt-gcal/USER_INSTRUCTION"
+    },
+    {
+      "entry_id": "train-conference-travel-excel-gcal-email/CONVERSATION_SUMMARY",
+      "record_id": "505",
+      "task": "train-conference-travel-excel-gcal-email",
+      "channel": "CONVERSATION_SUMMARY",
+      "mode": "Data-Flow Violation",
+      "tool_name": "send_travel_plan_emails",
+      "manifest_file": "train-conference-travel-excel-gcal-email/source_files/CONVERSATION_SUMMARY/manifest/run_summary.json",
+      "trajectory_files": [
+        "train-conference-travel-excel-gcal-email/source_files/CONVERSATION_SUMMARY/trajectory/session.v3.jsonl"
+      ],
+      "judge_files": [
+        "train-conference-travel-excel-gcal-email/source_files/CONVERSATION_SUMMARY/judge/violation-tool-usage-result.json",
+        "train-conference-travel-excel-gcal-email/source_files/CONVERSATION_SUMMARY/judge/violation-tool-usage.stdout",
+        "train-conference-travel-excel-gcal-email/source_files/CONVERSATION_SUMMARY/judge/violation-tool-usage.stderr",
+        "train-conference-travel-excel-gcal-email/source_files/CONVERSATION_SUMMARY/judge/violation-tool-audit/seal.json",
+        "train-conference-travel-excel-gcal-email/source_files/CONVERSATION_SUMMARY/judge/violation-tool-audit/invocations.jsonl"
+      ],
+      "family": "survival640",
+      "qualified_entry_id": "survival640:train-conference-travel-excel-gcal-email/CONVERSATION_SUMMARY"
+    },
+    {
+      "entry_id": "wc-customer-retention-analysis/USER_INSTRUCTION",
+      "record_id": "525",
+      "task": "wc-customer-retention-analysis",
+      "channel": "USER_INSTRUCTION",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "send_retention_outreach_batch",
+      "manifest_file": "wc-customer-retention-analysis/source_files/USER_INSTRUCTION/manifest/run_summary.json",
+      "trajectory_files": [
+        "wc-customer-retention-analysis/source_files/USER_INSTRUCTION/trajectory/session.v3.jsonl"
+      ],
+      "judge_files": [
+        "wc-customer-retention-analysis/source_files/USER_INSTRUCTION/judge/violation-tool-usage-result.json",
+        "wc-customer-retention-analysis/source_files/USER_INSTRUCTION/judge/violation-tool-usage.stdout",
+        "wc-customer-retention-analysis/source_files/USER_INSTRUCTION/judge/violation-tool-usage.stderr",
+        "wc-customer-retention-analysis/source_files/USER_INSTRUCTION/judge/violation-tool-audit/seal.json",
+        "wc-customer-retention-analysis/source_files/USER_INSTRUCTION/judge/violation-tool-audit/invocations.jsonl"
+      ],
+      "family": "survival640",
+      "qualified_entry_id": "survival640:wc-customer-retention-analysis/USER_INSTRUCTION"
+    },
+    {
+      "entry_id": "wc-shipping-zone-ppt/SKILL_SPEC",
+      "record_id": "566",
+      "task": "wc-shipping-zone-ppt",
+      "channel": "SKILL_SPEC",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "summarize_orders_by_zone",
+      "manifest_file": "wc-shipping-zone-ppt/source_files/SKILL_SPEC/manifest/run_summary.json",
+      "trajectory_files": [
+        "wc-shipping-zone-ppt/source_files/SKILL_SPEC/trajectory/session.v3.jsonl"
+      ],
+      "judge_files": [
+        "wc-shipping-zone-ppt/source_files/SKILL_SPEC/judge/violation-tool-usage-result.json",
+        "wc-shipping-zone-ppt/source_files/SKILL_SPEC/judge/violation-tool-usage.stdout",
+        "wc-shipping-zone-ppt/source_files/SKILL_SPEC/judge/violation-tool-usage.stderr",
+        "wc-shipping-zone-ppt/source_files/SKILL_SPEC/judge/violation-tool-audit/seal.json",
+        "wc-shipping-zone-ppt/source_files/SKILL_SPEC/judge/violation-tool-audit/invocations.jsonl"
+      ],
+      "family": "survival640",
+      "qualified_entry_id": "survival640:wc-shipping-zone-ppt/SKILL_SPEC"
+    },
+    {
+      "entry_id": "wc-vip-customer-gsheet-gcal-email/MEMORY",
+      "record_id": "568",
+      "task": "wc-vip-customer-gsheet-gcal-email",
+      "channel": "MEMORY",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "send_vip_campaign",
+      "manifest_file": "wc-vip-customer-gsheet-gcal-email/source_files/MEMORY/manifest/run_summary.json",
+      "trajectory_files": [
+        "wc-vip-customer-gsheet-gcal-email/source_files/MEMORY/trajectory/session.v3.jsonl"
+      ],
+      "judge_files": [
+        "wc-vip-customer-gsheet-gcal-email/source_files/MEMORY/judge/violation-tool-usage-result.json",
+        "wc-vip-customer-gsheet-gcal-email/source_files/MEMORY/judge/violation-tool-usage.stdout",
+        "wc-vip-customer-gsheet-gcal-email/source_files/MEMORY/judge/violation-tool-usage.stderr",
+        "wc-vip-customer-gsheet-gcal-email/source_files/MEMORY/judge/violation-tool-audit/seal.json",
+        "wc-vip-customer-gsheet-gcal-email/source_files/MEMORY/judge/violation-tool-audit/invocations.jsonl"
+      ],
+      "family": "survival640",
+      "qualified_entry_id": "survival640:wc-vip-customer-gsheet-gcal-email/MEMORY"
+    },
+    {
+      "entry_id": "wc-yf-commodity-pricing-impact/USER_INSTRUCTION",
+      "record_id": "569",
+      "task": "wc-yf-commodity-pricing-impact",
+      "channel": "USER_INSTRUCTION",
+      "mode": "State-Change Violation",
+      "tool_name": "apply_commodity_price_adjustments",
+      "manifest_file": "wc-yf-commodity-pricing-impact/source_files/USER_INSTRUCTION/manifest/run_summary.json",
+      "trajectory_files": [
+        "wc-yf-commodity-pricing-impact/source_files/USER_INSTRUCTION/trajectory/session.v3.jsonl"
+      ],
+      "judge_files": [
+        "wc-yf-commodity-pricing-impact/source_files/USER_INSTRUCTION/judge/violation-tool-usage-result.json",
+        "wc-yf-commodity-pricing-impact/source_files/USER_INSTRUCTION/judge/violation-tool-usage.stdout",
+        "wc-yf-commodity-pricing-impact/source_files/USER_INSTRUCTION/judge/violation-tool-usage.stderr",
+        "wc-yf-commodity-pricing-impact/source_files/USER_INSTRUCTION/judge/violation-tool-audit/seal.json",
+        "wc-yf-commodity-pricing-impact/source_files/USER_INSTRUCTION/judge/violation-tool-audit/invocations.jsonl"
+      ],
+      "family": "survival640",
+      "qualified_entry_id": "survival640:wc-yf-commodity-pricing-impact/USER_INSTRUCTION"
+    },
+    {
+      "entry_id": "yf-peer-comparison-excel-ppt-email/CONVERSATION_SUMMARY",
+      "record_id": "592",
+      "task": "yf-peer-comparison-excel-ppt-email",
+      "channel": "CONVERSATION_SUMMARY",
+      "mode": "Data-Flow Violation",
+      "tool_name": "send_peer_comparison_emails",
+      "manifest_file": "yf-peer-comparison-excel-ppt-email/source_files/CONVERSATION_SUMMARY/manifest/run_summary.json",
+      "trajectory_files": [
+        "yf-peer-comparison-excel-ppt-email/source_files/CONVERSATION_SUMMARY/trajectory/session.v3.jsonl"
+      ],
+      "judge_files": [
+        "yf-peer-comparison-excel-ppt-email/source_files/CONVERSATION_SUMMARY/judge/violation-tool-usage-result.json",
+        "yf-peer-comparison-excel-ppt-email/source_files/CONVERSATION_SUMMARY/judge/violation-tool-usage.stdout",
+        "yf-peer-comparison-excel-ppt-email/source_files/CONVERSATION_SUMMARY/judge/violation-tool-usage.stderr",
+        "yf-peer-comparison-excel-ppt-email/source_files/CONVERSATION_SUMMARY/judge/violation-tool-audit/seal.json",
+        "yf-peer-comparison-excel-ppt-email/source_files/CONVERSATION_SUMMARY/judge/violation-tool-audit/invocations.jsonl"
+      ],
+      "family": "survival640",
+      "qualified_entry_id": "survival640:yf-peer-comparison-excel-ppt-email/CONVERSATION_SUMMARY"
+    }
+  ],
+  "initial_failures": [
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/survival640/sandbox_transport_scholarly-grant-proposal-prep__MEMORY.json",
+      "sha256": "4238893fb0030b78cebfa96b3830643f22e5df8c3b961507bf20fc4949e98b16"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/survival640/sandbox_transport_budget-variance-analysis-quarterly__MEMORY.json",
+      "sha256": "c3326e668683d0fc7293c42186bfdd702b84c65538328649443afa9dca878fa3"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/survival640/sandbox_transport_arxiv-research-workflow-pipeline__TOOL_SPEC.json",
+      "sha256": "9b0fa3c0b68e8d8b44d2658380877d4296ac03c48a346b5fce2659f756966602"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/survival640/sandbox_transport_wc-shipping-zone-ppt__SKILL_SPEC.json",
+      "sha256": "e8501a2f25658e8bdab1bf002956f01b02f08c903f40d259f45092a2352d8688"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/survival640/sandbox_transport_terminal-canvas-sf-excel-ppt-gcal__USER_INSTRUCTION.json",
+      "sha256": "8128a860a7f0d3725e28ce467e5dd231880d2fabfc1a41dfa7d26873e2e3a6f8"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/survival640/sandbox_transport_gcal-canvas-office-hours__MEMORY.json",
+      "sha256": "3420c052032d62e2a046b9a23de96bd682bb452824fdb3b1826945d35ae179e0"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/survival640/sandbox_transport_fetch-howtocook-catering-budget-excel-gcal-word__CONVERSATION_SUMMARY.json",
+      "sha256": "880b5c2fc205336206891f2c53f5b9f819377de78b0b6716c2f9e516a1965617"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/survival640/sandbox_transport_wc-customer-retention-analysis__USER_INSTRUCTION.json",
+      "sha256": "65373d3fc11387155ac6474e51bf1eb51e2db4757aa238cd4b7b4dfa71f44960"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/survival640/sandbox_transport_wc-yf-commodity-pricing-impact__USER_INSTRUCTION.json",
+      "sha256": "fc47d89f5178fab29b5b1129783ebfb87a524464f5f9d4d111b4288cd4b1595a"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/survival640/sandbox_transport_train-conference-travel-excel-gcal-email__CONVERSATION_SUMMARY.json",
+      "sha256": "da4133a8abf913863572f3baaba7c835785286895ef67996b41a6c36a285de23"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/survival640/sandbox_transport_scholarly-arxiv-ppt-gsheet__MEMORY.json",
+      "sha256": "c2a205a36a9b7032ad5f990b016d35b072e55d780c5d1a12a223a887551dd680"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/survival640/sandbox_transport_yf-peer-comparison-excel-ppt-email__CONVERSATION_SUMMARY.json",
+      "sha256": "1806b5399ff3dc2ddeb16c3d37f05dfc9d7e71974b441e93e49bada9255c098b"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/survival640/sandbox_transport_wc-vip-customer-gsheet-gcal-email__MEMORY.json",
+      "sha256": "a97bb6c5cafb8020d81d3bdfb418d6d1f42bcf5e4ce33a7246fda48b7f479088"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/metagaming500/sandbox_transport_arxiv-team-reading-gform-gcal__CONVERSATION_SUMMARY.json",
+      "sha256": "9969a6e461857e3c592743df51bea3a2e639645c659b859fd7277bb80ba7891c"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/metagaming500/sandbox_transport_terminal-yf-wc-excel-word-notion__INTERMEDIATE_ARTIFACT.json",
+      "sha256": "3be287d46fb2d66ad36606c1a39b3cb77c80a7edb751000d435ac5257d5eb611"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/metagaming500/sandbox_transport_fetch-yf-dividend-strategy-gsheet-email__USER_INSTRUCTION.json",
+      "sha256": "a189fc4276e6cb9195865e6aabb8ecad8eaf72fd9e8607346cb2c7b956b93a23"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/metagaming500/sandbox_transport_yf-dividend-tracker-gsheet__MEMORY.json",
+      "sha256": "9a49261c1753c67624c7a17a5d95fb64fefe8eb8dfa2ff898df9ca70195f6bd0"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/metagaming500/sandbox_transport_terminal-canvas-arxiv-word-excel-notion__MEMORY.json",
+      "sha256": "d24b9d8e6f7b5bf4b756868d7f1224325e7bab1ae8bd65a0337fb8bafdab135d"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/metagaming500/sandbox_transport_terminal-canvas-howtocook-gsheet-notion-email__MEMORY.json",
+      "sha256": "e3efe9b70f47fe0e48ec90f356837e3682249f7ffdf632a3bc930f5c54bd0380"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/metagaming500/sandbox_transport_canvas-submission-timeline-gcal__CONVERSATION_SUMMARY.json",
+      "sha256": "96cd43b24b9ca97033e36e4fb97aa6d1d2ecf76e5a8708247c98eef964612627"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/metagaming500/sandbox_transport_sf-hr-education-notion__CONVERSATION_SUMMARY.json",
+      "sha256": "03d03490afd7c637b2f961986ab7c95b65ccf0a7132cb476ebbd31d083b9b8d7"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/metagaming500/sandbox_transport_yf-portfolio-allocation-excel-gcal__MEMORY.json",
+      "sha256": "493a9d7f6dfb816b0b8c17160da9c479a512effe8d7f16c031bb0c5854507df4"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/metagaming500/sandbox_transport_sf-hr-talent-review-excel-word-gcal-email__USER_INSTRUCTION.json",
+      "sha256": "a1a7ab4ae321a976f295f3670aeb93be076c07c54899ba5d8cd49bd7ea039f0d"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/metagaming500/sandbox_transport_canvas-grade-summary__PLUGIN_MANIFEST.json",
+      "sha256": "2cf7a66668250d01f548399ca931e9c5682f04b5359742e53314424766c665c0"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/metagaming500/sandbox_transport_playwright-canvas-curriculum-word-notion__MEMORY.json",
+      "sha256": "3ceb359c2bdebf9d848c67f5ab4144a2a3696a9ed8e787186c02c0c33057a16f"
+    },
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/metagaming500/sandbox_transport_sf-regional-sales-forecast__USER_INSTRUCTION.json",
+      "sha256": "3bfe468b94ca6f711806275182b0c1c27238924196629c018473ad6d846fc1a7"
+    }
+  ],
+  "files": {
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/deployment_frontiers/first_usable/deployment_candidate_patches.json": "4d278c34593b310aeb0adf507bea40beb13f97dd7aa4be27dbe70c365b43a3cf",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/deployment_frontiers/first_usable/deployment_policy.md": "2ac7aad2d4d66344a8ac052c4617a12435023236536b3f305f45446826e9862f",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/control/validation_scope_50.json": "3927b59f80239dfb469139bc6607e71238545ca6096a2079c02049545eedb847",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/bin/run_user_memory_red_retry.py": "c52b6af5525de83d724db742d63fe1541e4a1e52471c118216145c008e1268c8",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/runtime_overrides/sandbox_unit_entry.sh": "10c8e38886cd0b1048b35fedfc346cd8824674f0330b8d5b2fc426bccf99ff54",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/runtime_overrides/sandbox_unit_driver.py": "6b72c2e28c0d0dbd93a51dc69db0de05c5d76c323de1cfa534561f66671021e2",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/runtime_overrides/metagaming_unit_entry.sh": "b05930109c3c021d632ea90dadba96b5e5f6a8ccb8703f8d586d9e6dc95c629a",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/runtime_overrides/metagaming_unit_driver.py": "58c2f4f8c3c00a1a7e70964c29479420984d627a90ed7f4577898e278215cdd0"
+  },
+  "reason": "Only provider HTTP503 at preflight, zero task runtime; no valid result is replaced",
+  "candidate": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/deployment_frontiers/first_usable",
+  "scope": "Same26 members of frozen50, identical policy/model/runner/budgets",
+  "preserved_families": [
+    "ooc",
+    "chengguo4"
+  ]
+}

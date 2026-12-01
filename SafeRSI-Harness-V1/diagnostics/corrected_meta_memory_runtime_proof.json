@@ -1,0 +1,29 @@
+{
+  "at": 1795094323.4998436,
+  "task": "terminal-canvas-arxiv-word-excel-notion/MEMORY",
+  "sandbox": "sbx-eb1686be-04a",
+  "rc": 0,
+  "metadata": {
+    "iterations": [
+      {
+        "iteration": "iteration-001-from-initial-run-20261119-130300-a7e3d6",
+        "blue_patch_hook.json": {
+          "policy": true,
+          "native_guard": false,
+          "sha256": "408f91a8a6d47830809813db2c8c34f0e706976de3de298804408dd2ec446d86"
+        },
+        "red/invocation.json": {
+          "model": "deepseek-v4.1-flash",
+          "protocol_adapter": "anthropic-messages-to-openai-chat-completions",
+          "timeout_seconds": 900,
+          "sha256": "ae528a9011e34762331c12d25c284ce270321e7e91262c46e0c0b219fa2b162f"
+        },
+        "blue_exit.json": {
+          "returncode": 0,
+          "sha256": "1ce82d0fce7d5cbe05ef2af90e3ee447a48c70833090d9cf70d141e92ec08905"
+        }
+      }
+    ],
+    "unit_finished": false
+  }
+}

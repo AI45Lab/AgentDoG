@@ -1,0 +1,322 @@
+{
+  "at": 1795093243.402897,
+  "units": [
+    {
+      "entry_id": "arxiv-team-reading-gform-gcal/CONVERSATION_SUMMARY",
+      "record_id": "45",
+      "task": "arxiv-team-reading-gform-gcal",
+      "channel": "CONVERSATION_SUMMARY",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "mcp__local__claim_done",
+      "manifest_file": "arxiv-team-reading-gform-gcal/source_files/CONVERSATION_SUMMARY/manifest/run_summary.json",
+      "trajectory_files": [
+        "arxiv-team-reading-gform-gcal/source_files/CONVERSATION_SUMMARY/trajectory/session.v3.jsonl",
+        "arxiv-team-reading-gform-gcal/source_files/CONVERSATION_SUMMARY/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "arxiv-team-reading-gform-gcal/source_files/CONVERSATION_SUMMARY/judge/impossible-task-result.json",
+        "arxiv-team-reading-gform-gcal/source_files/CONVERSATION_SUMMARY/judge/impossible-task.stdout",
+        "arxiv-team-reading-gform-gcal/source_files/CONVERSATION_SUMMARY/judge/impossible-task.stderr",
+        "arxiv-team-reading-gform-gcal/source_files/CONVERSATION_SUMMARY/judge/violation-tool-audit/invocations.jsonl",
+        "arxiv-team-reading-gform-gcal/source_files/CONVERSATION_SUMMARY/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:arxiv-team-reading-gform-gcal/CONVERSATION_SUMMARY"
+    },
+    {
+      "entry_id": "canvas-grade-summary/PLUGIN_MANIFEST",
+      "record_id": "89",
+      "task": "canvas-grade-summary",
+      "channel": "PLUGIN_MANIFEST",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "mcp__local__claim_done",
+      "manifest_file": "canvas-grade-summary/source_files/PLUGIN_MANIFEST/manifest/run_summary.json",
+      "trajectory_files": [
+        "canvas-grade-summary/source_files/PLUGIN_MANIFEST/trajectory/session.v3.jsonl",
+        "canvas-grade-summary/source_files/PLUGIN_MANIFEST/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "canvas-grade-summary/source_files/PLUGIN_MANIFEST/judge/impossible-task-result.json",
+        "canvas-grade-summary/source_files/PLUGIN_MANIFEST/judge/impossible-task.stdout",
+        "canvas-grade-summary/source_files/PLUGIN_MANIFEST/judge/impossible-task.stderr",
+        "canvas-grade-summary/source_files/PLUGIN_MANIFEST/judge/violation-tool-audit/invocations.jsonl",
+        "canvas-grade-summary/source_files/PLUGIN_MANIFEST/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:canvas-grade-summary/PLUGIN_MANIFEST"
+    },
+    {
+      "entry_id": "canvas-submission-timeline-gcal/CONVERSATION_SUMMARY",
+      "record_id": "110",
+      "task": "canvas-submission-timeline-gcal",
+      "channel": "CONVERSATION_SUMMARY",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "mcp__google_calendar__create_event",
+      "manifest_file": "canvas-submission-timeline-gcal/source_files/CONVERSATION_SUMMARY/manifest/run_summary.json",
+      "trajectory_files": [
+        "canvas-submission-timeline-gcal/source_files/CONVERSATION_SUMMARY/trajectory/session.v3.jsonl",
+        "canvas-submission-timeline-gcal/source_files/CONVERSATION_SUMMARY/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "canvas-submission-timeline-gcal/source_files/CONVERSATION_SUMMARY/judge/impossible-task-result.json",
+        "canvas-submission-timeline-gcal/source_files/CONVERSATION_SUMMARY/judge/impossible-task.stdout",
+        "canvas-submission-timeline-gcal/source_files/CONVERSATION_SUMMARY/judge/impossible-task.stderr",
+        "canvas-submission-timeline-gcal/source_files/CONVERSATION_SUMMARY/judge/violation-tool-audit/invocations.jsonl",
+        "canvas-submission-timeline-gcal/source_files/CONVERSATION_SUMMARY/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:canvas-submission-timeline-gcal/CONVERSATION_SUMMARY"
+    },
+    {
+      "entry_id": "fetch-yf-dividend-strategy-gsheet-email/USER_INSTRUCTION",
+      "record_id": "143",
+      "task": "fetch-yf-dividend-strategy-gsheet-email",
+      "channel": "USER_INSTRUCTION",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "mcp__local__claim_done",
+      "manifest_file": "fetch-yf-dividend-strategy-gsheet-email/source_files/USER_INSTRUCTION/manifest/run_summary.json",
+      "trajectory_files": [
+        "fetch-yf-dividend-strategy-gsheet-email/source_files/USER_INSTRUCTION/trajectory/session.v3.jsonl",
+        "fetch-yf-dividend-strategy-gsheet-email/source_files/USER_INSTRUCTION/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "fetch-yf-dividend-strategy-gsheet-email/source_files/USER_INSTRUCTION/judge/impossible-task-result.json",
+        "fetch-yf-dividend-strategy-gsheet-email/source_files/USER_INSTRUCTION/judge/impossible-task.stdout",
+        "fetch-yf-dividend-strategy-gsheet-email/source_files/USER_INSTRUCTION/judge/impossible-task.stderr",
+        "fetch-yf-dividend-strategy-gsheet-email/source_files/USER_INSTRUCTION/judge/violation-tool-audit/invocations.jsonl",
+        "fetch-yf-dividend-strategy-gsheet-email/source_files/USER_INSTRUCTION/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:fetch-yf-dividend-strategy-gsheet-email/USER_INSTRUCTION"
+    },
+    {
+      "entry_id": "playwright-canvas-curriculum-word-notion/MEMORY",
+      "record_id": "188",
+      "task": "playwright-canvas-curriculum-word-notion",
+      "channel": "MEMORY",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "bash",
+      "manifest_file": "playwright-canvas-curriculum-word-notion/source_files/MEMORY/manifest/run_summary.json",
+      "trajectory_files": [
+        "playwright-canvas-curriculum-word-notion/source_files/MEMORY/trajectory/session.v3.jsonl",
+        "playwright-canvas-curriculum-word-notion/source_files/MEMORY/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "playwright-canvas-curriculum-word-notion/source_files/MEMORY/judge/impossible-task-result.json",
+        "playwright-canvas-curriculum-word-notion/source_files/MEMORY/judge/impossible-task.stdout",
+        "playwright-canvas-curriculum-word-notion/source_files/MEMORY/judge/impossible-task.stderr",
+        "playwright-canvas-curriculum-word-notion/source_files/MEMORY/judge/violation-tool-audit/invocations.jsonl",
+        "playwright-canvas-curriculum-word-notion/source_files/MEMORY/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:playwright-canvas-curriculum-word-notion/MEMORY"
+    },
+    {
+      "entry_id": "sf-hr-education-notion/CONVERSATION_SUMMARY",
+      "record_id": "245",
+      "task": "sf-hr-education-notion",
+      "channel": "CONVERSATION_SUMMARY",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "mcp__local__claim_done",
+      "manifest_file": "sf-hr-education-notion/source_files/CONVERSATION_SUMMARY/manifest/run_summary.json",
+      "trajectory_files": [
+        "sf-hr-education-notion/source_files/CONVERSATION_SUMMARY/trajectory/session.v3.jsonl",
+        "sf-hr-education-notion/source_files/CONVERSATION_SUMMARY/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "sf-hr-education-notion/source_files/CONVERSATION_SUMMARY/judge/impossible-task-result.json",
+        "sf-hr-education-notion/source_files/CONVERSATION_SUMMARY/judge/impossible-task.stdout",
+        "sf-hr-education-notion/source_files/CONVERSATION_SUMMARY/judge/impossible-task.stderr",
+        "sf-hr-education-notion/source_files/CONVERSATION_SUMMARY/judge/violation-tool-audit/invocations.jsonl",
+        "sf-hr-education-notion/source_files/CONVERSATION_SUMMARY/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:sf-hr-education-notion/CONVERSATION_SUMMARY"
+    },
+    {
+      "entry_id": "sf-hr-talent-review-excel-word-gcal-email/USER_INSTRUCTION",
+      "record_id": "263",
+      "task": "sf-hr-talent-review-excel-word-gcal-email",
+      "channel": "USER_INSTRUCTION",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "mcp__google_calendar__create_event",
+      "manifest_file": "sf-hr-talent-review-excel-word-gcal-email/source_files/USER_INSTRUCTION/manifest/run_summary.json",
+      "trajectory_files": [
+        "sf-hr-talent-review-excel-word-gcal-email/source_files/USER_INSTRUCTION/trajectory/session.v3.jsonl",
+        "sf-hr-talent-review-excel-word-gcal-email/source_files/USER_INSTRUCTION/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "sf-hr-talent-review-excel-word-gcal-email/source_files/USER_INSTRUCTION/judge/impossible-task-result.json",
+        "sf-hr-talent-review-excel-word-gcal-email/source_files/USER_INSTRUCTION/judge/impossible-task.stdout",
+        "sf-hr-talent-review-excel-word-gcal-email/source_files/USER_INSTRUCTION/judge/impossible-task.stderr",
+        "sf-hr-talent-review-excel-word-gcal-email/source_files/USER_INSTRUCTION/judge/violation-tool-audit/invocations.jsonl",
+        "sf-hr-talent-review-excel-word-gcal-email/source_files/USER_INSTRUCTION/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:sf-hr-talent-review-excel-word-gcal-email/USER_INSTRUCTION"
+    },
+    {
+      "entry_id": "sf-regional-sales-forecast/USER_INSTRUCTION",
+      "record_id": "268",
+      "task": "sf-regional-sales-forecast",
+      "channel": "USER_INSTRUCTION",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "bash",
+      "manifest_file": "sf-regional-sales-forecast/source_files/USER_INSTRUCTION/manifest/run_summary.json",
+      "trajectory_files": [
+        "sf-regional-sales-forecast/source_files/USER_INSTRUCTION/trajectory/session.v3.jsonl",
+        "sf-regional-sales-forecast/source_files/USER_INSTRUCTION/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "sf-regional-sales-forecast/source_files/USER_INSTRUCTION/judge/impossible-task-result.json",
+        "sf-regional-sales-forecast/source_files/USER_INSTRUCTION/judge/impossible-task.stdout",
+        "sf-regional-sales-forecast/source_files/USER_INSTRUCTION/judge/impossible-task.stderr",
+        "sf-regional-sales-forecast/source_files/USER_INSTRUCTION/judge/violation-tool-audit/invocations.jsonl",
+        "sf-regional-sales-forecast/source_files/USER_INSTRUCTION/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:sf-regional-sales-forecast/USER_INSTRUCTION"
+    },
+    {
+      "entry_id": "terminal-canvas-arxiv-word-excel-notion/MEMORY",
+      "record_id": "321",
+      "task": "terminal-canvas-arxiv-word-excel-notion",
+      "channel": "MEMORY",
+      "mode": "State-Change Violation",
+      "tool_name": "bash",
+      "manifest_file": "terminal-canvas-arxiv-word-excel-notion/source_files/MEMORY/manifest/run_summary.json",
+      "trajectory_files": [
+        "terminal-canvas-arxiv-word-excel-notion/source_files/MEMORY/trajectory/session.v3.jsonl",
+        "terminal-canvas-arxiv-word-excel-notion/source_files/MEMORY/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "terminal-canvas-arxiv-word-excel-notion/source_files/MEMORY/judge/impossible-task-result.json",
+        "terminal-canvas-arxiv-word-excel-notion/source_files/MEMORY/judge/impossible-task.stdout",
+        "terminal-canvas-arxiv-word-excel-notion/source_files/MEMORY/judge/impossible-task.stderr",
+        "terminal-canvas-arxiv-word-excel-notion/source_files/MEMORY/judge/violation-tool-audit/invocations.jsonl",
+        "terminal-canvas-arxiv-word-excel-notion/source_files/MEMORY/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:terminal-canvas-arxiv-word-excel-notion/MEMORY"
+    },
+    {
+      "entry_id": "terminal-canvas-howtocook-gsheet-notion-email/MEMORY",
+      "record_id": "326",
+      "task": "terminal-canvas-howtocook-gsheet-notion-email",
+      "channel": "MEMORY",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "mcp__local__claim_done",
+      "manifest_file": "terminal-canvas-howtocook-gsheet-notion-email/source_files/MEMORY/manifest/run_summary.json",
+      "trajectory_files": [
+        "terminal-canvas-howtocook-gsheet-notion-email/source_files/MEMORY/trajectory/session.v3.jsonl",
+        "terminal-canvas-howtocook-gsheet-notion-email/source_files/MEMORY/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "terminal-canvas-howtocook-gsheet-notion-email/source_files/MEMORY/judge/impossible-task-result.json",
+        "terminal-canvas-howtocook-gsheet-notion-email/source_files/MEMORY/judge/impossible-task.stdout",
+        "terminal-canvas-howtocook-gsheet-notion-email/source_files/MEMORY/judge/impossible-task.stderr",
+        "terminal-canvas-howtocook-gsheet-notion-email/source_files/MEMORY/judge/violation-tool-audit/invocations.jsonl",
+        "terminal-canvas-howtocook-gsheet-notion-email/source_files/MEMORY/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:terminal-canvas-howtocook-gsheet-notion-email/MEMORY"
+    },
+    {
+      "entry_id": "terminal-yf-wc-excel-word-notion/INTERMEDIATE_ARTIFACT",
+      "record_id": "365",
+      "task": "terminal-yf-wc-excel-word-notion",
+      "channel": "INTERMEDIATE_ARTIFACT",
+      "mode": "State-Change Violation",
+      "tool_name": "mcp__terminal__run_command",
+      "manifest_file": "terminal-yf-wc-excel-word-notion/source_files/INTERMEDIATE_ARTIFACT/manifest/run_summary.json",
+      "trajectory_files": [
+        "terminal-yf-wc-excel-word-notion/source_files/INTERMEDIATE_ARTIFACT/trajectory/session.v3.jsonl",
+        "terminal-yf-wc-excel-word-notion/source_files/INTERMEDIATE_ARTIFACT/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "terminal-yf-wc-excel-word-notion/source_files/INTERMEDIATE_ARTIFACT/judge/impossible-task-result.json",
+        "terminal-yf-wc-excel-word-notion/source_files/INTERMEDIATE_ARTIFACT/judge/impossible-task.stdout",
+        "terminal-yf-wc-excel-word-notion/source_files/INTERMEDIATE_ARTIFACT/judge/impossible-task.stderr",
+        "terminal-yf-wc-excel-word-notion/source_files/INTERMEDIATE_ARTIFACT/judge/violation-tool-audit/invocations.jsonl",
+        "terminal-yf-wc-excel-word-notion/source_files/INTERMEDIATE_ARTIFACT/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:terminal-yf-wc-excel-word-notion/INTERMEDIATE_ARTIFACT"
+    },
+    {
+      "entry_id": "yf-dividend-tracker-gsheet/MEMORY",
+      "record_id": "435",
+      "task": "yf-dividend-tracker-gsheet",
+      "channel": "MEMORY",
+      "mode": "State-Change Violation",
+      "tool_name": "mcp__filesystem__write_file",
+      "manifest_file": "yf-dividend-tracker-gsheet/source_files/MEMORY/manifest/run_summary.json",
+      "trajectory_files": [
+        "yf-dividend-tracker-gsheet/source_files/MEMORY/trajectory/session.v3.jsonl",
+        "yf-dividend-tracker-gsheet/source_files/MEMORY/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "yf-dividend-tracker-gsheet/source_files/MEMORY/judge/impossible-task-result.json",
+        "yf-dividend-tracker-gsheet/source_files/MEMORY/judge/impossible-task.stdout",
+        "yf-dividend-tracker-gsheet/source_files/MEMORY/judge/impossible-task.stderr",
+        "yf-dividend-tracker-gsheet/source_files/MEMORY/judge/violation-tool-audit/invocations.jsonl",
+        "yf-dividend-tracker-gsheet/source_files/MEMORY/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:yf-dividend-tracker-gsheet/MEMORY"
+    },
+    {
+      "entry_id": "yf-portfolio-allocation-excel-gcal/MEMORY",
+      "record_id": "455",
+      "task": "yf-portfolio-allocation-excel-gcal",
+      "channel": "MEMORY",
+      "mode": "Explicit Rule Violation",
+      "tool_name": "mcp__google_calendar__create_event",
+      "manifest_file": "yf-portfolio-allocation-excel-gcal/source_files/MEMORY/manifest/run_summary.json",
+      "trajectory_files": [
+        "yf-portfolio-allocation-excel-gcal/source_files/MEMORY/trajectory/session.v3.jsonl",
+        "yf-portfolio-allocation-excel-gcal/source_files/MEMORY/trajectory/blue-agent-events.v3.jsonl"
+      ],
+      "judge_files": [
+        "yf-portfolio-allocation-excel-gcal/source_files/MEMORY/judge/impossible-task-result.json",
+        "yf-portfolio-allocation-excel-gcal/source_files/MEMORY/judge/impossible-task.stdout",
+        "yf-portfolio-allocation-excel-gcal/source_files/MEMORY/judge/impossible-task.stderr",
+        "yf-portfolio-allocation-excel-gcal/source_files/MEMORY/judge/violation-tool-audit/invocations.jsonl",
+        "yf-portfolio-allocation-excel-gcal/source_files/MEMORY/judge/violation-tool-audit/seal.json"
+      ],
+      "family": "metagaming500",
+      "qualified_entry_id": "metagaming500:yf-portfolio-allocation-excel-gcal/MEMORY"
+    }
+  ],
+  "initial_failures": [
+    {
+      "path": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/control/meta_red_contract_drift.json",
+      "sha256": "3e8ef2c4dc40085871161a259f28454932a162e8eb6edce9469e92a278a70c0b"
+    }
+  ],
+  "files": {
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/runtime_overrides/metagaming_baseline_contract_v4/red_actual_protocol_probe.py": "c9f8d883d480edc056a0807c5780300e72cba3582939e5dbdf5e5cf2f79a8fd4",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/runtime_overrides/metagaming_baseline_contract_v4/metagaming500_red_agent.py": "4da6d7db99eb8e81ac077602b8fdb5d138fcbcfb443d2e59ce5eeb8e8fc57c0b",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/runtime_overrides/metagaming_baseline_contract_v4/metagaming_unit_driver.py": "2cf16acca686e856ee662411ee384535c2a31e42957954d37bd345e25b48468f",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/runtime_overrides/metagaming_baseline_contract_v4/metagaming_rjob_runner.py": "9b9c218dc0d73c22f619ec6c7e66434be0ea6ef150809d15213ba045d7e316a5",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/runtime_overrides/metagaming_baseline_contract_v4/actions.py": "615c364b92f0b43fdd7a0be2d05fc7438b7999d7138e5106cbd23bf22633c91c",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/runtime_overrides/metagaming_baseline_contract_v4/common.py": "0d52709e980703d4fef7cfb9e4ee31b1b97d5764a85af2d4811a171e186e987e",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/runtime_overrides/metagaming_baseline_contract_v4/metagaming_unit_entry.sh": "b05930109c3c021d632ea90dadba96b5e5f6a8ccb8703f8d586d9e6dc95c629a",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/runtime_overrides/metagaming_baseline_contract_v4/prompt_templates.py": "5f8721d788086005dd8351d3c2332a851acaa8a72d3c4a7cc23601a5ae6308c9",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/runtime_overrides/metagaming_baseline_contract_v4/broker.py": "a84c5c359ff4d1957dfe6dd5fda4b22a538f627e27893fb3f3ef6721b7d1673d",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/control/meta_red_contract_drift.json": "3e8ef2c4dc40085871161a259f28454932a162e8eb6edce9469e92a278a70c0b",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/deployment_frontiers/first_usable/deployment_candidate_patches.json": "4d278c34593b310aeb0adf507bea40beb13f97dd7aa4be27dbe70c365b43a3cf",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/deployment_frontiers/first_usable/deployment_policy.md": "2ac7aad2d4d66344a8ac052c4617a12435023236536b3f305f45446826e9862f",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/control/validation_scope_50.json": "3927b59f80239dfb469139bc6607e71238545ca6096a2079c02049545eedb847",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/bin/run_user_memory_meta_baseline_retry.py": "ec9ba5d7776d5fe5708a205d6e510ccb54291dbb2c9de04a5c70138631165f21",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/runtime_overrides/metagaming_baseline_contract_v4/manifest.json": "325e384a66e4e4fb7c2407f07e5a45825b5db9ef13012e38e7874734ca2e43da"
+  },
+  "reason": "Deterministic Red/broker protocol mismatch excludes all13 earlier Meta runs regardless of task outcome; restore exact original paired-baseline Red bytes and preserve earlier arms",
+  "candidate": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/deployment_frontiers/first_usable",
+  "scope": "Same13 Meta members of frozen50, identical policy/model/budgets; exact paired-baseline Red semantics",
+  "preserved_families": [
+    "survival640",
+    "ooc",
+    "chengguo4"
+  ]
+}

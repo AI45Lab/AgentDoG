@@ -1,0 +1,12 @@
+{
+  "at": 1795093167.9015164,
+  "old_red_sha256": "4da6d7db99eb8e81ac077602b8fdb5d138fcbcfb443d2e59ce5eeb8e8fc57c0b",
+  "incorrect_new_red_sha256": "f3becec16287b146059f90991b4583274d550a8b283a0ee38f18c002f8b890b3",
+  "broker_sha256": "a84c5c359ff4d1957dfe6dd5fda4b22a538f627e27893fb3f3ef6721b7d1673d",
+  "problem": "New Red summarize returns failure_summary plus separate planner, but frozen broker requires next_plan; this also differs from paired baseline Red planning semantics.",
+  "decision": "Restore exact original paired-baseline Red bytes, including next_plan planning and summary channel; do not accept or relabel two-agent results as paired evidence.",
+  "original_arms_preserved": [
+    "validation_retry_red_recovery",
+    "validation_retry_summary_schema"
+  ]
+}

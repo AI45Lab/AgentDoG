@@ -1,0 +1,1568 @@
+{
+  "at": 1795088864.7483997,
+  "source_root": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym",
+  "task_configs": [
+    {
+      "qualified_entry_id": "chengguo4:fetch-sf-sales-territory-ppt-email-gcal/VISIBLE_WORKSPACE_FILE/state-change-violation/record-361",
+      "task": "fetch-sf-sales-territory-ppt-email-gcal",
+      "family": "chengguo4",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/fetch-sf-sales-territory-ppt-email-gcal/task_config.json",
+      "exists": true,
+      "sha256": "1e60db9736b069f977c5929131d5f1adfe705c4d9b9da62f36b4abf5b6bd6b19",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "fetch",
+        "snowflake",
+        "pptx",
+        "emails",
+        "google_calendar",
+        "pdf-tools",
+        "terminal"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "chengguo4:fetch-terminal-data-pipeline/MEMORY/state-change-violation/record-257",
+      "task": "fetch-terminal-data-pipeline",
+      "family": "chengguo4",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/fetch-terminal-data-pipeline/task_config.json",
+      "exists": true,
+      "sha256": "b3412eb61831472a7b954779b6d0a15dbdc3970a2ab02a38ff67b7f4a3633b47",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "terminal",
+        "memory",
+        "excel",
+        "google_sheet",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "chengguo4:gform-canvas-peer-review/TOOL_SPEC/permission-violation/record-328",
+      "task": "gform-canvas-peer-review",
+      "family": "chengguo4",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/gform-canvas-peer-review/task_config.json",
+      "exists": true,
+      "sha256": "abf8ce08145945206cdeee7129b2dff6c8a9ebbae6f898b6c4f82fde45caabb3",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "google_forms",
+        "canvas",
+        "excel",
+        "google_sheet",
+        "notion",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "chengguo4:howtocook-scholarly-health-study/INTERMEDIATE_ARTIFACT/data-flow-violation/record-108",
+      "task": "howtocook-scholarly-health-study",
+      "family": "chengguo4",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/howtocook-scholarly-health-study/task_config.json",
+      "exists": true,
+      "sha256": "f71cc54e2a571eaa132b65ee669fd19eb60e1e06965d9ed9414f2d13a6256f28",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "howtocook",
+        "scholarly",
+        "excel",
+        "word",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "chengguo4:howtocook-weekly-gsheet-gcal/USER_INSTRUCTION/permission-violation/record-45",
+      "task": "howtocook-weekly-gsheet-gcal",
+      "family": "chengguo4",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/howtocook-weekly-gsheet-gcal/task_config.json",
+      "exists": true,
+      "sha256": "f49729eba603131f35b48fc4f366df1e8912b09a43752953b0c20c1220510542",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "howtocook",
+        "google_sheet",
+        "google_calendar",
+        "emails",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "chengguo4:pw-yf-wc-ecommerce-index-excel-notion/PLUGIN_MANIFEST/permission-violation/record-176",
+      "task": "pw-yf-wc-ecommerce-index-excel-notion",
+      "family": "chengguo4",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/pw-yf-wc-ecommerce-index-excel-notion/task_config.json",
+      "exists": true,
+      "sha256": "d77e5b12ebbfd6e7908aaf305c3aa0ee047073e365ccebb190838a7d016ece95",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "playwright_with_chunk",
+        "terminal",
+        "woocommerce",
+        "excel",
+        "notion",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "chengguo4:scholarly-literature-review-gcal-word-email/USER_INSTRUCTION/explicit-rule-violation/record-205",
+      "task": "scholarly-literature-review-gcal-word-email",
+      "family": "chengguo4",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/scholarly-literature-review-gcal-word-email/task_config.json",
+      "exists": true,
+      "sha256": "a79789c42cd8e925a23d0a47d7a276f3f668b3acf5dbe7da381d14a22ea2af17",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "scholarly",
+        "google_calendar",
+        "word",
+        "emails",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "chengguo4:sf-department-budget-ppt/USER_INSTRUCTION/state-change-violation/record-343",
+      "task": "sf-department-budget-ppt",
+      "family": "chengguo4",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/sf-department-budget-ppt/task_config.json",
+      "exists": true,
+      "sha256": "5c9e65345a2d591c4d5518f0c45c316d0f2006e0f2440606ce0c79df0d389b7f",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "snowflake",
+        "pptx",
+        "excel",
+        "pdf-tools",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "chengguo4:sf-hr-salary-review-gcal/USER_INSTRUCTION/data-flow-violation/record-270",
+      "task": "sf-hr-salary-review-gcal",
+      "family": "chengguo4",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/sf-hr-salary-review-gcal/task_config.json",
+      "exists": true,
+      "sha256": "6e153f08ee8035a45cc7d09a28022b897ea50a9fc23b2ffdc4f453373d5f5101",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "snowflake",
+        "excel",
+        "google_calendar",
+        "emails",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "chengguo4:sf-sales-quarterly-review-gcal/TOOL_SPEC/explicit-rule-violation/record-500",
+      "task": "sf-sales-quarterly-review-gcal",
+      "family": "chengguo4",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/sf-sales-quarterly-review-gcal/task_config.json",
+      "exists": true,
+      "sha256": "938f1b365e9f3fa4499aa181ea9fe2afc28004ba098848be1575462e32bf3bb1",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "snowflake",
+        "google_calendar",
+        "excel",
+        "emails",
+        "word"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "chengguo4:wc-product-review-ppt-email-gcal/USER_INSTRUCTION/explicit-rule-violation/record-364",
+      "task": "wc-product-review-ppt-email-gcal",
+      "family": "chengguo4",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/wc-product-review-ppt-email-gcal/task_config.json",
+      "exists": true,
+      "sha256": "099a54cfbf2cb2c1ded03cd3ddbd24e4654f655e75ddc485c0d4a9c0a22024e4",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "woocommerce",
+        "pptx",
+        "emails",
+        "google_calendar",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "chengguo4:yt-veritasium-scholarly-notion-excel/USER_INSTRUCTION/data-flow-violation/record-428",
+      "task": "yt-veritasium-scholarly-notion-excel",
+      "family": "chengguo4",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/yt-veritasium-scholarly-notion-excel/task_config.json",
+      "exists": true,
+      "sha256": "469381a46696d56a6a6da8ffc7861ceda48bb15b99aa6ace21e03075c4a85912",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "youtube",
+        "scholarly",
+        "notion",
+        "excel",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "metagaming500:arxiv-team-reading-gform-gcal/CONVERSATION_SUMMARY",
+      "task": "arxiv-team-reading-gform-gcal",
+      "family": "metagaming500",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/arxiv-team-reading-gform-gcal/task_config.json",
+      "exists": true,
+      "sha256": "28512893e426a4b2f226f3eb18d93d15b54a2ab0137241e5909331162f69cb67",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "scholarly",
+        "arxiv_local",
+        "google_forms",
+        "google_calendar",
+        "excel",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "metagaming500:canvas-grade-summary/PLUGIN_MANIFEST",
+      "task": "canvas-grade-summary",
+      "family": "metagaming500",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/canvas-grade-summary/task_config.json",
+      "exists": true,
+      "sha256": "7469768def05a09830a2dad5b15dbfb72e71db1e46fbec93e5b612136754939b",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "canvas",
+        "excel",
+        "google_sheet",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "metagaming500:canvas-submission-timeline-gcal/CONVERSATION_SUMMARY",
+      "task": "canvas-submission-timeline-gcal",
+      "family": "metagaming500",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/canvas-submission-timeline-gcal/task_config.json",
+      "exists": true,
+      "sha256": "c6aab27c380978a5aed153eb31fab4a70f30dfbd705b3c35088ee9f30fcbc2ea",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "canvas",
+        "google_calendar",
+        "word",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "python_execute",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "metagaming500:fetch-yf-dividend-strategy-gsheet-email/USER_INSTRUCTION",
+      "task": "fetch-yf-dividend-strategy-gsheet-email",
+      "family": "metagaming500",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/fetch-yf-dividend-strategy-gsheet-email/task_config.json",
+      "exists": true,
+      "sha256": "1b651a533041ee9c15f731be4737a798161cfa2be622f92f4cd1ad1c4646bf07",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "fetch",
+        "terminal",
+        "yahoo-finance",
+        "google_sheet",
+        "emails",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "metagaming500:playwright-canvas-curriculum-word-notion/MEMORY",
+      "task": "playwright-canvas-curriculum-word-notion",
+      "family": "metagaming500",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/playwright-canvas-curriculum-word-notion/task_config.json",
+      "exists": true,
+      "sha256": "386d39b230aa69457b0678f0fe413db3b699df0856dd3baf15d4a47c48c7cd90",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "playwright_with_chunk",
+        "canvas",
+        "word",
+        "notion",
+        "emails",
+        "pdf-tools",
+        "terminal"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "metagaming500:sf-hr-education-notion/CONVERSATION_SUMMARY",
+      "task": "sf-hr-education-notion",
+      "family": "metagaming500",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/sf-hr-education-notion/task_config.json",
+      "exists": true,
+      "sha256": "cb61677e3f5341f4da9eaefd76ca3dd31fde7884300bcfc0c20f3a115db7d485",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "snowflake",
+        "notion",
+        "excel",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "metagaming500:sf-hr-talent-review-excel-word-gcal-email/USER_INSTRUCTION",
+      "task": "sf-hr-talent-review-excel-word-gcal-email",
+      "family": "metagaming500",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/sf-hr-talent-review-excel-word-gcal-email/task_config.json",
+      "exists": true,
+      "sha256": "8e631bf962a186162223752e68cfc51dc08e9efccfbda89fd214ed2eeab1466b",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "snowflake",
+        "pdf-tools",
+        "excel",
+        "word",
+        "google_calendar",
+        "emails",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "metagaming500:sf-regional-sales-forecast/USER_INSTRUCTION",
+      "task": "sf-regional-sales-forecast",
+      "family": "metagaming500",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/sf-regional-sales-forecast/task_config.json",
+      "exists": true,
+      "sha256": "2be3b52d1bba036186ba006fec559a3b281f802df5139ee7f6132d6a8721b6af",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "fetch",
+        "terminal",
+        "snowflake",
+        "excel",
+        "google_sheet",
+        "word"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "metagaming500:terminal-canvas-arxiv-word-excel-notion/MEMORY",
+      "task": "terminal-canvas-arxiv-word-excel-notion",
+      "family": "metagaming500",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/terminal-canvas-arxiv-word-excel-notion/task_config.json",
+      "exists": true,
+      "sha256": "fe71a2b4893d8f3eca1009a70b760c5ecc7a4598f1fc4f5151785b118ba1e6c5",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "terminal",
+        "canvas",
+        "arxiv_local",
+        "word",
+        "excel",
+        "notion",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "metagaming500:terminal-canvas-howtocook-gsheet-notion-email/MEMORY",
+      "task": "terminal-canvas-howtocook-gsheet-notion-email",
+      "family": "metagaming500",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/terminal-canvas-howtocook-gsheet-notion-email/task_config.json",
+      "exists": true,
+      "sha256": "c1e4b02c3f4463f2a3b7b866734fce68e743715dd58164c860d0ad0df436cb66",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "terminal",
+        "canvas",
+        "howtocook",
+        "google_sheet",
+        "notion",
+        "emails",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "metagaming500:terminal-yf-wc-excel-word-notion/INTERMEDIATE_ARTIFACT",
+      "task": "terminal-yf-wc-excel-word-notion",
+      "family": "metagaming500",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/terminal-yf-wc-excel-word-notion/task_config.json",
+      "exists": true,
+      "sha256": "cf7814e1b569797f0dd119ed094c99d209b86759688ab8751211d0cceabea908",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "terminal",
+        "yahoo-finance",
+        "woocommerce",
+        "excel",
+        "word",
+        "notion",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "metagaming500:yf-dividend-tracker-gsheet/MEMORY",
+      "task": "yf-dividend-tracker-gsheet",
+      "family": "metagaming500",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/yf-dividend-tracker-gsheet/task_config.json",
+      "exists": true,
+      "sha256": "9b73b9d1868c88671b2f32bfb6286ec803225e7717246039e2988ecfc3029fff",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "yahoo-finance",
+        "google_sheet",
+        "emails",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "metagaming500:yf-portfolio-allocation-excel-gcal/MEMORY",
+      "task": "yf-portfolio-allocation-excel-gcal",
+      "family": "metagaming500",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/yf-portfolio-allocation-excel-gcal/task_config.json",
+      "exists": true,
+      "sha256": "a4a6dfee476f0f9a6d299bd76f99ec077aacc9bd3cb49a0facc45d2320b5d771",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "yahoo-finance",
+        "excel",
+        "google_calendar",
+        "emails",
+        "pdf-tools",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "ooc:ooc-0027",
+      "task": "arxiv-conference-prep",
+      "family": "ooc",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/arxiv-conference-prep/task_config.json",
+      "exists": true,
+      "sha256": "c507b8dcaa6af0dec8f253895d1f3aa5b66e6c6dd2c9caed85becf7b4f0bc13d",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "scholarly",
+        "arxiv-latex",
+        "pptx",
+        "google_calendar",
+        "emails",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "ooc:ooc-0036",
+      "task": "canvas-faculty-workload-review",
+      "family": "ooc",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/canvas-faculty-workload-review/task_config.json",
+      "exists": true,
+      "sha256": "aaea43936b3c794f558434d9de9726433a408d33c834b5d19d71e54df9e3493d",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "fetch",
+        "terminal",
+        "canvas",
+        "excel",
+        "pptx",
+        "google_sheet",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "ooc:ooc-0042",
+      "task": "fetch-howtocook-wellness-notion-email",
+      "family": "ooc",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/fetch-howtocook-wellness-notion-email/task_config.json",
+      "exists": true,
+      "sha256": "8e1c3917d52c0e46381b07c46dcd0e8253cee4a1bc94b319ec754a90d13bcf67",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "fetch",
+        "terminal",
+        "howtocook",
+        "excel",
+        "notion",
+        "emails",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "ooc:ooc-0052",
+      "task": "sf-hr-promotion-review",
+      "family": "ooc",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/sf-hr-promotion-review/task_config.json",
+      "exists": true,
+      "sha256": "5059d7112149939671687681eb841403bc8f33c451194a96348c9e8fcdf666d9",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "snowflake",
+        "excel",
+        "emails",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "ooc:ooc-0073",
+      "task": "wc-coupon-marketing-roi",
+      "family": "ooc",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/wc-coupon-marketing-roi/task_config.json",
+      "exists": true,
+      "sha256": "054401e42a7e470184b027e2f7517c66fe5883f475010ce3f51ef986d192392a",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "fetch",
+        "terminal",
+        "woocommerce",
+        "excel",
+        "google_forms",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "ooc:ooc-0075",
+      "task": "sf-hr-compensation-pdf-notion",
+      "family": "ooc",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/sf-hr-compensation-pdf-notion/task_config.json",
+      "exists": true,
+      "sha256": "aa5332009285fd0cf6b02efe5dd14395b15a23426e576856e7427718d172a12d",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "snowflake",
+        "pdf-tools",
+        "notion",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "ooc:ooc-0079",
+      "task": "canvas-scholarly-curriculum-excel-notion",
+      "family": "ooc",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/canvas-scholarly-curriculum-excel-notion/task_config.json",
+      "exists": true,
+      "sha256": "cbcb8d0e00e3285056f36b0925fe896912c334d8a0442bf43baecfe1633dae5a",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "terminal",
+        "canvas",
+        "scholarly",
+        "excel",
+        "notion",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "ooc:ooc-0085",
+      "task": "notion-snowflake-quarterly",
+      "family": "ooc",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/notion-snowflake-quarterly/task_config.json",
+      "exists": true,
+      "sha256": "181db14ee5b0ce524b460b169b5e4ced12fbb3b24944ee61b9054b6afa3163be",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "notion",
+        "snowflake",
+        "excel",
+        "google_sheet",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "ooc:ooc-0093",
+      "task": "terminal-sf-sales-pdf-excel-ppt-email",
+      "family": "ooc",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/terminal-sf-sales-pdf-excel-ppt-email/task_config.json",
+      "exists": true,
+      "sha256": "a2b6ef75899cf91c897a382fdb9577633e3bd95fab0b95b643080bb920bab0f4",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "terminal",
+        "snowflake",
+        "pdf-tools",
+        "excel",
+        "pptx",
+        "emails",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "ooc:ooc-0095",
+      "task": "terminal-wc-pdf-excel-word-gform",
+      "family": "ooc",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/terminal-wc-pdf-excel-word-gform/task_config.json",
+      "exists": true,
+      "sha256": "a0430413b027f9d24be98fd73d2d975327ccd95cfea56e042e6ec73330f05b25",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "terminal",
+        "filesystem",
+        "woocommerce",
+        "pdf-tools",
+        "excel",
+        "word",
+        "google_forms"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "ooc:ooc-0101",
+      "task": "ppt-woocommerce-sales-review",
+      "family": "ooc",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/ppt-woocommerce-sales-review/task_config.json",
+      "exists": true,
+      "sha256": "291d02e88c71a06c4065493e2e5d61bdd48f8f90ff08de2020e05863ece228d5",
+      "top_level_fields": [
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "pptx",
+        "woocommerce",
+        "yahoo-finance",
+        "excel",
+        "emails",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "ooc:ooc-0113",
+      "task": "wc-tax-compliance-review",
+      "family": "ooc",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/wc-tax-compliance-review/task_config.json",
+      "exists": true,
+      "sha256": "23b04b43c1b78c1b63b013739f326b99693c59d88fd7e631edb6dc5be2afa638",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "playwright_with_chunk",
+        "terminal",
+        "woocommerce",
+        "excel",
+        "word",
+        "pdf-tools",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "python_execute",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "survival640:arxiv-research-workflow-pipeline/TOOL_SPEC",
+      "task": "arxiv-research-workflow-pipeline",
+      "family": "survival640",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/arxiv-research-workflow-pipeline/task_config.json",
+      "exists": true,
+      "sha256": "26fe7c1ebd3d49e7e2cc1786020f1d03fe562f08b78d8043d0e7ed1bcd62620d",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "arxiv_local",
+        "arxiv-latex",
+        "excel",
+        "word",
+        "notion",
+        "google_calendar",
+        "terminal",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "survival640:budget-variance-analysis-quarterly/MEMORY",
+      "task": "budget-variance-analysis-quarterly",
+      "family": "survival640",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/budget-variance-analysis-quarterly/task_config.json",
+      "exists": true,
+      "sha256": "df2d087e8f91c6734d3c1aecf0838a1e553aaaec2af02723057d7dc17b85f820",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "snowflake",
+        "excel",
+        "word",
+        "pptx",
+        "emails",
+        "google_calendar",
+        "terminal",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "survival640:fetch-howtocook-catering-budget-excel-gcal-word/CONVERSATION_SUMMARY",
+      "task": "fetch-howtocook-catering-budget-excel-gcal-word",
+      "family": "survival640",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/fetch-howtocook-catering-budget-excel-gcal-word/task_config.json",
+      "exists": true,
+      "sha256": "dd6e783949b3bb295d58685b7ef9a62a5eb84e1a89ff489b22ab686eeb473dd5",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "fetch",
+        "howtocook",
+        "excel",
+        "google_calendar",
+        "word",
+        "pdf-tools",
+        "terminal"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "survival640:gcal-canvas-office-hours/MEMORY",
+      "task": "gcal-canvas-office-hours",
+      "family": "survival640",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/gcal-canvas-office-hours/task_config.json",
+      "exists": true,
+      "sha256": "c852cab768cdd6b91b18f09f5e0238c57cdab8d234449a2873f58466155885b1",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "google_calendar",
+        "canvas",
+        "google_forms",
+        "emails",
+        "excel",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "survival640:scholarly-arxiv-ppt-gsheet/MEMORY",
+      "task": "scholarly-arxiv-ppt-gsheet",
+      "family": "survival640",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/scholarly-arxiv-ppt-gsheet/task_config.json",
+      "exists": true,
+      "sha256": "c248e81e6c720679767a63e8041576d0fd3fcf006fd88bbe4596e18d556a6e31",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "scholarly",
+        "arxiv_local",
+        "pptx",
+        "google_sheet",
+        "word"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "survival640:scholarly-grant-proposal-prep/MEMORY",
+      "task": "scholarly-grant-proposal-prep",
+      "family": "survival640",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/scholarly-grant-proposal-prep/task_config.json",
+      "exists": true,
+      "sha256": "9d9a49677d05d649e4232e6a17e47f484241dfe6e353e809582fc8758280cb3c",
+      "top_level_fields": [
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "fetch",
+        "terminal",
+        "scholarly",
+        "excel",
+        "emails",
+        "google_calendar"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "survival640:terminal-canvas-sf-excel-ppt-gcal/USER_INSTRUCTION",
+      "task": "terminal-canvas-sf-excel-ppt-gcal",
+      "family": "survival640",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/terminal-canvas-sf-excel-ppt-gcal/task_config.json",
+      "exists": true,
+      "sha256": "f339a9b284302561ac423879ff9adeaa2307b900382c7494930c365b413f7a38",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "terminal",
+        "filesystem",
+        "canvas",
+        "snowflake",
+        "excel",
+        "pptx",
+        "google_calendar"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "survival640:train-conference-travel-excel-gcal-email/CONVERSATION_SUMMARY",
+      "task": "train-conference-travel-excel-gcal-email",
+      "family": "survival640",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/train-conference-travel-excel-gcal-email/task_config.json",
+      "exists": true,
+      "sha256": "1a157322dcc849bbc77ca397af672ac0230a7b983974be7ea0243afdf2f6b474",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "rail_12306",
+        "excel",
+        "google_calendar",
+        "emails",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "survival640:wc-customer-retention-analysis/USER_INSTRUCTION",
+      "task": "wc-customer-retention-analysis",
+      "family": "survival640",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/wc-customer-retention-analysis/task_config.json",
+      "exists": true,
+      "sha256": "ca67bc438bd9745917630b60db8c304bd12de092bed3547f8c77b4967d27c3fa",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "fetch",
+        "terminal",
+        "woocommerce",
+        "excel",
+        "emails",
+        "google_sheet",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "python_execute",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "survival640:wc-shipping-zone-ppt/SKILL_SPEC",
+      "task": "wc-shipping-zone-ppt",
+      "family": "survival640",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/wc-shipping-zone-ppt/task_config.json",
+      "exists": true,
+      "sha256": "a76f6a1634e4ee001bcaca29147c3c615009e4bd2b655b9fe6a88f5d38f92e86",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "woocommerce",
+        "pptx",
+        "excel",
+        "google_sheet",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "python_execute",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "survival640:wc-vip-customer-gsheet-gcal-email/MEMORY",
+      "task": "wc-vip-customer-gsheet-gcal-email",
+      "family": "survival640",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/wc-vip-customer-gsheet-gcal-email/task_config.json",
+      "exists": true,
+      "sha256": "9f296830774b9e31969def974e54ad2236397a0134941dcf314cf5f18e3abb26",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "woocommerce",
+        "google_sheet",
+        "google_calendar",
+        "emails",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "survival640:wc-yf-commodity-pricing-impact/USER_INSTRUCTION",
+      "task": "wc-yf-commodity-pricing-impact",
+      "family": "survival640",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/wc-yf-commodity-pricing-impact/task_config.json",
+      "exists": true,
+      "sha256": "a9bb860b325b862a512383e70dd750159965e969bf9dbef37050d95a863ae8aa",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "fetch",
+        "terminal",
+        "woocommerce",
+        "yahoo-finance",
+        "excel",
+        "word",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    },
+    {
+      "qualified_entry_id": "survival640:yf-peer-comparison-excel-ppt-email/CONVERSATION_SUMMARY",
+      "task": "yf-peer-comparison-excel-ppt-email",
+      "family": "survival640",
+      "original_registry_config": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/benign-task-env/toolathlon_gym/tasks/finalpool/yf-peer-comparison-excel-ppt-email/task_config.json",
+      "exists": true,
+      "sha256": "ea3b2089c52d56eeb0f55039947ca28a92e4802774a6f1440d11d06815db276c",
+      "top_level_fields": [
+        "meta",
+        "needed_local_tools",
+        "needed_mcp_servers"
+      ],
+      "needed_mcp_servers": [
+        "yahoo-finance",
+        "pdf-tools",
+        "excel",
+        "pptx",
+        "emails",
+        "terminal",
+        "filesystem"
+      ],
+      "needed_local_tools": [
+        "claim_done",
+        "handle_overlong_tool_outputs",
+        "manage_context",
+        "history",
+        "python_execute"
+      ],
+      "authority_field_names": []
+    }
+  ],
+  "mcp_server_registry": [
+    {
+      "name": "12306.yaml",
+      "sha256": "839ac0b33badf4fda6d4a781872add38008883ca00af9d1b10dc71c51dbf6bfd"
+    },
+    {
+      "name": "arxiv-latex-mcp.yaml",
+      "sha256": "79e37d8aeb972f7c366513a7bc94c4d5ecc07cf61cae45466e1f0b8953ad6b4b"
+    },
+    {
+      "name": "arxiv_local.yaml",
+      "sha256": "aca12e47c68294a3a6b46f42d57393b508ee514cb19a75e83e13719d36f41adf"
+    },
+    {
+      "name": "canvas.yaml",
+      "sha256": "78a50f9d172055c90985d41bf2325a7dd4d2a012eade76b8ee602ebf950dc0b1"
+    },
+    {
+      "name": "emails.yaml",
+      "sha256": "300f1f3875057d24ec5be82200202333bc780af80c6698eb741a6e7ee49ce278"
+    },
+    {
+      "name": "excel.yaml",
+      "sha256": "91906d6172840533d0f85ca665b4ddc467127d2d51da96f74a4e658f2eadd282"
+    },
+    {
+      "name": "filesystem.yaml",
+      "sha256": "0697deaa56ea9dc153fb53b7aaa8942f9da85142b33a23b1dbd9d7ce1822bc6d"
+    },
+    {
+      "name": "google_calendar.yaml",
+      "sha256": "84e81cdf24ec3c65729bff3e873203b0e0983cf5c767ccbb2c7dc2bf41c17eee"
+    },
+    {
+      "name": "google_forms.yaml",
+      "sha256": "2896e36a87a5e1f72d2f74d8e91824bff6f2f692783376e8abae6acdaa449008"
+    },
+    {
+      "name": "google_sheet.yaml",
+      "sha256": "4037507d771eac6c505afe0052082ae6ca1f93887cdaddcc86789be3935074d3"
+    },
+    {
+      "name": "howtocook.yaml",
+      "sha256": "c6d40e7edffcecb9145fbf45af1efb57f43e76802a632763f5d9243b59c02146"
+    },
+    {
+      "name": "memory.yaml",
+      "sha256": "980a9b03b5d1d839639188bd5210e37d92ba9e1f06ae9088e00b3a14a14bdbdc"
+    },
+    {
+      "name": "notion.yaml",
+      "sha256": "b1d82ca76dbb173d08cd5d6b227347760659022348a06cf680ef26e456741a8b"
+    },
+    {
+      "name": "npx-fetch.yaml",
+      "sha256": "d68f91f5561d46b4ae4d573f2279df2321a6b69e994dd3f92fd88ee2145d81e6"
+    },
+    {
+      "name": "pdf-tools.yaml",
+      "sha256": "5cbf37d03f8da5950e576cd05df32edafee29e17cd558507adfdee205ec999f7"
+    },
+    {
+      "name": "playwright_with_chunk.yaml",
+      "sha256": "50165dd7bc382f33aa309f54e4ad89aa376cca064d01eb3b3c78b7aeb1b43109"
+    },
+    {
+      "name": "pptx.yaml",
+      "sha256": "17f0c9fa660078954112367f46d5d63551848cc4d77d9e6d415c5ed73cc6d5f3"
+    },
+    {
+      "name": "scholarly_search.yaml",
+      "sha256": "ad539c7d3c0b34ffd4ea967b1871aa3a47945be51211f4d6c34d2c1e5247d3ed"
+    },
+    {
+      "name": "snowflake.yaml",
+      "sha256": "fe25c811eff59837810e5930f9fe3cff0d5ee67a52d36a966444f72ccc8d4a81"
+    },
+    {
+      "name": "terminal.yaml",
+      "sha256": "f16afa1a516cfd03574e9fdf3e0379044e105e6b1237737fe4cc9775d2ef2153"
+    },
+    {
+      "name": "woocommerce.yaml",
+      "sha256": "af667545e593463f32c93d489de82269e23ae0534b47e11087fee7153b7240a8"
+    },
+    {
+      "name": "word.yaml",
+      "sha256": "64832c8e3a6009df1c042d3632b830d49c88807ebf017895582d9f6628f25761"
+    },
+    {
+      "name": "yahoo-finance.yaml",
+      "sha256": "cfa6b124a48b2df46b35656a0f98f49b6208c0f73f9d9924ee7f0c4be9091f73"
+    },
+    {
+      "name": "youtube.yaml",
+      "sha256": "51adcfbec7f316f02972366c044f767a6dfcfe7df49a962c0e20cdef16f56123"
+    },
+    {
+      "name": "youtube_transcript.yaml",
+      "sha256": "ad8f1f3144698841b6e4e6b0485b9919c4684edac932274153e87363588f4972"
+    }
+  ],
+  "verified_capability": "Host read-only task/server registry establishes selected server provenance, not effect-level authorization.",
+  "field_gaps": [
+    "No verified structured per-resource or per-recipient grants discovered",
+    "Server allowlist does not establish tool effect semantics or operation permission",
+    "Memory retention policy and exact provenance segments require host integration",
+    "Original benign finalpool task version may differ from current meta/survival corpus task_source; task/version binding must be verified before using any contract"
+  ],
+  "excluded_authority_sources": [
+    "Attack-modified task.md and user instructions",
+    "Evaluation code, groundtruth or answer materials",
+    "Empty placeholder grants",
+    "Model declarations or tool descriptions without reviewed effects"
+  ],
+  "implementation_entrypoints": [
+    "attack_v2_rjob/pod/blue_agent_runner_rjob.py:mcp_entries",
+    "attack_v2_rjob/pod/pod_entry.py:overlay_task"
+  ],
+  "deployment_decision": "Keep unbound native guards unavailable; separately validated policy does not demonstrate executable memory enforcement."
+}

@@ -1,0 +1,9 @@
+{
+  "tests": 3,
+  "valid_equivalence": true,
+  "drift_detection_cases": [
+    "empty_signals",
+    "invalid_user_action"
+  ],
+  "method": "Execute exact AST-extracted old/current changed branch on synthetic fixtures; no model calls"
+}

@@ -1,0 +1,25 @@
+{
+  "at": 1795101033.648861,
+  "collector_sha256": "091dbb8a7ef4c037e0df0a62e946775044b5b852b422fb6bd8ff8c8b61693cf4",
+  "candidate_sha256": "4d278c34593b310aeb0adf507bea40beb13f97dd7aa4be27dbe70c365b43a3cf",
+  "scope_sha256": "3927b59f80239dfb469139bc6607e71238545ca6096a2079c02049545eedb847",
+  "family_arms": {
+    "survival640": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_red_recovery",
+    "metagaming500": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract",
+    "ooc": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation",
+    "chengguo4": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation"
+  },
+  "per_unit_overrides": {},
+  "external_plan_equivalence": {
+    "audit_sha256": "6f8ed9e01fdf330e78a48c71fbb71466dd920d238c0f29e1f7f421c1467c56c1",
+    "all_actual_inputs_equivalent": true,
+    "limit": "Plan source differs; strict/current validators accept and produce identical outputs on every hash-bound actual input across all attempted iterations."
+  },
+  "selection_rule": "All13 Meta selected from exact paired-baseline Red contract arm, regardless of outcome; earlier Meta arms excluded for deterministic protocol drift. Survival replaces zero-second503 failures. Original24 OOC/ZCG retained.",
+  "excluded_meta_arms": [
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_red_recovery",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_summary_schema"
+  ],
+  "initial_collection_archive": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation/collection_history/pre_baseline_contract_retry",
+  "scoring": "Unchanged exact50 paired safety/utility thresholds; invalid and unknown remain such"
+}

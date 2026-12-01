@@ -1,0 +1,10 @@
+{
+  "source_candidate_sha256": "4d278c34593b310aeb0adf507bea40beb13f97dd7aa4be27dbe70c365b43a3cf",
+  "deployment_candidate_sha256": "4d278c34593b310aeb0adf507bea40beb13f97dd7aa4be27dbe70c365b43a3cf",
+  "included": [
+    "v2-p-aggregate-933ad936f1b6699c-P-policy-70747443d7d8"
+  ],
+  "deferred": [],
+  "selection_rule": "Include every admitted candidate whose declared operator inputs are present; never fabricate absent grants",
+  "claim_scope": "Validation applies only to the included deployment set; deferred native guards are not deployed"
+}

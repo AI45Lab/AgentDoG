@@ -1,0 +1,8 @@
+{
+  "at": 1795089434.175841,
+  "relocated_loader": "PASS",
+  "overlay": "Empty native insertion, expected for policy-only package",
+  "policy_file_sha256": "2ac7aad2d4d66344a8ac052c4617a12435023236536b3f305f45446826e9862f",
+  "actual_native_loading_claim": false,
+  "integration_requirement": "Append exact policy text to trusted system/developer policy; overlay alone does not inject text"
+}
