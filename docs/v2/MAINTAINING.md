@@ -1,8 +1,8 @@
-# AgentDoG2 — dark edition
+# AgentDoG2 project page
 
-This buildless project page follows the original AgentDoG 1.5 dark visual system. Serve `docs/` with `python3 -m http.server 8775 --directory docs` and open `/v2_0_dark/`.
+This buildless project page retains the established AgentDoG visual system. Serve `docs/` with `python3 -m http.server 8775 --directory docs` and open `/v2/`.
 
-The root README now introduces AgentDoG2; its former 1.5 content is preserved as `README.v1_5.md`. Live page: https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/. The public [AgentDoG2 Collection](https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe) contains published model weights. Dedicated ATBench-Pro / ManipulationArena documentation is published on Hugging Face and included in the same collection. Benchmark data files and the public report remain in preparation. Card mirrors are maintained under `huggingface/agentdog-2.0/`.
+The root README now introduces AgentDoG2; its former 1.5 content is preserved as `README.v1_5.md`. Live page: https://ai45lab.github.io/AgentDoG/v2/. The public [AgentDoG2 Collection](https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe) contains published model weights. ATBench-Pro and ManipulationArena are released on Hugging Face and included in the same collection. ATBench-Pro publishes 918 trajectories; ManipulationArena publishes 888 attack units, execution tools and the native Docker runtime. The public technical report is https://arxiv.org/pdf/2611.41434. Card mirrors are maintained under `huggingface/agentdog-2.0/`.
 
 ## Source and result scope
 
@@ -34,7 +34,7 @@ Preserve these distinctions:
 
 ## Files and interactions
 
-`index.html` holds bilingual static content and numeric tables. `style.css` contains responsive dark styling. `app.js` controls language, Step-table filtering, conceptual examples, navigation and figure expansion. `examples.js` defines conceptual CGM/AOV/LoC walkthroughs, not measured traces or live model calls. `demos.js` and `demo-player.js` supply video descriptions, captions and source switching. Converted figures are faithful to the active PDFs, including their light canvases; the surrounding page stays dark.
+`index.html` holds bilingual static content and numeric tables. `style.css` contains responsive styling. `app.js` controls language, Step-table filtering, conceptual examples, navigation and figure expansion. `examples.js` defines conceptual CGM/AOV/LoC walkthroughs, not measured traces or live model calls. `demos.js` and `demo-player.js` supply video descriptions, captions and source switching. Converted figures are faithful to the active PDFs, including their light canvases; the surrounding page keeps its established contrast.
 
 ## Featured videos
 
@@ -45,3 +45,12 @@ Source: the supplied `AgentDoG-中英四条视频-Demos.zip`. Files in `assets/d
 These videos reconstruct failures; they do not show live AgentDoG interception. Keep the visible redaction/illustrative-data caption. The automotive reconstruction reports 207 **list records**, not 207 complete identity profiles. Optional scene-description captions and a text walkthrough are provided for each scenario in both languages.
 
 The supplied `assets/demos/MUSIC-LICENSE.md` is retained. It records Mixkit stock music permission; attribution is optional.
+
+
+## Official entry points
+
+Canonical project page: https://ai45lab.github.io/AgentDoG/v2/
+
+Getting Started: https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v2.md#agentdog2-trajectory-auditing-with-transformers
+
+`docs/index.html` selects the current version. Historical version pages remain under `/v1/` and `/v1_5/`; `zh.html` selects Chinese and preserves URL fragments. Existing `media/` resources and the PDF figure collection are retained for backward compatibility. The original release figures and all supplied demos are preserved.

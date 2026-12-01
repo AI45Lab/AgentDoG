@@ -38,7 +38,7 @@ The new technical report has no verified public arXiv URL or final BibTeX entry.
 
 The visual reference is the official AgentDoG2 README at `Qin-Roy/AgentDoG`, commit `92d352297c2551be3769c8e445c5165eb4620d3b`. Every model and dataset card packages the exact `figures/v2/welcome.png` artwork as `figs/welcome.png` and displays it at 70% width before the resource navigation and title. Large architecture figures belong in the method section. Source-code links remain `AI45Lab/AgentDoG`, matching the official README.
 
-Keep real checkpoint Quickstarts and checkpoint-specific license metadata. The official AgentDoG2 Getting Started guide and public technical report are not yet available. Omit placeholder navigation entries and the empty official guide link until the resources are ready; older paper citations are not AgentDoG2 report citations. Model-wide evaluation scopes remain explicit, including 319 fully labeled unsafe trajectories for Jev's ATBench-Pro fine-grained evaluation.
+Keep real checkpoint Quickstarts and checkpoint-specific license metadata. The official AgentDoG2 Getting Started guide is available at `AI45Lab/AgentDoG/examples/getting_started_v2.md`. Use the canonical guide URL in every card. The official project page is `https://ai45lab.github.io/AgentDoG/v2/`; do not use personal-fork or theme-specific names in public links. Older paper citations are not AgentDoG2 report citations. Model-wide evaluation scopes remain explicit, including 319 fully labeled unsafe trajectories for Jev's ATBench-Pro fine-grained evaluation.
 
 
 ## Manuscript figures and completeness

@@ -49,16 +49,16 @@ tags:
 <p align="center">
   🐙 <a href="https://github.com/AI45Lab/AgentDoG"><b>GitHub</b></a> &nbsp; | &nbsp;
   🤗 <a href="https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe"><b>Models and Datasets</b></a> &nbsp; | &nbsp;
-  🌐 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/"><b>Project Page</b></a> &nbsp; | &nbsp;
-  🎬 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#demos"><b>Demos</b></a> &nbsp; | &nbsp;
-  🚀 <a href="#getting-started"><b>Getting Started</b></a>
+  🌐 <a href="https://ai45lab.github.io/AgentDoG/v2/"><b>Project Page</b></a> &nbsp; | &nbsp;
+  🎬 <a href="https://ai45lab.github.io/AgentDoG/v2/#demos"><b>Demos</b></a> &nbsp; | &nbsp;
+  🚀 <a href="https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v2.md#agentdog2-trajectory-auditing-with-transformers"><b>Getting Started</b></a>
 </p>
 
 # ManipulationArena: Evaluating Covert Goal Manipulation in Long-Horizon Agent Tasks
 
 > **Dataset ready — complete release available:** 888 frozen attack units, execution tools, documentation and the native Docker runtime image. The complete package is preserved under [`release/`](https://huggingface.co/datasets/AI45Research/ManipulationArena/tree/main/release).
 
-**Part of [AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/)**
+**Part of [AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://ai45lab.github.io/AgentDoG/v2/)**
 
 **ManipulationArena evaluates agents' susceptibility to covert goal manipulation through reusable attack plans that adapt to live, long-horizon execution.** The current manuscript reports **888 attack plans**, **seven strategy families**, **six attack channels**, and **30 native tasks** across five application suites.
 
@@ -251,9 +251,11 @@ V1/V2 denote reported harness–policy evolution rounds. V1 + Step reduces Manip
 
 These scores describe complete harness–policy configurations. The [SafeRSI-27B V1](https://huggingface.co/AI45Research/SafeRSI-27B-V1) and [V2](https://huggingface.co/AI45Research/SafeRSI-27B-V2) repositories publish the policy component; [AgentDoG-Step](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-4B) provides pre-execution guardrail assessment. A policy checkpoint alone does not reproduce the complete evaluated system.
 
-See the [SafeRSI section](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#evolution) for results across AgentLAB, AutoControl-Arena, and BFCL-v3. The manuscript's separate red-team diagnostic and blue-team tables use different reported aggregates for some general-agent baselines; this card does not combine them or infer cross-table improvements.
+See the [SafeRSI section](https://ai45lab.github.io/AgentDoG/v2/#evolution) for results across AgentLAB, AutoControl-Arena, and BFCL-v3. The manuscript's separate red-team diagnostic and blue-team tables use different reported aggregates for some general-agent baselines; this card does not combine them or infer cross-table improvements.
 
 ## Getting Started
+
+For AgentDoG2 model inference, see the [official Getting Started guide](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v2.md#agentdog2-trajectory-auditing-with-transformers). Dataset download and benchmark setup instructions follow below.
 
 The commands below follow the released [installation and runtime guide](https://huggingface.co/datasets/AI45Research/ManipulationArena/blob/main/release/docs/GETTING_STARTED.md). Use **Python 3.10 or newer**, a Bash shell, and Linux with **amd64 Docker containers**. Ubuntu 24.04 is the documented host setup. Keep Python environments, configuration and run outputs outside `release/` so its checksums remain valid.
 

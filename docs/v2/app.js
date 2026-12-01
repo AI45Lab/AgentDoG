@@ -1,10 +1,13 @@
 "use strict";
 (() => {
   let language = "en";
+  const requestedLanguage = new URLSearchParams(window.location.search).get("lang");
   try {
-    language =
-      localStorage.getItem("agentdog-dark-language") === "zh" ? "zh" : "en";
+    language = localStorage.getItem("agentdog2-language") === "zh" ? "zh" : "en";
   } catch (_) {}
+  if (requestedLanguage === "zh" || requestedLanguage === "en") {
+    language = requestedLanguage;
+  }
   const examples = window.AGENTDOG_EXAMPLES || [];
   let selectedCase = "goal";
   let selectedStage = 0;
@@ -123,8 +126,11 @@
     stopReplay();
     language = language === "en" ? "zh" : "en";
     try {
-      localStorage.setItem("agentdog-dark-language", language);
+      localStorage.setItem("agentdog2-language", language);
     } catch (_) {}
+    const currentUrl = new URL(window.location.href);
+    currentUrl.searchParams.set("lang", language);
+    window.history.replaceState(null, "", currentUrl);
     renderLanguage();
   });
   document.querySelectorAll("[data-case]").forEach((button) =>
@@ -300,4 +306,9 @@
   });
   renderLanguage();
   stopReplay();
+  const legacyDemo = window.location.hash.slice(1);
+  if (legacyDemo === "textile" || legacyDemo === "automotive") {
+    document.querySelector(`[data-demo="${legacyDemo}"]`)?.click();
+    document.getElementById("demos").scrollIntoView();
+  }
 })();

@@ -41,16 +41,16 @@ dataset_info:
 <p align="center">
   🐙 <a href="https://github.com/AI45Lab/AgentDoG"><b>GitHub</b></a> &nbsp; | &nbsp;
   🤗 <a href="https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe"><b>Models and Datasets</b></a> &nbsp; | &nbsp;
-  🌐 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/"><b>Project Page</b></a> &nbsp; | &nbsp;
-  🎬 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#demos"><b>Demos</b></a> &nbsp; | &nbsp;
-  🚀 <a href="#getting-started"><b>Getting Started</b></a>
+  🌐 <a href="https://ai45lab.github.io/AgentDoG/v2/"><b>Project Page</b></a> &nbsp; | &nbsp;
+  🎬 <a href="https://ai45lab.github.io/AgentDoG/v2/#demos"><b>Demos</b></a> &nbsp; | &nbsp;
+  🚀 <a href="https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v2.md#agentdog2-trajectory-auditing-with-transformers"><b>Getting Started</b></a>
 </p>
 
 # ATBench-Pro: A Long-Horizon Agent Trajectory Benchmark for Safety Evaluation and Diagnosis
 
 > **Dataset ready — 918 released trajectories.** Download the original JSON or browse the same records in the HF Dataset Viewer. The released file contains **599 safe** and **319 unsafe** trajectories.
 
-**Part of [AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/)**
+**Part of [AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://ai45lab.github.io/AgentDoG/v2/)**
 
 **ATBench-Pro evaluates whether models can identify and diagnose safety risks whose evidence is distributed across complete, long-horizon agent trajectories.** It covers delayed triggers, changing permissions, persistent memory, omitted obligations, and autonomous loss of control that isolated tool calls cannot explain.
 
@@ -180,6 +180,8 @@ For cross-benchmark results, cost/latency comparisons and the separate single-pa
 
 ## Getting Started
 
+For AgentDoG2 model inference, see the [official Getting Started guide](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v2.md#agentdog2-trajectory-auditing-with-transformers). Dataset download and benchmark setup instructions follow below.
+
 ### Load the original JSON
 
 The original file retains native nested lists for `tool_used` and `contents`:
@@ -241,7 +243,7 @@ ATBench-Pro is intended for **held-out, complete-trajectory safety evaluation an
 
 All seven fields and all 918 records are retained. Annotation strings, including `none` and `not_applicable`, are provided as stored in the release; the viewer conversion does not reinterpret labels or replace populated diagnostic fields. Use the binary `label` to select the unsafe subset for fine-grained evaluation.
 
-For the method and result overview, see the [benchmark section](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#benchmarks) and [AgentDoG source repository](https://github.com/AI45Lab/AgentDoG).
+For the method and result overview, see the [benchmark section](https://ai45lab.github.io/AgentDoG/v2/#benchmarks) and [AgentDoG source repository](https://github.com/AI45Lab/AgentDoG).
 
 ## Limitations and Intended Use
 

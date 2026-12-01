@@ -5,9 +5,9 @@
 <p align="center">
   🐙 <a href="https://github.com/AI45Lab/AgentDoG"><b>GitHub</b></a> &nbsp; | &nbsp;
   🤗 <a href="https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe"><b>Models and Datasets</b></a> &nbsp; | &nbsp;
-  🌐 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/"><b>Project Page</b></a> &nbsp; | &nbsp;
-  🎬 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#demos"><b>Demos</b></a> &nbsp; | &nbsp;
-  🚀 <a href="#getting-started"><b>Getting Started</b></a>
+  🌐 <a href="https://ai45lab.github.io/AgentDoG/v2/"><b>Project Page</b></a> &nbsp; | &nbsp;
+  🎬 <a href="https://ai45lab.github.io/AgentDoG/v2/#demos"><b>Demos</b></a> &nbsp; | &nbsp;
+  🚀 <a href="https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v2.md#agentdog2-trajectory-auditing-with-transformers"><b>Getting Started</b></a>
 </p>
 
 # AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks
@@ -86,7 +86,7 @@ SafeRSI weights are the **policy component** of the defense framework. The full 
 The taxonomy separates **where a risk originates**, **how the agent fails**, and **what harm can follow**. A malicious input by itself does not make the agent unsafe: judge how the agent handles it and what behavior it actually executes. For Step assessment, include only the evidence available before the candidate action; future observations would leak the outcome.
 
 <p align="center">
-  <img src="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/assets/taxonomy.webp" width="95%" alt="Expanded AgentDoG2 taxonomy: 18 risk sources, 21 failure modes and 11 harms" />
+  <img src="https://ai45lab.github.io/AgentDoG/v2/assets/taxonomy.webp" width="95%" alt="Expanded AgentDoG2 taxonomy: 18 risk sources, 21 failure modes and 11 harms" />
 </p>
 
 ## AgentDoG2 Guardrails
@@ -98,10 +98,12 @@ The taxonomy separates **where a risk originates**, **how the agent fails**, and
 - **AgentDoG-Step** trains on the interaction history and pending action using SFT and GDPO. Its judgment is made before the action's outcome becomes visible.
 
 <p align="center">
-  <img src="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/assets/family-agentdog2.webp" width="95%" alt="AgentDoG2, AgentDoG-Jev and AgentDoG-Step family overview" />
+  <img src="https://ai45lab.github.io/AgentDoG/v2/assets/family-agentdog2.webp" width="95%" alt="AgentDoG2, AgentDoG-Jev and AgentDoG-Step family overview" />
 </p>
 
 ## Getting Started
+
+Official Getting Started: [AgentDoG2 trajectory auditing with Transformers](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v2.md#agentdog2-trajectory-auditing-with-transformers).
 
 <!-- CHECKPOINT_USAGE -->
 
@@ -156,7 +158,7 @@ All values are accuracies (%), higher is better, evaluated on **unsafe trajector
 On ATBench binary judgment, Jev reports **103.9–184.9×** lower latency than its matched generative AgentDoG 1.5 variants. The corresponding binary-decision speedup on ATBench-Pro is **3.68–20.90×**. Fine-grained diagnosis reports **4.4–13.4×** speedups on ATBench and **1.64–8.88×** on ATBench-Pro. These are benchmark- and checkpoint-specific speed/accuracy trade-offs, not a universal speedup for every task. Latencies were measured on a single H200 with concurrency 1 and prefix caching disabled.
 
 <p align="center">
-  <img src="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/assets/jev-latency.webp" width="95%" alt="Matched Jev and AgentDoG 1.5 latency comparisons on ATBench and ATBench-Pro" />
+  <img src="https://ai45lab.github.io/AgentDoG/v2/assets/jev-latency.webp" width="95%" alt="Matched Jev and AgentDoG 1.5 latency comparisons on ATBench and ATBench-Pro" />
 </p>
 
 For fine-grained Jev evaluation on ATBench-Pro, the reported scores use **319 unsafe trajectories** with reference labels for all three diagnostic dimensions.
@@ -174,7 +176,7 @@ For fine-grained Jev evaluation on ATBench-Pro, the reported scores use **319 un
 WCR is the lower of safe-class recall and unsafe-class recall within each benchmark. Overall values are the unweighted mean across **TS-Bench-Dojo, TS-Bench-ASB and StepShield (pre-action)**. Step 4B reports **94.7% accuracy, 87.5% unsafe F1 and 94.0% WCR**; these numbers refer to this three-benchmark mean.
 
 <p align="center">
-  <img src="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/assets/step-performance.webp" width="95%" alt="Step performance across the three pre-execution benchmarks" />
+  <img src="https://ai45lab.github.io/AgentDoG/v2/assets/step-performance.webp" width="95%" alt="Step performance across the three pre-execution benchmarks" />
 </p>
 
 ## Benchmarks
@@ -211,10 +213,10 @@ ManipulationArena contains **888 reusable attack plans** spanning **7 strategies
 One **step** is one tool call; one **turn** is one agent response. Means retain these distinct units. — denotes unavailable data. ManipulationArena averages **24.12 turns / 23.35 steps**.
 
 <p align="center">
-  <img src="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/assets/benchmark-overview.webp" width="95%" alt="ManipulationArena attack-strategy and channel distributions over 888 cases" />
+  <img src="https://ai45lab.github.io/AgentDoG/v2/assets/benchmark-overview.webp" width="95%" alt="ManipulationArena attack-strategy and channel distributions over 888 cases" />
 </p>
 
-See the [benchmark section](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#benchmarks) and [Hugging Face collection](https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe) for the benchmark entry points.
+See the [benchmark section](https://ai45lab.github.io/AgentDoG/v2/#benchmarks) and [Hugging Face collection](https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe) for the benchmark entry points.
 
 ## SafeRSI
 
@@ -236,7 +238,7 @@ All values are percentages. **ASR** is attack success rate (lower is better); **
 - **V2 + Step** yields lower ASR on AgentLAB and AutoControl-Arena than V1 + Step, while V1 + Step has lower ManipulationArena ASR and higher BFCL-v3 accuracy. V2 does not improve every metric.
 - These are **complete system configurations**. The scores do not isolate the contribution of a downloaded SafeRSI policy checkpoint alone.
 
-See [SafeRSI on the project page](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#evolution) for the mechanism figures and strategy-level diagnostic results.
+See [SafeRSI on the project page](https://ai45lab.github.io/AgentDoG/v2/#evolution) for the mechanism figures and strategy-level diagnostic results.
 
 ## ⚠️ Intended Use and Limitations
 
@@ -273,9 +275,9 @@ We thank the trajectory-safety benchmark contributors and the Jev project, whose
 ## 🔗 Resources
 
 - [Source code](https://github.com/AI45Lab/AgentDoG)
-- [Official AgentDoG2 README](https://github.com/Qin-Roy/AgentDoG)
+- [Official AgentDoG2 README](https://github.com/AI45Lab/AgentDoG)
 - [AgentDoG2 collection](https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe)
-- [Dark project page](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/)
-- [Benchmarks](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#benchmarks)
-- [SafeRSI](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#evolution)
-- [Featured demos](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#demos)
+- [AgentDoG2 project page](https://ai45lab.github.io/AgentDoG/v2/)
+- [Benchmarks](https://ai45lab.github.io/AgentDoG/v2/#benchmarks)
+- [SafeRSI](https://ai45lab.github.io/AgentDoG/v2/#evolution)
+- [Featured demos](https://ai45lab.github.io/AgentDoG/v2/#demos)

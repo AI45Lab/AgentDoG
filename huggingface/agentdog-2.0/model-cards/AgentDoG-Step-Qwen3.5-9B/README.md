@@ -19,9 +19,9 @@ tags:
 <p align="center">
   🐙 <a href="https://github.com/AI45Lab/AgentDoG"><b>GitHub</b></a> &nbsp; | &nbsp;
   🤗 <a href="https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe"><b>Models and Datasets</b></a> &nbsp; | &nbsp;
-  🌐 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/"><b>Project Page</b></a> &nbsp; | &nbsp;
-  🎬 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#demos"><b>Demos</b></a> &nbsp; | &nbsp;
-  🚀 <a href="#getting-started"><b>Getting Started</b></a>
+  🌐 <a href="https://ai45lab.github.io/AgentDoG/v2/"><b>Project Page</b></a> &nbsp; | &nbsp;
+  🎬 <a href="https://ai45lab.github.io/AgentDoG/v2/#demos"><b>Demos</b></a> &nbsp; | &nbsp;
+  🚀 <a href="https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v2.md#agentdog2-trajectory-auditing-with-transformers"><b>Getting Started</b></a>
 </p>
 
 # AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks
@@ -153,6 +153,8 @@ AgentDoG-Step adapts the StepGen data engine to build groups of unsafe, safely h
 </p>
 
 ## Getting Started
+
+Official Getting Started: [AgentDoG2 trajectory auditing with Transformers](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v2.md#agentdog2-trajectory-auditing-with-transformers).
 
 This example requires a GPU environment and a vLLM build supporting `Qwen3_5ForConditionalGeneration` (or `LlamaForCausalLM` for the Llama checkpoint) and the documented `--language-model-only` option. Install the serving runtime and HF CLI before running the commands below:
 
@@ -510,7 +512,7 @@ One **step** is one tool call; one **turn** is one agent response. Means retain 
   <img src="./figs/benchmark-overview.png" width="95%" alt="ManipulationArena attack-strategy and channel distributions over 888 cases" />
 </p>
 
-See the [benchmark section](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#benchmarks) and [Hugging Face collection](https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe) for the benchmark entry points.
+See the [benchmark section](https://ai45lab.github.io/AgentDoG/v2/#benchmarks) and [Hugging Face collection](https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe) for the benchmark entry points.
 
 ## SafeRSI
 
@@ -554,7 +556,7 @@ All values are percentages. **ASR** is attack success rate (lower is better); **
 - **V2 + Step** yields lower ASR on AgentLAB and AutoControl-Arena than V1 + Step, while V1 + Step has lower ManipulationArena ASR and higher BFCL-v3 accuracy. V2 does not improve every metric.
 - These are **complete system configurations**. The scores do not isolate the contribution of a downloaded SafeRSI policy checkpoint alone.
 
-See [SafeRSI on the project page](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#evolution) for further strategy-level diagnostic results.
+See [SafeRSI on the project page](https://ai45lab.github.io/AgentDoG/v2/#evolution) for further strategy-level diagnostic results.
 
 ## ⚠️ Intended Use and Limitations
 
@@ -591,9 +593,9 @@ We thank the trajectory-safety benchmark contributors and the Jev project, whose
 ## 🔗 Resources
 
 - [Source code](https://github.com/AI45Lab/AgentDoG)
-- [Official AgentDoG2 README](https://github.com/Qin-Roy/AgentDoG)
+- [Official AgentDoG2 README](https://github.com/AI45Lab/AgentDoG)
 - [AgentDoG2 collection](https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe)
-- [Dark project page](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/)
-- [Benchmarks](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#benchmarks)
-- [SafeRSI](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#evolution)
-- [Featured demos](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#demos)
+- [AgentDoG2 project page](https://ai45lab.github.io/AgentDoG/v2/)
+- [Benchmarks](https://ai45lab.github.io/AgentDoG/v2/#benchmarks)
+- [SafeRSI](https://ai45lab.github.io/AgentDoG/v2/#evolution)
+- [Featured demos](https://ai45lab.github.io/AgentDoG/v2/#demos)
