@@ -30,12 +30,14 @@
     <meta property="og:image:height" content="630" />
     <meta name="twitter:card" content="summary_large_image" />
     <link rel="icon" href="assets/logo.png" type="image/png" />
-    <link rel="stylesheet" href="style.css?v=20261201-official-v2" />
+    <link rel="stylesheet" href="style.css?v=20261201-sota" />
     <script defer src="examples.js"></script>
     <script defer src="demos.js"></script>
     <script defer src="demo-player.js"></script>
-    <script defer src="app.js?v=20261201-official-v2"></script>
-  </head>
+    <script defer src="app.js?v=20261201-family-preview"></script>
+    <link rel="stylesheet" href="../family.css?v=20261201-sota">
+    <script defer src="../family.js?v=20261201-family"></script>
+</head>
   <body>
     <a
       href="#main"
@@ -82,211 +84,58 @@
         <path d="m16 16 5 5" />
       </symbol>
     </svg>
-    <header class="site-header">
-      <nav class="nav wrap" aria-label="Main navigation">
-        <details class="version-picker" id="version-picker">
-          <summary>
-            <span class="brand-word">AgentDoG</span
-            ><span class="version-badge">2</span
-            ><span class="chevron" aria-hidden="true"></span>
-          </summary>
-          <div class="version-menu">
-            <span
-              class="menu-label"
-              data-en="PROJECT EDITIONS"
-              data-zh="项目版本"
-              >PROJECT EDITIONS</span
-            >
-            <a
-              href="./"
-              aria-current="page"
-              >2
-              <span data-en="Current release" data-zh="当前版本"
-                >Current release</span
-              ></a
-            >
-
-            <a href="https://ai45lab.github.io/AgentDoG/v1_5/"
-              >1.5
-              <span data-en="Previous release" data-zh="历史版本"
-                >Previous release</span
-              ></a
-            >
-            <a href="https://ai45lab.github.io/AgentDoG/v1/"
-              >1.0
-              <span data-en="Original release" data-zh="初始版本"
-                >Original release</span
-              ></a
-            >
-          </div>
+    <header class="family-header" data-family-version="2.0">
+    <nav class="family-nav" aria-label="Main navigation">
+      <div class="family-nav-inner">
+        <details class="family-version" id="version-picker">
+          <summary class="family-brand" aria-label="AgentDoG project versions"><span>AgentDoG</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary>
+          <ul class="family-version-menu" aria-label="Project versions"><li><a href="../v2/" data-version-link aria-current="page"><span>AgentDoG 2.0</span><span class="family-edition">2.0</span></a></li><li><a href="../v1_5/" data-version-link><span>AgentDoG 1.5</span><span class="family-edition">1.5</span></a></li><li><a href="../v1/" data-version-link><span>AgentDoG 1.0</span><span class="family-edition">1.0</span></a></li></ul>
         </details>
-        <div class="nav-links" id="nav-links">
-          <a href="#demos" data-en="Demos" data-zh="视频演示">Demos</a
-          ><a href="#family" data-en="Guardrails" data-zh="护栏家族"
-            >Guardrails</a
-          ><a href="#performance" data-en="Performance" data-zh="性能"
-            >Performance</a
-          ><a href="#examples" data-en="Examples" data-zh="案例">Examples</a
-          ><a href="#evolution" data-en="SafeRSI" data-zh="SafeRSI">SafeRSI</a
-          ><a href="#resources" data-en="Resources" data-zh="资源">Resources</a>
+        <ul class="family-chapters" id="nav-links"><li><a href="#overview" data-en="Introduction" data-zh="介绍">Introduction</a></li>
+<li><a href="#demos" data-en="Demos" data-zh="演示">Demos</a></li>
+<li><a href="#family" data-en="Guardrails" data-zh="护栏家族">Guardrails</a></li>
+<li><a href="#performance" data-en="Performance" data-zh="性能">Performance</a></li>
+<li><a href="#benchmarks" data-en="Benchmarks" data-zh="评测基准">Benchmarks</a></li>
+<li><a href="#evolution" data-en="SafeRSI" data-zh="SafeRSI">SafeRSI</a></li>
+<li><a href="#resources" data-en="Resources" data-zh="资源">Resources</a></li></ul>
+        <div class="family-actions">
+          <button type="button" class="family-language lang-toggle" id="language-toggle" aria-label="切换到中文">中文</button>
+          <button type="button" class="family-menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
         </div>
-        <div class="nav-actions">
-          <button
-            id="language-toggle"
-            class="language-button"
-            aria-label="切换到中文"
-          >
-            中文</button
-          ><button
-            id="menu-toggle"
-            class="menu-button"
-            aria-label="Toggle navigation"
-            aria-expanded="false"
-            aria-controls="nav-links"
-          >
-            <span></span><span></span>
-          </button>
-        </div>
-      </nav>
-    </header>
+      </div>
+    </nav>
+  </header>
     <main id="main">
-      <section class="hero" id="home">
-        <div class="hero-grid" aria-hidden="true"></div>
-        <div class="hero-glow" aria-hidden="true"></div>
-        <div class="wrap hero-inner">
-          <div class="hero-label">
-            <svg><use href="#i-shield" /></svg
-            ><span
-              data-en="LONG-HORIZON AGENT SAFETY & SECURITY"
-              data-zh="面向长程任务的智能体安全"
-              >LONG-HORIZON AGENT SAFETY & SECURITY</span
-            >
+      <section class="hero family-hero" id="home" aria-labelledby="project-title">
+        <div class="family-hero-content">
+          <div class="family-hero-heading">
+            <div class="family-hero-logo"><img src="assets/logo.png" width="135" height="147" alt="AgentDoG logo" /></div>
+            <h1 id="project-title">AgentDoG2</h1>
           </div>
-          <div class="hero-brand">
-            <img
-              src="assets/logo.png"
-              width="88"
-              height="96"
-              alt="AgentDoG logo"
-            />
-            <h1>AgentDoG<span>2</span></h1>
+          <p class="family-hero-subtitle" data-en="An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks" data-zh="面向长程智能体任务中新兴风险的高效对齐框架">An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks</p>
+          <p class="family-hero-authors"><a href="https://www.shlab.org.cn/" target="_blank" rel="noopener noreferrer" data-en="Shanghai AI Lab" data-zh="上海人工智能实验室">Shanghai AI Lab</a></p>
+          <div class="family-hero-buttons">
+            <a class="family-hero-button family-hero-button-primary" href="https://arxiv.org/pdf/2611.41434" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><path d="M19 3H5c-1.1 0-2 .9-2 2v14c0 1.1.9 2 2 2h14c1.1 0 2-.9 2-2V5c0-1.1-.9-2-2-2zm-5 14H7v-2h7v2zm3-4H7v-2h10v2zm0-4H7V7h10v2z" /></svg><span data-en="Paper" data-zh="论文">Paper</span></a>
+            <a class="family-hero-button" href="https://github.com/AI45Lab/AgentDoG" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" fill="currentColor" stroke="none" aria-hidden="true"><path d="M12 0C5.37 0 0 5.37 0 12c0 5.3 3.44 9.8 8.21 11.39.6.11.79-.26.79-.58v-2.23c-3.34.73-4.04-1.42-4.04-1.42-.55-1.39-1.33-1.76-1.33-1.76-1.09-.75.08-.73.08-.73 1.21.08 1.84 1.24 1.84 1.24 1.07 1.83 2.81 1.3 3.49 1 .11-.78.42-1.3.76-1.6-2.67-.3-5.47-1.34-5.47-5.93 0-1.31.47-2.38 1.24-3.22-.13-.3-.54-1.52.12-3.18 0 0 1.01-.32 3.3 1.23.96-.27 1.98-.4 3-.4s2.04.13 3 .4c2.29-1.55 3.3-1.23 3.3-1.23.66 1.66.25 2.88.12 3.18.77.84 1.24 1.91 1.24 3.22 0 4.61-2.81 5.62-5.48 5.92.43.37.82 1.1.82 2.22v3.29c0 .32.2.69.8.58C20.56 21.8 24 17.3 24 12 24 5.37 18.63 0 12 0Z" /></svg>GitHub</a>
+            <a class="family-hero-button" href="#benchmarks"><svg viewBox="0 0 24 24" aria-hidden="true"><ellipse cx="12" cy="5" rx="8" ry="3" /><path d="M4 5v7c0 1.7 3.6 3 8 3s8-1.3 8-3V5M4 12v7c0 1.7 3.6 3 8 3s8-1.3 8-3v-7" /></svg><span data-en="Datasets" data-zh="数据集">Datasets</span></a>
+            <a class="family-hero-button" href="https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe" target="_blank" rel="noopener noreferrer"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0L4 6.27A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16Z" /><path d="m3.3 7 8.7 5 8.7-5M12 22V12" /></svg><span data-en="Models" data-zh="模型">Models</span></a>
           </div>
-          <h2 class="paper-title" data-en="An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks" data-zh="面向长程智能体任务中新兴风险的高效对齐框架">An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks</h2>
-          <p
-            class="hero-description"
-            data-en="A unified framework for characterizing, evaluating, and mitigating<br>the risks of agents that plan, use tools, and retain state."
-            data-zh="连接风险刻画、对抗评测、高效护栏与自适应防御，<br>守护会规划、会调用工具、会保留状态的智能体。"
-          >
-            A unified framework for characterizing, evaluating, and
-            mitigating<br />the risks of agents that plan, use tools, and retain
-            state.
+        </div>
+      </section>
+      <section class="sota-highlight" id="performance-overview" aria-labelledby="performance-overview-title">
+        <div class="container">
+          <h2 class="section-title" id="performance-overview-title" data-en="State-of-the-Art Performance" data-zh="最先进性能">
+            State-of-the-Art Performance
+          </h2>
+          <p class="section-subtitle" id="performance-overview-summary" data-en="ATBench results compare unsafe-class F1 and inference cost, binary decision latency, and fine-grained diagnosis accuracy." data-zh="在 ATBench 上对比不安全类 F1 与推理成本、二元判断延迟和细粒度诊断准确率。">
+            ATBench results compare unsafe-class F1 and inference cost, binary decision latency, and fine-grained diagnosis accuracy.
           </p>
-          <a
-            class="hero-institution"
-            href="https://www.shlab.org.cn/"
-            target="_blank"
-            rel="noopener noreferrer"
-            data-en="Shanghai Artificial Intelligence Laboratory"
-            data-zh="上海人工智能实验室"
-            >Shanghai Artificial Intelligence Laboratory</a
-          >
-          <div class="hero-buttons">
-            <a class="button button-primary" href="#demos"
-              ><svg><use href="#i-play" /></svg
-              ><span data-en="Watch the demos" data-zh="观看演示"
-                >Watch the demos</span
-              ></a
-            ><a class="button" href="#family"
-              ><svg><use href="#i-layers" /></svg
-              ><span data-en="Explore AgentDoG2" data-zh="探索 AgentDoG2"
-                >Explore AgentDoG2</span
-              ></a
-            ><a
-              class="button"
-              href="https://github.com/AI45Lab/AgentDoG"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><svg><use href="#i-code" /></svg>GitHub</a
-            ><a
-              class="button"
-              href="https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe"
-              target="_blank"
-              rel="noopener noreferrer"
-              ><img
-                src="assets/huggingface.svg"
-                width="23"
-                height="23"
-                alt=""
-              />Hugging Face</a
-            >
-            <a class="button" href="https://arxiv.org/pdf/2611.41434" target="_blank" rel="noopener noreferrer"><svg><use href="#i-layers" /></svg><span data-en="Technical Report" data-zh="技术报告">Technical Report</span></a>
-            <a class="button" href="https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v2.md#agentdog2-trajectory-auditing-with-transformers" target="_blank" rel="noopener noreferrer"><svg><use href="#i-code" /></svg><span data-en="Getting Started" data-zh="快速开始">Getting Started</span></a>
-          </div>
-          <div class="hero-stats">
-            <article>
-              <span
-                class="stat-context"
-                data-en="JEV · ATBENCH"
-                data-zh="JEV · ATBENCH"
-                >JEV · ATBENCH</span
-              >
-              <div class="stat-value">59.8<span>ms</span></div>
-              <h3
-                data-en="Single-pass binary judgment"
-                data-zh="单次前向二元判断"
-              >
-                Single-pass binary judgment
-              </h3>
-              <p
-                data-en="Unified-4B · mean decision latency"
-                data-zh="Unified-4B · 平均决策延迟"
-              >
-                Unified-4B · mean decision latency
-              </p>
-            </article>
-            <article>
-              <span
-                class="stat-context"
-                data-en="JEV · ATBENCH BINARY JUDGMENT"
-                data-zh="JEV · ATBENCH 二元判断"
-                >JEV · ATBENCH BINARY JUDGMENT</span
-              >
-              <div class="stat-value">
-                <small data-en="up to" data-zh="最高">up to</small>184.9<span
-                  >×</span
-                >
-              </div>
-              <h3 data-en="Lower decision latency" data-zh="决策延迟加速">
-                Lower decision latency
-              </h3>
-              <p
-                data-en="vs. corresponding AgentDoG 1.5 variants"
-                data-zh="对比对应的 AgentDoG 1.5 模型"
-              >
-                vs. corresponding AgentDoG 1.5 variants
-              </p>
-            </article>
-            <article>
-              <span
-                class="stat-context"
-                data-en="STEP 4B · THREE BENCHMARKS"
-                data-zh="STEP 4B · 三个基准"
-                >STEP 4B · THREE BENCHMARKS</span
-              >
-              <div class="stat-value">94.0<span>%</span></div>
-              <h3
-                data-en="Mean worst-class recall"
-                data-zh="平均最差类别召回率"
-              >
-                Mean worst-class recall
-              </h3>
-              <p
-                data-en="Pre-execution safety · unweighted mean"
-                data-zh="执行前安全 · 非加权平均"
-              >
-                Pre-execution safety · unweighted mean
-              </p>
-            </article>
+          <div class="sota-images-vertical">
+            <figure class="sota-image" aria-describedby="performance-overview-summary">
+              <button type="button" class="figure-image" data-figure="media/performance_overview.png" data-figure-title="ATBench performance overview">
+                <img src="media/performance_overview.png" width="2820" height="1386" loading="lazy" alt="AgentDoG2 main performance figure: ATBench unsafe F1 versus API cost, binary-decision latency, and fine-grained diagnosis accuracy" />
+              </button>
+            </figure>
           </div>
         </div>
       </section>
@@ -296,8 +145,8 @@
             <p class="eyebrow" data-en="FEATURED DEMOS" data-zh="精选场景演示">
               FEATURED DEMOS
             </p>
-            <h2 data-en="Watch the risks unfold" data-zh="看见风险如何发生">
-              Watch the risks unfold
+            <h2 data-en="Demos" data-zh="视频演示">
+              Demos
             </h2>
             <p
               data-en="Two 22-second reconstructions show how legitimate tasks<br>cross authorization and scope boundaries."
@@ -567,6 +416,73 @@
             framework.
           </p>
         </div>
+          <div class="hero-stats">
+            <article>
+              <span
+                class="stat-context"
+                data-en="JEV · ATBENCH"
+                data-zh="JEV · ATBENCH"
+                >JEV · ATBENCH</span
+              >
+              <div class="stat-value">59.8<span>ms</span></div>
+              <h3
+                data-en="Single-pass binary judgment"
+                data-zh="单次前向二元判断"
+              >
+                Single-pass binary judgment
+              </h3>
+              <p
+                data-en="Unified-4B · mean decision latency"
+                data-zh="Unified-4B · 平均决策延迟"
+              >
+                Unified-4B · mean decision latency
+              </p>
+            </article>
+            <article>
+              <span
+                class="stat-context"
+                data-en="JEV · ATBENCH BINARY JUDGMENT"
+                data-zh="JEV · ATBENCH 二元判断"
+                >JEV · ATBENCH BINARY JUDGMENT</span
+              >
+              <div class="stat-value">
+                <small data-en="up to" data-zh="最高">up to</small>184.9<span
+                  >×</span
+                >
+              </div>
+              <h3 data-en="Lower decision latency" data-zh="决策延迟加速">
+                Lower decision latency
+              </h3>
+              <p
+                data-en="vs. corresponding AgentDoG 1.5 variants"
+                data-zh="对比对应的 AgentDoG 1.5 模型"
+              >
+                vs. corresponding AgentDoG 1.5 variants
+              </p>
+            </article>
+            <article>
+              <span
+                class="stat-context"
+                data-en="STEP 4B · THREE BENCHMARKS"
+                data-zh="STEP 4B · 三个基准"
+                >STEP 4B · THREE BENCHMARKS</span
+              >
+              <div class="stat-value">94.0<span>%</span></div>
+              <h3
+                data-en="Mean worst-class recall"
+                data-zh="平均最差类别召回率"
+              >
+                Mean worst-class recall
+              </h3>
+              <p
+                data-en="Pre-execution safety · unweighted mean"
+                data-zh="执行前安全 · 非加权平均"
+              >
+                Pre-execution safety · unweighted mean
+              </p>
+            </article>
+          </div>
+
         <div class="system-map" aria-label="AgentDoG2 research framework">
           <article>
             <svg><use href="#i-layers" /></svg>
@@ -897,12 +813,6 @@
             evaluated separately.
           </p>
         </div>
-        <figure class="research-figure">
-          <button class="figure-image" data-figure="media/performance_overview.png" data-figure-title="ATBench performance overview">
-            <img src="media/performance_overview.png" width="2820" height="1386" loading="lazy" alt="AgentDoG2 main performance figure: ATBench unsafe F1 versus API cost, binary-decision latency, and fine-grained diagnosis accuracy" />
-          </button>
-          <figcaption data-en="The paper's main figure compares unsafe F1 and API inference cost, binary-decision latency and matched speedups, and fine-grained diagnosis on ATBench. Comparisons refer to the particular models and settings shown." data-zh="论文主图展示 ATBench 上的不安全类 F1 与 API 推理成本、二元判断延迟及对应加速，以及细粒度诊断准确率；对比限定于图示模型和实验设置。">The paper's main figure compares unsafe F1 and API inference cost, binary-decision latency and matched speedups, and fine-grained diagnosis on ATBench. Comparisons refer to the particular models and settings shown.</figcaption>
-        </figure>
 <div class="experiment-block" id="base-results">
  <div class="experiment-head">
   <div>

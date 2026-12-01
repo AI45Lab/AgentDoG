@@ -5,45 +5,46 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>AgentDoG 1.5 - Lightweight and Scalable Alignment Framework for AI Agent Safety and Security</title>
   <meta name="description" content="AgentDoG 1.5 is a cost-effective and extensible diagnostic guardrail for trajectory-level agent safety assessment.">
-  <link rel="stylesheet" href="../style.css?v=20260526-v15-intro">
+  <link rel="stylesheet" href="../style.css?v=20261201-sota">
   <link rel="icon" type="image/png" href="../figures/logo.png">
+  <link rel="stylesheet" href="../family.css?v=20261201-sota">
+  <script defer src="../family.js?v=20261201-family"></script>
 </head>
 <body>
   <!-- Navigation -->
-  <nav class="nav">
-    <div class="nav-content">
-      <div class="nav-dropdown version-dropdown">
-        <button type="button" class="nav-logo version-toggle">AgentDoG</button>
-        <ul class="dropdown-menu version-menu">
-          <li><a href="../v1/" data-version-link>AgentDoG 1.0</a></li>
-          <li><a href="../v1_5/" data-version-link>AgentDoG 1.5</a></li>
-          <li><a href="../v2/" data-version-link>AgentDoG2</a></li>
-        </ul>
-      </div>
-      <ul class="nav-links">
-        <li><a href="#introduction" data-en="Introduction" data-zh="介绍">Introduction</a></li>
+  <header class="family-header" data-family-version="1.5">
+    <nav class="family-nav" aria-label="Main navigation">
+      <div class="family-nav-inner">
+        <details class="family-version" id="version-picker">
+          <summary class="family-brand" aria-label="AgentDoG project versions"><span>AgentDoG</span><svg viewBox="0 0 12 12" aria-hidden="true"><path d="m3 4.5 3 3 3-3"/></svg></summary>
+          <ul class="family-version-menu" aria-label="Project versions"><li><a href="../v2/" data-version-link><span>AgentDoG 2.0</span><span class="family-edition">2.0</span></a></li><li><a href="../v1_5/" data-version-link aria-current="page"><span>AgentDoG 1.5</span><span class="family-edition">1.5</span></a></li><li><a href="../v1/" data-version-link><span>AgentDoG 1.0</span><span class="family-edition">1.0</span></a></li></ul>
+        </details>
+        <ul class="family-chapters" id="nav-links"><li><a href="#introduction" data-en="Introduction" data-zh="介绍">Introduction</a></li>
         <li><a href="#taxonomy" data-en="Taxonomy" data-zh="分类体系">Taxonomy</a></li>
-        <li class="nav-dropdown">
+        <li class="family-chapter-dropdown">
           <a href="#data-synthesis" data-en="AgentDoG1.5" data-zh="AgentDoG1.5">AgentDoG1.5</a>
-          <ul class="dropdown-menu">
+          <ul class="family-submenu">
             <li><a href="#data-synthesis" data-en="Data Synthesis" data-zh="数据合成">Data Synthesis</a></li>
             <li><a href="#performance" data-en="Performance" data-zh="性能">Performance</a></li>
           </ul>
         </li>
-        <li class="nav-dropdown">
+        <li class="family-chapter-dropdown">
           <a href="#app1" data-en="Application" data-zh="应用">Application</a>
-          <ul class="dropdown-menu">
+          <ul class="family-submenu">
             <li><a href="#app1" data-en="Agentic Safety Training" data-zh="智能体安全训练">Agentic Safety Training</a></li>
             <li><a href="#app2" data-en="Online Agentic Guardrail" data-zh="在线智能体安全护栏">Online Agentic Guardrail</a></li>
           </ul>
         </li>
         <li><a href="#dataset" data-en="Dataset" data-zh="数据集">Dataset</a></li>
         <li><a href="#models" data-en="Models" data-zh="模型">Models</a></li>
-        <li><a href="#citation" data-en="Citation" data-zh="引用">Citation</a></li>
-      </ul>
-      <button class="lang-toggle" onclick="toggleLanguage()">中文</button>
-    </div>
-  </nav>
+        <li><a href="#citation" data-en="Citation" data-zh="引用">Citation</a></li></ul>
+        <div class="family-actions">
+          <button type="button" class="family-language lang-toggle" id="language-toggle" aria-label="切换到中文" onclick="toggleLanguage()">中文</button>
+          <button type="button" class="family-menu-toggle" id="menu-toggle" aria-label="Toggle navigation" aria-expanded="false" aria-controls="nav-links"><span></span><span></span><span></span></button>
+        </div>
+      </div>
+    </nav>
+  </header>
 
   <!-- Hero Section -->
   <section class="hero">

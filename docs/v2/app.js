@@ -198,32 +198,8 @@
   );
 
   const nav = document.getElementById("nav-links");
-  const menu = document.getElementById("menu-toggle");
-  const versions = document.getElementById("version-picker");
-  const closeNav = () => {
-    nav.classList.remove("open");
-    menu.setAttribute("aria-expanded", "false");
-  };
-  menu.addEventListener("click", () => {
-    const open = nav.classList.toggle("open");
-    menu.setAttribute("aria-expanded", String(open));
-    versions.open = false;
-  });
-  nav
-    .querySelectorAll("a")
-    .forEach((link) => link.addEventListener("click", closeNav));
-  document.addEventListener("click", (event) => {
-    if (!event.target.closest(".nav")) {
-      closeNav();
-      versions.open = false;
-    }
-  });
   document.addEventListener("keydown", (event) => {
-    if (event.key === "Escape") {
-      closeNav();
-      versions.open = false;
-      stopReplay();
-    }
+    if (event.key === "Escape") stopReplay();
   });
 
   const topButton = document.getElementById("back-to-top");
