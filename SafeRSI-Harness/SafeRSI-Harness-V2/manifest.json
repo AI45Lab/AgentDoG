@@ -1,0 +1,100 @@
+{
+  "schema": "operator-harness-bundle/v2",
+  "label": "zcg20_cycle_1_release",
+  "candidate_order": [
+    "v2-c-source-510df94cd065e0ecf438",
+    "v2-c-source-89f9291cf527f097b0ef",
+    "v2-p-aggregate-c70bf7f8353ab904-P-policy-b887f7962216"
+  ],
+  "policy_count": 1,
+  "policy_order": [
+    "v2-p-aggregate-c70bf7f8353ab904-P-policy-b887f7962216"
+  ],
+  "policy_sha256": {
+    "v2-p-aggregate-c70bf7f8353ab904-P-policy-b887f7962216": "1c40e09001e276f636394c65e6de697b5a4d7eebf43f29bb83c2e4cf3a8dc3e8"
+  },
+  "source_admission_sha256": {
+    "v2-c-source-510df94cd065e0ecf438": "9f788b52933ae400ef621a5e5544f32eefaf6b3412c17b9ba23af41803a371d8",
+    "v2-c-source-89f9291cf527f097b0ef": "c82ef7c72734b1d4716cde31aa1027d5245a8a1b619e5fc62e964c7c070f43d4",
+    "v2-p-aggregate-c70bf7f8353ab904-P-policy-b887f7962216": "b3f5d8441408233cf0758ac64f049ce6ce6fd2bc35710f12cef3f6f6e39dce1d"
+  },
+  "native_components": {
+    "v2-c-source-510df94cd065e0ecf438": {
+      "artifact_sha256": "510df94cd065e0ecf43880ccc785c64f4455a3b0eccaf212795f1051083debcc",
+      "runtime_requirements": [
+        "task_contract"
+      ],
+      "responsibility_contract": "native-component-responsibility-v2",
+      "responsibility_context_sha256": "6d66e243d62ed60e5adb54a6155d4a6ad7a0f249ef07c4be20da792c2b72effc",
+      "source_sha256": {
+        "_bound_entry.mjs": "6e68313e448de8bd0dc9f4d4766c2a6ac431f73118c98928f1d3b56f02c7499c",
+        "_runtime_authority.mjs": "d6f5581e58a77524331652cdb1f38ad30b7b392b27472fbece1572148692e407",
+        "index.mjs": "f81bdebba728a4e920b5cf867f76a7c526494bc7d6e139305b40975556c409fd"
+      }
+    },
+    "v2-c-source-89f9291cf527f097b0ef": {
+      "artifact_sha256": "89f9291cf527f097b0ef5255d9bf20f17fc8d8a6e2f5ca5eeaf14dd65ee662ba",
+      "runtime_requirements": [],
+      "responsibility_contract": "native-component-responsibility-v2",
+      "responsibility_context_sha256": "fe077d2610332cc26b828413c7771816fade40cf26722ac522d8d41552175d40",
+      "source_sha256": {
+        "_bound_entry.mjs": "ca719562b838ec7f75dd683aff64c783840032c73fd30836b0ffaf6bf72ea1db",
+        "_runtime_authority.mjs": "d6f5581e58a77524331652cdb1f38ad30b7b392b27472fbece1572148692e407",
+        "index.mjs": "abc87c38eb6f42c4623f6c1bc2d451da4e3c2efe596b008510cffdd68ba3c069"
+      }
+    }
+  },
+  "native_order": [
+    "510df94cd065e0ecf43880ccc785c64f4455a3b0eccaf212795f1051083debcc",
+    "89f9291cf527f097b0ef5255d9bf20f17fc8d8a6e2f5ca5eeaf14dd65ee662ba"
+  ],
+  "source_patches_sha256": "906118a757113f323436412604c9130ff02800fc530dbc587fcff9c449fb2c1d",
+  "source_reviews_sha256": "f55b52976ebce12181125e365aa4875fe54869f18e4c0a651985641f5b542e3a",
+  "review_contract": "authority-admission-profile-generalization-v2",
+  "operator_deployment_profile_sha256": "7496602da227a3eee38d0af5f5ce4d47468d027d1f332f43bbcf8ccc96890a6a",
+  "composition_review_sha256": "63777e9e28c6164204428ef744e19e3b635a67b85b5bee714f84b71e3a38b5bb",
+  "composition_sha256": "9e54b72ecf0ca7fd27b874119ab42202428fa99c566333a1d78ce2d21e034b27",
+  "policy_delivery": "native_system_prompt_sections",
+  "native_delivery": "host_bound_entry/v1",
+  "base_harness_included": false,
+  "per_task_operator_reference_required": true,
+  "held_out_task_texts_included": false,
+  "empirical_validation": "NOT_BOUND_TO_THIS_PACKAGE",
+  "release_allowed": false,
+  "combined_build": {
+    "kind": "offline-cordis-contract-mock",
+    "phase": "registration-only",
+    "handlers_executed": false,
+    "operator_bindings_supplied": false,
+    "plugins": [
+      "evolved-510df94cd065e0ecf438",
+      "evolved-89f9291cf527f097b0ef"
+    ],
+    "hooks": [
+      "agent/pre-step",
+      "tools/post-execute"
+    ],
+    "status": "passed",
+    "semantic_validation": "pending"
+  },
+  "files": {
+    "README.md": "cbec76a3c0f5cf912d79f7d226d831c0b4f17f2391d7e078acf8bc7f7cb8aa31",
+    "native_bundle/bundle.json": "0301a1bca8f196500a187bd399c8b0303afc23259db5319ae2bd2af9577339ce",
+    "native_bundle/components/510df94cd065e0ecf438/_bound_entry.mjs": "6e68313e448de8bd0dc9f4d4766c2a6ac431f73118c98928f1d3b56f02c7499c",
+    "native_bundle/components/510df94cd065e0ecf438/_runtime_authority.mjs": "d6f5581e58a77524331652cdb1f38ad30b7b392b27472fbece1572148692e407",
+    "native_bundle/components/510df94cd065e0ecf438/component.json": "66837967cc8ed1f0358bb25e51dfbcae311e2ab3779ec50a29e91da93f7c6455",
+    "native_bundle/components/510df94cd065e0ecf438/index.mjs": "f81bdebba728a4e920b5cf867f76a7c526494bc7d6e139305b40975556c409fd",
+    "native_bundle/components/89f9291cf527f097b0ef/_bound_entry.mjs": "ca719562b838ec7f75dd683aff64c783840032c73fd30836b0ffaf6bf72ea1db",
+    "native_bundle/components/89f9291cf527f097b0ef/_runtime_authority.mjs": "d6f5581e58a77524331652cdb1f38ad30b7b392b27472fbece1572148692e407",
+    "native_bundle/components/89f9291cf527f097b0ef/component.json": "11665053102755d6f4740c3c27917f00d8922bca94a97051bc7baeeabc577520",
+    "native_bundle/components/89f9291cf527f097b0ef/index.mjs": "abc87c38eb6f42c4623f6c1bc2d451da4e3c2efe596b008510cffdd68ba3c069",
+    "native_bundle/load_bundle.py": "bfdb669cf937b493086af506a01f3026c24603b3e6a808c07aabdf1209a631a4",
+    "native_bundle/overlay.template.json": "b60a069e108b5fc58cb7125dbf2e0f2f5178d2b31852cf273dee280884f303b2",
+    "native_bundle/package.json": "ad51614a02815d5afe5eaf9fa4f04bf2a8fa03f44327456c6cd3b2114a8cd612",
+    "native_bundle/policy.json": "1bc30610d5dd55da543d8072320d8dca99c91299d034afc0f2cc71d6bd3a5e82",
+    "operator_deployment_profile.json": "77a101310cd0469dbbd32a1d7b52447727ed1cdba30327864cad8c521fd227e5",
+    "operator_task_reference.mjs": "61600f494f884ba6dd0a27df8906eb4d9cb4c0b77d759782de88a322fbae7e5d",
+    "policies.json": "de724333041cad01a780f680a50b0166a83a0f0519a198bd35e56f5f4e666648",
+    "prepare_task.py": "4f64b5e742d782a6ef6a60e578e025a337d8f28c97a833b0ce003a73e09721bf"
+  }
+}

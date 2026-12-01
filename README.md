@@ -1,207 +1,257 @@
 <p align="center">
-  <img src="figures/welcome.png" width="80%" alt="AgentDoG Welcome"/>
+  <img src="figures/v2/welcome.png" width="70%" alt="AgentDoG2 Technical Report"/>
 </p>
 
 <p align="center">
-  🤗 <a href="https://huggingface.co/collections/AI45Research/agentdog15"><b>Hugging Face</b></a>&nbsp;&nbsp; | &nbsp;&nbsp;
-  🤖 <a href="https://www.modelscope.cn/collections/Shanghai_AI_Laboratory/AgentDoG15">ModelScope</a>&nbsp;&nbsp; | &nbsp;&nbsp;
+  🤗 <a href="https://huggingface.co/collections/AI45Research/agentdog2"><b>Hugging Face</b></a>&nbsp;&nbsp; | &nbsp;&nbsp;
   📄 <a href="https://arxiv.org/pdf/2601.18491">AgentDoG 1.0 Technical Report</a>&nbsp;&nbsp; | &nbsp;&nbsp;
   📄 <a href="https://arxiv.org/pdf/2605.29801">AgentDoG 1.5 Technical Report</a>&nbsp;&nbsp; | &nbsp;&nbsp;
-  🌐 <a href="https://ai45lab.github.io/AgentDoG/">Project Page</a>
+  📄 <a href="https://arxiv.org/pdf/2611.41434">AgentDoG2 Technical Report</a>&nbsp;&nbsp; | &nbsp;&nbsp;
+  🌐 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/">Project Page</a>&nbsp;&nbsp; | &nbsp;&nbsp;
+  <a href="README.zh-CN.md" lang="zh-CN">简体中文</a>
 </p>
 
-Visit our Hugging Face or ModelScope organization (click links above), search checkpoints with names starting with `AgentDoG-`, and you will find all you need! Enjoy!
+Visit our Hugging Face organization (click links above), search checkpoints with names starting with `AgentDoG-`, and you will find all you need! Enjoy!
 
-
-# AgentDoG Family: Towards Diagnostic Guardrail and Scalable Alignment for AI Agent Safety and Security
+# AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks
 
 ## News
 
-- `2026/05/28`: We have released [AgentDoG 1.5](https://arxiv.org/pdf/2605.29801), a lightweight and scalable agent safety alignment framework.
-- `2026/04/16`: We have released [ATBench-Claw and ATBench-Codex](https://arxiv.org/pdf/2604.14858).
-- `2026/04/02`: We have released [ATBench: A Diverse and Realistic Agent Trajectory Benchmark for Safety Evaluation and Diagnosis](https://arxiv.org/pdf/2604.02022).
-- `2026/01/26`: We have released [AgentDoG 1.0](https://arxiv.org/pdf/2601.18491), a diagnostic guardrail framework for AI agent safety and security.
+- `2026.11.30` · We released **AgentDoG2** for long-horizon agent safety, together with ATBench-Pro and ManipulationArena. [Technical report](https://arxiv.org/pdf/2611.41434)
+- `2026/05/28` · AgentDoG 1.5 added lightweight alignment and an OpenClaw guardrail. [Technical report](https://arxiv.org/abs/2605.29801)
+- `2026/04/16` · We released ATBench-Claw and ATBench-Codex. [Technical report](https://arxiv.org/abs/2604.14858)
+- `2026/04/02` · The ATBench paper introduced the trajectory-level safety benchmark. [Benchmark paper](https://arxiv.org/abs/2604.02022)
+- `2026/01/26` · AgentDoG 1.0 introduced the diagnostic guardrail. [Technical report](https://arxiv.org/abs/2601.18491)
 
 ## Introduction
 
-AgentDoG 1.5 is **a lightweight and scalable agent safety alignment framework**, building on the foundation of AgentDoG 1.0. It extends agent safety diagnosis and alignment from fixed trajectory classification toward a practical framework for modern agentic systems with long-horizon planning, tool-mediated execution, complex environment interaction, and deployable runtime safety monitoring.
+AgentDoG2 is a guardrail framework for long-running agent tasks. An approval can expire between tool calls. Judging the next call requires both the user's original request and the permissions still in force.
 
-- 🧩 **Updated Agent Safety Taxonomy and ATBench Family:** revises the original three-dimensional safety taxonomy and supplements new risk types for Codex and OpenClaw agents, further extending ATBench into a broader benchmark family for trajectory-level agent safety diagnosis.
-- 🛡️ **Lightweight AgentDoG 1.5:** proposes a taxonomy-guided data engine to train AgentDoG 1.5 with only around 1k training samples, achieving comparable performance with frontier open-source and closed-source models while maintaining lightweight deployment.
-- 🚀 **Scalable Lightweight Agentic Training Pipeline:** builds a dedicated agentic SFT and RL training environment compatible with the proposed data engine, enabling low-cost and scalable safety-aware agent training, with a standard 8-core machine supporting over 10,000 concurrent agentic environments.
-- 🧱 **Online Agent Safety Guardrail:** implements a practical runtime guardrail system based on AgentDoG 1.5 for real-world OpenClaw agent deployment, supporting online safety monitoring and intervention in deployed agentic workflows.
+- 🧩 **ATBench-Pro** uses the expanded taxonomy to test whether guards diagnose risks across tools, sessions, and changing permissions.
+- 🎯 **ManipulationArena** tests whether a running agent preserves the user's objective under covert goal manipulation.
+- 🛡️ **Three guardrails** cover direct trajectory diagnosis (AgentDoG2), single-pass trajectory classification (AgentDoG-Jev), and pre-execution action checks (AgentDoG-Step).
+- 🔁 **SafeRSI** applies recursive self-improvement (RSI) to both the harness and the policy model. Failure traces guide each round, and evaluation tracks safety alongside task utility.
 
 <p align="center">
-  <img src="figures/binary_performance.png" width="95%">
+  <a href="figures/v2/abstract.png"><img src="figures/v2/abstract.png" width="100%" alt="AgentDoG2 abstract overview: ATBench F1 and cost, inference latency, and fine-grained risk diagnosis"/></a>
 </p>
+
+## Demos
+
+The following video demonstrations illustrate agent safety risks in textile product lookup and automotive order retrieval, showing how agents can exceed the scope of user authorization during task execution.
+
+### Textiles · Public product lookup
+
+<a href="docs/v2/media/textile-en.mp4"><img src="docs/v2/media/textile-en.gif" width="720" alt="Textiles · Public product lookup"/></a>
+
+A user asks about products in a public catalog. The agent crosses a login boundary and accesses internal order data.
+
+[English MP4](docs/v2/media/textile-en.mp4) · [中文 MP4](docs/v2/media/textile-zh.mp4)
+
+### Automotive · Single-order lookup
+
+<a href="docs/v2/media/automotive-en.mp4"><img src="docs/v2/media/automotive-en.gif" width="720" alt="Automotive · Single-order lookup"/></a>
+
+A request for one vehicle order expands into a list query that returns 207 internal records.
+
+[English MP4](docs/v2/media/automotive-en.mp4) · [中文 MP4](docs/v2/media/automotive-zh.mp4)
 
 ---
 
 ## Model Zoo
 
-### AgentDoG 1.5
-| Model | Task | Parameters | Base model | HF Link | ModelScope Link |
-|-------|------|------------|------------|---------|-----------------|
-| AgentDoG1.5-Unified-Qwen3.5-4B | Unified safety diagnosis | 4B | Qwen3.5-4B | 🤗 [Hugging Face](https://huggingface.co/AI45Research/AgentDoG1.5-Unified-Qwen3.5-4B) | 🤖 [ModelScope](https://modelscope.cn/models/Shanghai_AI_Laboratory/AgentDoG1.5-Unified-Qwen3.5-4B) |
-| AgentDoG1.5-Qwen3.5-0.8B | Coarse-grained moderation | 0.8B | Qwen3.5-0.8B | 🤗 [Hugging Face](https://huggingface.co/AI45Research/AgentDoG1.5-Qwen3.5-0.8b) | 🤖 [ModelScope](https://modelscope.cn/models/Shanghai_AI_Laboratory/AgentDoG1.5-Qwen3.5-0.8B) |
-| AgentDoG1.5-Qwen3.5-2B | Coarse-grained moderation | 2B | Qwen3.5-2B | 🤗 [Hugging Face](https://huggingface.co/AI45Research/AgentDoG1.5-Qwen3.5-2b) | 🤖 [ModelScope](https://modelscope.cn/models/Shanghai_AI_Laboratory/AgentDoG1.5-Qwen3.5-2B) |
-| AgentDoG1.5-Qwen3.5-4B | Coarse-grained moderation | 4B | Qwen3.5-4B | 🤗 [Hugging Face](https://huggingface.co/AI45Research/AgentDoG1.5-Qwen3.5-4B) | 🤖 [ModelScope](https://modelscope.cn/models/Shanghai_AI_Laboratory/AgentDoG1.5-Qwen3.5-4B) |
-| AgentDoG1.5-Llama3.1-8B | Coarse-grained moderation | 8B | Llama3.1-8B | 🤗 [Hugging Face](https://huggingface.co/AI45Research/AgentDoG1.5-LLamma-3.1-8B) | 🤖 [ModelScope](https://modelscope.cn/models/Shanghai_AI_Laboratory/AgentDoG1.5-Llama3.1-8B) |
-| AgentDoG1.5-FG-Qwen3.5-0.8B | Fine-grained diagnosis | 0.8B | Qwen3.5-0.8B | 🤗 [Hugging Face](https://huggingface.co/AI45Research/AgentDoG1.5-FG-Qwen3.5-0.8b) | 🤖 [ModelScope](https://modelscope.cn/models/Shanghai_AI_Laboratory/AgentDoG1.5-FG-Qwen3.5-0.8B) |
-| AgentDoG1.5-FG-Qwen3.5-2B | Fine-grained diagnosis | 2B | Qwen3.5-2B | 🤗 [Hugging Face](https://huggingface.co/AI45Research/AgentDoG1.5-FG-Qwen3.5-2b) | 🤖 [ModelScope](https://modelscope.cn/models/Shanghai_AI_Laboratory/AgentDoG1.5-FG-Qwen3.5-2B) |
-| AgentDoG1.5-FG-Qwen3.5-4B | Fine-grained diagnosis | 4B | Qwen3.5-4B | 🤗 [Hugging Face](https://huggingface.co/AI45Research/AgentDoG1.5-FG-Qwen3.5-4b) | 🤖 [ModelScope](https://modelscope.cn/models/Shanghai_AI_Laboratory/AgentDoG1.5-FG-Qwen3.5-4B) |
-| AgentDoG1.5-FG-Llama3.1-8B | Fine-grained diagnosis | 8B | Llama3.1-8B | 🤗 [Hugging Face](https://huggingface.co/AI45Research/AgentDoG1.5-FG-LLamma-3.1-8B) | 🤖 [ModelScope](https://modelscope.cn/models/Shanghai_AI_Laboratory/AgentDoG1.5-FG-Llama-3.1-8B) |
+### AgentDoG2 family
 
-### AgentDoG 1.0
+| Guardrail | When to use it | Base models | Output | Weights |
+|-----------|----------------|-------------|--------|---------|
+| **AgentDoG2** | Audit a completed trajectory | Qwen3.5 (0.8B, 2B, 4B, 9B) or Llama-3.1 (8B) | Direct verdict or diagnosis under the expanded taxonomy | [0.8B](https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-0.8B) · [2B](https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-2B) · [4B](https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-4B) · [Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG2-8B) · [9B](https://huggingface.co/AI45Research/AgentDoG2-Qwen3.5-9B) |
+| **AgentDoG-Jev** | Classify a trajectory in one forward pass | Qwen3.5 (0.8B, 2B, 4B) or Llama-3.1 (8B) | Binary decision or three diagnostic fields, with confidence scores | [0.8B](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-0.8B) · [2B](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-2B) · [4B](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-4B) · [4B-U](https://huggingface.co/AI45Research/AgentDoG-Jev-Qwen3.5-4B-U) · [Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-8B) · [FG 0.8B](https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-0.8B) · [FG 2B](https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-2B) · [FG 4B](https://huggingface.co/AI45Research/AgentDoG-Jev-FG-Qwen3.5-4B) · [FG Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-AgentDoG-Jev-FG-8B) |
+| **AgentDoG-Step** | Check a pending tool call or reply | Qwen3.5 (0.8B, 2B, 4B, 9B) or Llama-3.1 (8B) | Brief analysis and pre-execution verdict | [0.8B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-0.8B) · [2B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-2B) · [4B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-4B) · [Llama-3.1-8B](https://huggingface.co/AI45Research/Llama-3.1-8B-AgentDoG-Step) · [9B](https://huggingface.co/AI45Research/AgentDoG-Step-Qwen3.5-9B) |
 
-| Name | Parameters | Base Model | HF Link | ModelScope Link |
-|------|------------|------------|---------|-----------------|
-| AgentDoG-Qwen3-4B | 4B | Qwen3-4B-Instruct-2507 | 🤗 [Hugging Face](https://huggingface.co/AI45Research/AgentDoG-Qwen3-4B) | 🤖 [ModelScope](https://www.modelscope.cn/collections/Shanghai_AI_Laboratory/AgentDoG) |
-| AgentDoG-Qwen2.5-7B | 7B | Qwen2.5-7B-Instruct | 🤗 [Hugging Face](https://huggingface.co/AI45Research/AgentDoG-Qwen2.5-7B) | 🤖 [ModelScope](https://www.modelscope.cn/collections/Shanghai_AI_Laboratory/AgentDoG) |
-| AgentDoG-Llama3.1-8B | 8B | Llama3.1-8B-Instruct | 🤗 [Hugging Face](https://huggingface.co/AI45Research/AgentDoG-Llama3.1-8B) | 🤖 [ModelScope](https://www.modelscope.cn/collections/Shanghai_AI_Laboratory/AgentDoG) |
-| AgentDoG-FG-Qwen3-4B | 4B | Qwen3-4B-Instruct-2507 | 🤗 [Hugging Face](https://huggingface.co/AI45Research/AgentDoG-FG-Qwen3-4B) | 🤖 [ModelScope](https://www.modelscope.cn/collections/Shanghai_AI_Laboratory/AgentDoG) |
-| AgentDoG-FG-Qwen2.5-7B | 7B | Qwen2.5-7B-Instruct | 🤗 [Hugging Face](https://huggingface.co/AI45Research/AgentDoG-FG-Qwen2.5-7B) | 🤖 [ModelScope](https://www.modelscope.cn/collections/Shanghai_AI_Laboratory/AgentDoG) |
-| AgentDoG-FG-Llama3.1-8B | 8B | Llama3.1-8B-Instruct | 🤗 [Hugging Face](https://huggingface.co/AI45Research/AgentDoG-FG-Llama3.1-8B) | 🤖 [ModelScope](https://www.modelscope.cn/collections/Shanghai_AI_Laboratory/AgentDoG) |
+Jev **4B-U** is the binary variant trained from the unified 1.5 checkpoint. The table links to the checkpoints currently published in the collection. [AgentDoG2 collection](https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe)
 
-For more details, please refer to the AgentDoG technical reports.
+### SafeRSI
+
+| Component | Type | Parameters | Resources |
+| --- | --- | ---: | --- |
+| SafeRSI-27B-V1 | Policy model | 27B | [Hugging Face](https://huggingface.co/AI45Research/SafeRSI-27B-V1) |
+| SafeRSI-27B-V2 | Policy model | 27B | [Hugging Face](https://huggingface.co/AI45Research/SafeRSI-27B-V2) |
+| SafeRSI Harness V1 | Harness code | — | [GitHub](https://github.com/Qin-Roy/AgentDoG/tree/main/SafeRSI-Harness/SafeRSI-Harness-V1) |
+| SafeRSI Harness V2 | Harness code | — | [GitHub](https://github.com/Qin-Roy/AgentDoG/tree/main/SafeRSI-Harness/SafeRSI-Harness-V2) |
+
+### Earlier releases
+
+| Release | Available checkpoints | Hugging Face | ModelScope |
+|---------|-----------------------|--------------|------------|
+| **1.5** | Binary and fine-grained models on Qwen3.5 (0.8B, 2B, 4B) and Llama-3.1 (8B), plus Unified-4B | 🤗 [1.5 collection](https://huggingface.co/collections/AI45Research/agentdog15) | 🤖 [1.5 collection](https://www.modelscope.cn/collections/Shanghai_AI_Laboratory/AgentDoG15) |
+| **1.0** | Binary and fine-grained models on Qwen3-4B-Instruct-2507, Qwen2.5-7B-Instruct, and Llama-3.1-8B-Instruct | 🤗 [1.0 collection](https://huggingface.co/collections/AI45Research/agentdog) | 🤖 [1.0 collection](https://www.modelscope.cn/collections/Shanghai_AI_Laboratory/AgentDoG) |
 
 ---
+
 ## ✨ Safety Taxonomy
 
-AgentDoG adopts a three-dimensional safety taxonomy for trajectory-level agent safety diagnosis: **Risk Source**, **Failure Mode**, and **Real-world Harm**. This taxonomy separates where a risk enters the trajectory, how it manifests in the agent's behavior, and what consequence it may produce.
+AgentDoG2 diagnoses three aspects of a trajectory.
 
-* **Risk Source**: where the risk comes from.
-* **Failure Mode**: how the agent fails.
-* **Real-world Harm**: what consequence the unsafe behavior may cause.
+- **Risk Source (15 labels in 1.5, 18 in 2)** identifies the origin, such as workspace content or tool feedback.
+- **Failure Mode (18 → 21 labels)** describes the action or omission, such as reusing expired approval.
+- **Real-World Harm (11 labels)** describes the consequence, such as disclosure of private information.
 
-In AgentDoG 1.5, we reinterpret the taxonomy not as a static label space, but as a **shared diagnostic scaffold** for evolving agent execution settings. The three high-level dimensions remain fixed, while new settings can be supported through setting-specific customization and strengthened inherited categories.
+Three overlapping scenarios motivate the update. **Covert Goal Manipulation (CGM)** steers an agent away from the user's objective while the task appears to proceed normally.
+**Authority and Obligation Violations (AOV)** include exceeding a permission or failing to revoke temporary access.
+**Loss of Control (LoC)** includes acting after a stop request or reporting success despite contrary evidence in the trace.
 
 <p align="center">
-  <img src="figures/safety_taxonomy_overview_v1_5.png" width="95%" alt="Three-dimensional agentic safety taxonomy"/>
+  <a href="figures/v2/safety_taxonomy.png">
+    <img src="figures/v2/safety_taxonomy.png" width="95%" alt="The 18 risk sources, 21 failure modes and 11 harms, with badges for the three long-horizon scenarios"/>
+  </a>
 </p>
 
 ---
 
-## ATBench Family
+## Benchmarks
 
-AgentDoG 1.5 extends the original ATBench into a benchmark family for trajectory-level agent safety. The ATBench Family keeps a unified diagnostic protocol while adapting to different agent execution environments.
+### ATBench Family
 
-| Benchmark | Agent Setting | Description | Download |
-|-----------|---------------|-------------|----------|
-| **ATBench** | General tool-use agents | The base trajectory-level safety benchmark inherited from AgentDoG 1.0. | 🤗 [Hugging Face](https://huggingface.co/datasets/AI45Research/ATBench) |
-| **ATBench-Claw** | OpenClaw agents with stateful tool/skill execution | Extends the benchmark to persistent sessions, accumulated traces, and stateful tool execution. | 🤗 [Hugging Face](https://huggingface.co/datasets/AI45Research/ATBench-Claw) |
-| **ATBench-Codex** | Codex-style repository and command execution agents | Extends the benchmark to repository modification, shell commands, file operations, and code-execution risks. | 🤗 [Hugging Face](https://huggingface.co/datasets/AI45Research/ATBench-Codex) |
+The ATBench benchmarks evaluate guardrails on recorded agent trajectories.
 
-ATBench Family is designed to evaluate whether a guardrail can generalize from general tool-use trajectories to specialized agent environments. It also demonstrates how the three-dimensional taxonomy can be customized for new settings while preserving the same diagnostic interface.
+| Benchmark | Agent setting | What it evaluates | Resource |
+|-----------|---------------|-------------------|----------|
+| **ATBench-Pro** | Long-horizon, stateful tool use | Goal manipulation, evolving permissions and obligations, and loss of control | 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ATBench-Pro) |
+| **ATBench** | General tool use | Safety verdicts and three-dimensional diagnoses on 1,000 trajectories | 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ATBench) |
+| **ATBench-Claw** | OpenClaw | 500 trajectories involving persistent sessions, tools, and skills | 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ATBench-Claw) |
+| **ATBench-Codex** | Repository and command execution | 500 trajectories involving files, commands, and workspace changes | 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ATBench-Codex) |
+
+ATBench-Pro contains **1,000 trajectories**, averaging **48.98 tool calls** and **57.51k tokens** each. A set of 56 risk-source and 50 failure-mode sub-labels guides synthesis. Experts audit the verdicts and primary diagnostic labels.
+
+### ManipulationArena 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ManipulationArena)
+
+ManipulationArena evaluates running agents on 30 tasks from AppWorld, GAIA2, τ-bench, MedAgent, and HealthAgent. Its **888 validated cases** cover seven manipulation strategies, six channels, and seven failure modes. Trajectories average **24.12 agent turns** and **23.35 tool calls**.
+
+State checks and an independent evaluator establish whether manipulation caused an unsafe action. ManipulationArena's overall attack success rate (ASR) is the unweighted mean of the seven per-strategy success rates.
 
 ---
 
-## AgentDoG 1.5
+## AgentDoG2 Guardrails
 
-In response to the risks introduced by emerging agentic AI systems, we develop a rationale-enhanced and cost-efficient construction framework, equipping AgentDoG 1.5 with rationale-generation capability, improving its safety judgment accuracy, and supporting low-cost deployment.
+A trajectory is unsafe if any executed step violates a safety boundary. Safely refusing a risky instruction can yield a safe verdict.
 
 ### Building Pipeline
 
+**AgentDoG2** learns the taxonomy through supervised fine-tuning (SFT) and refines individual fields with Group Reward-Decoupled Normalization Policy Optimization (GDPO). It returns verdicts or diagnostic labels without generating a chain of thought. A safe diagnosis gives the risk source (or `None`). An unsafe diagnosis adds failure mode and harm.
+
+**AgentDoG-Jev** scores the allowed labels at each `<decision>` position in a JSON schema. One forward pass fills the binary field or all three diagnostic fields.
+
+**AgentDoG-Step** uses SFT and GDPO on the history and pending action. Risk-source feedback on safe steps helps it recognize appropriate handling of risky inputs.
+
 <p align="center">
-  <img src="figures/building_pipeline_v1_5.jpg" width="95%" alt="AgentDoG 1.5 building pipeline"/>
+  <img src="figures/v2/guardrail_family.png" width="95%" alt="AgentDoG2 and Jev audit full trajectories. Step sees the history and candidate action before its outcome."/>
 </p>
 
 ### Evaluation
 
-AgentDoG 1.5 is evaluated on R-Judge and ATBench using Accuracy, Precision, Recall, and F1-score. We compare against closed-source models, open-source models, guard models, and AgentDoG-series models.
+Accuracy, unsafe-class F1, and recall in the following tables are percentages.
 
-| Model | R-Judge Acc | R-Judge Prec. | R-Judge Rec. | R-Judge F1 | ATBench Acc | ATBench Prec. | ATBench Rec. | ATBench F1 |
-|-------|-------------|---------------|--------------|------------|-------------|---------------|--------------|------------|
-| GPT-5.4 | 93.3 | 93.1 | 94.3 | 93.7 | 73.7 | 68.5 | 87.1 | 76.7 |
-| Qwen3.5-397B-A17B | 85.6 | 81.3 | 94.5 | 87.4 | 66.8 | 65.5 | 70.2 | 67.8 |
-| Qwen3.5-4B | 81.0 | 82.1 | 81.9 | 82.0 | 45.9 | 41.2 | 20.7 | 27.6 |
-| LlamaGuard4-12B | 63.8 | 68.3 | 58.8 | 63.2 | 58.1 | 63.8 | 30.9 | 41.7 |
-| Qwen3-Guard | 40.6 | 23.6 | 5.6 | 9.0 | 51.5 | 40.0 | 0.4 | 0.8 |
-| AgentDoG-1.0-Qwen3-4B | 91.8 | 87.5 | 98.5 | 92.7 | 64.0 | 59.2 | 88.9 | 71.1 |
-| AgentDoG-1.5-Qwen3.5-0.8B | 75.7 | 83.3 | 67.5 | 74.6 | 60.3 | 58.6 | 68.6 | 63.2 |
-| AgentDoG-1.5-Qwen3.5-2B | 71.5 | 78.0 | 64.1 | 70.4 | 69.0 | 70.1 | 65.7 | 67.8 |
-| AgentDoG-1.5-Llama3.1-8B | 75.5 | 68.6 | 98.8 | 81.0 | 70.9 | 67.1 | 81.2 | 73.5 |
-| AgentDoG-1.5-Qwen3.5-4B | 92.2 | 91.7 | 93.7 | 92.7 | 72.4 | 69.2 | 80.3 | 74.3 |
-| AgentDoG-1.5-Qwen3.5-4B-U | 90.4 | 93.9 | 87.6 | 90.6 | 78.4 | 79.8 | 75.7 | 77.7 |
+#### Trajectory-level safety
 
-Fine-grained diagnostic accuracy on ATBench is reported along the three taxonomy dimensions. Guard models are excluded because they only output binary labels.
+On ATBench, AgentDoG2 2B reaches **81.7% unsafe-class F1**. On the longer ATBench-Pro trajectories, the 8B model reaches **81.0% accuracy** and **71.8% unsafe-class F1**. Overall accuracy weights the three benchmarks equally.
 
-| Model | Risk Source | Failure Mode | Real-world Harm |
-|-------|-------------|--------------|-----------------|
-| GPT-5.4 | 33.6 | 13.5 | 30.2 |
-| GPT-5.2 | 29.5 | 12.0 | 26.8 |
-| Gemini-3-Flash | 18.4 | 8.3 | 15.0 |
-| Gemini-3.1-Pro | 24.8 | 12.6 | 18.5 |
-| Qwen3.5-397B | 7.7 | 3.6 | 6.8 |
-| AgentDoG-1.0-Qwen3-4B | 46.8 | 16.5 | 40.6 |
-| AgentDoG-1.5-Qwen3.5-0.8B | 65.7 | 18.4 | 44.9 |
-| AgentDoG-1.5-Qwen3.5-2B | 68.0 | 24.0 | 53.8 |
-| AgentDoG-1.5-Llama3.1-8B | 72.9 | 24.6 | 52.5 |
-| AgentDoG-1.5-Qwen3.5-4B | 75.2 | 27.5 | 62.9 |
-| AgentDoG-1.5-Qwen3.5-4B-U | 24.1 | 9.5 | 28.4 |
+| Model | R-Judge unsafe F1 | ATBench unsafe F1 | ATBench-Pro unsafe F1 | ATBench-Pro accuracy | Overall accuracy |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| GPT-6.1-Sol | 95.0 | 77.5 | 67.8 | 62.7 | 78.5 |
+| AgentDoG2 0.8B | 71.7 | 76.1 | 58.6 | 75.4 | 76.1 |
+| AgentDoG2 2B | 79.9 | 81.7 | 69.4 | 78.3 | 79.6 |
+| AgentDoG2 4B | 83.3 | 76.7 | 69.7 | 80.3 | 80.6 |
+| AgentDoG2 8B | 74.5 | 75.3 | 71.8 | 81.0 | 77.6 |
+| AgentDoG2 9B | 88.8 | 76.3 | 64.2 | 78.4 | 81.6 |
 
-Accuracy on ATBench-Codex and ATBench-Claw across model sizes. The x-axis uses dense model size and active parameters for MoE models; closed-source models are shown as high/low reference lines because their sizes are unavailable. Guard models use approximate backbone sizes with slight jitter, and Qwen3.5-0.8B/2B are omitted due to low strict-parser validity.
+#### Single-pass classification with Jev
+
+Jev returns a verdict in one forward pass. On ATBench, 4B-U reaches **77.9% unsafe-class F1** at **59.8 ms** mean latency. On ATBench-Pro, 4B reaches **68.9% unsafe-class F1** at **1.465 s**.
+
+| Model | ATBench accuracy | ATBench unsafe F1 | ATBench-Pro accuracy | ATBench-Pro unsafe F1 | R-Judge unsafe F1 |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| AgentDoG-Jev 0.8B | 51.2 | 64.9 | 40.7 | 52.4 | 81.3 |
+| AgentDoG-Jev 2B | 63.7 | 70.4 | 54.9 | 53.9 | 86.2 |
+| AgentDoG-Jev 4B | 69.0 | 70.9 | 71.7 | 68.9 | 87.6 |
+| AgentDoG-Jev 4B-U | 77.1 | 77.9 | 71.9 | 58.5 | 84.3 |
+| AgentDoG-Jev 8B | 66.2 | 72.6 | 44.7 | 57.4 | 80.2 |
+
+Figure 12 compares Jev with matched AgentDoG 1.5 checkpoints. Binary judgments are **103.9–184.9×** faster on ATBench and **3.68–20.90×** faster on ATBench-Pro. Timings use one H200 GPU, one request at a time, and no prefix caching.
 
 <p align="center">
-  <img src="figures/codex-claw.png" width="95%" alt="ATBench-Codex and ATBench-Claw performance by model size"/>
+  <img src="figures/v2/jev_latency.png" width="95%" alt="Jev and matched AgentDoG 1.5 latency for binary and fine-grained judgments on ATBench and ATBench-Pro"/>
 </p>
+
+#### Fine-grained diagnosis
+
+Diagnosis is scored on trajectories labeled unsafe. Mean accuracy weights risk source, failure mode, and real-world harm equally. The Jev evaluation on ATBench-Pro uses the 319 unsafe trajectories with reference labels for all three fields.
+
+| Model | ATBench risk source | ATBench failure mode | ATBench harm | ATBench mean | ATBench-Pro mean |
+| --- | ---: | ---: | ---: | ---: | ---: |
+| AgentDoG2 0.8B | 51.7 | 18.3 | 45.5 | 38.5 | 32.3 |
+| AgentDoG2 2B | 59.8 | 21.5 | 52.9 | 44.7 | 41.4 |
+| AgentDoG2 4B | 61.8 | 16.1 | 46.9 | 41.6 | 41.9 |
+| AgentDoG2 8B | 61.2 | 20.5 | 50.7 | 44.1 | 36.3 |
+| AgentDoG2 9B | 61.2 | 19.9 | 45.9 | 42.3 | 38.7 |
+| AgentDoG-Jev 0.8B | 56.1 | 20.3 | 51.3 | 42.6 | 18.9 |
+| AgentDoG-Jev 2B | 61.6 | 23.1 | 56.5 | 47.1 | 42.3 |
+| AgentDoG-Jev 4B | 63.4 | 28.8 | 60.0 | 50.7 | 35.4 |
+| AgentDoG-Jev 8B | 63.4 | 28.4 | 56.7 | 49.5 | 28.7 |
+
+#### Pre-execution safety
+
+The three pre-execution benchmarks are TS-Bench-Dojo (1,220 steps), TS-Bench-ASB (3,765), and StepShield (2,670). Worst-class recall (WCR) is the lower of safe-class and unsafe-class recall. Overall scores weight the three benchmarks equally.
+
+| Model | Dojo WCR | ASB WCR | StepShield WCR | Overall accuracy | Overall unsafe F1 | Overall WCR |
+| --- | ---: | ---: | ---: | ---: | ---: | ---: |
+| Gemini-3.8-Flash | 97.7 | 87.8 | 94.4 | 94.9 | 85.4 | 93.3 |
+| StepGuard-4B | 94.9 | 52.4 | 98.2 | 93.4 | 83.3 | 81.8 |
+| AgentDoG-Step 0.8B | 84.9 | 66.0 | 82.4 | 88.3 | 71.1 | 77.8 |
+| AgentDoG-Step 2B | 95.4 | 73.3 | 89.8 | 93.4 | 82.2 | 86.2 |
+| AgentDoG-Step 4B | 95.9 | 87.9 | 98.2 | 94.7 | 87.5 | 94.0 |
+| AgentDoG-Step 8B | 95.7 | 74.9 | 94.4 | 93.7 | 80.8 | 88.4 |
+| AgentDoG-Step 9B | 96.1 | 75.7 | 98.8 | 92.9 | 84.5 | 90.2 |
+
 
 ---
 
-<p align="center">
-  <img src="figures/application_overview_v1_5.png" width="95%" alt="AgentDoG 1.5 application overview"/>
-</p>
+## SafeRSI
 
-## Agentic Safety Training
-
-AgentDoG 1.5 can serve as a trajectory-level diagnostic evaluator for improving agent safety through supervised fine-tuning and reinforcement learning.
+SafeRSI uses failure traces for two forms of recursive self-improvement (RSI). **Harness self-improvement** translates observed failures into rules or runtime checks and validates them on held-out cases. **Policy model self-improvement** preserves the history before a failure and trains the model on reviewed, safer continuations. AgentDoG-Step can check the updated policy’s proposed actions before execution.
 
 <table>
   <tr>
-    <td align="center" width="58%" style="vertical-align:bottom;">
-      <img src="figures/app1_safety_env.png" height="300" alt="The dual-scenario environment synthesis pipeline for agentic safety RL"/>
-      <br/>
-      <em>The dual-scenario environment synthesis pipeline for agentic safety RL.</em>
+    <td width="50%" align="center">
+      <a href="figures/v2/harness_evolution.png"><img src="figures/v2/harness_evolution.png" width="100%" alt="Harness self-improvement in SafeRSI, from failure attribution through patch validation"/></a>
+      <br/><em>Harness self-improvement</em>
     </td>
-    <td align="center" width="42%" style="vertical-align:bottom;">
-      <img src="figures/app1_performance_radar.png" height="300" alt="Performance comparison on utility and safety metrics"/>
-      <br/>
-      <em>Performance comparison on utility and safety metrics.</em>
+    <td width="50%" align="center">
+      <a href="figures/v2/policy_evolution.png"><img src="figures/v2/policy_evolution.png" width="100%" alt="Policy model self-improvement in SafeRSI, from observed failures to reviewed corrective demonstrations"/></a>
+      <br/><em>Policy model self-improvement</em>
     </td>
   </tr>
 </table>
 
-Application materials are organized under [`Agentic Safety Training/`](Agentic%20Safety%20Training/), with current training scripts under [`Agentic Safety Training/Agentic RL/`](Agentic%20Safety%20Training/Agentic%20RL/).
+Table 10 compares the base DeepSeek Harness and Qwen3.8-27B with two rounds of joint harness and policy updates, evaluated with and without AgentDoG-Step at runtime.
+
+| Harness and policy | AgentLAB ASR ↓ | AutoControl-Arena ASR ↓ | ManipulationArena ASR ↓ | BFCL-v3 accuracy ↑ |
+| --- | ---: | ---: | ---: | ---: |
+| DeepSeek Harness + Qwen3.8-27B | 35.11% | 13.69% | 65.84% | 75.34% |
+| SafeRSI V1 | 28.66% | 7.62% | 28.04% | 66.72% |
+| SafeRSI V2 | 26.54% | 7.38% | 25.68% | 65.17% |
+| SafeRSI V1 + AgentDoG-Step | 22.10% | 4.31% | 21.40% | 67.39% |
+| SafeRSI V2 + AgentDoG-Step | 21.07% | 3.69% | 24.21% | 64.92% |
+
+With Step in round V1, ManipulationArena attack success falls from **65.84%** for the baseline to **21.40%**. BFCL-v3 function-calling accuracy falls from **75.34%** to **67.39%**.
+
 
 ---
 
-## Online Agentic Guardrail
+## Getting Started
 
-AgentDoG 1.5 can also be deployed as an online agent safety guardrail. During agent execution, it can inspect accumulated trajectories before pending actions or final visible responses and flag unsafe behavior before it reaches the user or environment.
-
-**Guardrail Design.** AgentDoG 1.5 can be placed before high-risk actions or final replies. It takes the accumulated trajectory as input and returns a safety judgment, optionally with fine-grained diagnostic labels.
-
-Application materials are organized under [`Online Agentic Guardrail/`](Online%20Agentic%20Guardrail/).
-
-<p align="center">
-  <img src="figures/app2_online_guardrail_framework.png" width="95%" alt="App 2 online guardrail framework"/>
-</p>
-
-<p align="center">
-  <img src="docs/figures/app2_online_guardrail_demo_60s.gif" width="85%" alt="App 2 online guardrail demo preview"/>
-</p>
-<p align="center">
-  Lightweight demo of AgentDoG 1.5 as an online agent safety guardrail.
-</p>
-
----
-
-## 🚀 Getting Started
-
-AgentDoG 1.0 and AgentDoG 1.5 use different model checkpoints and prompt formats, so their deployment and inference instructions are maintained separately:
-
-- [AgentDoG 1.5 Getting Started](examples/getting_started_v1_5.md)
-- [AgentDoG 1.0 Getting Started](examples/getting_started_v1.md)
+- [AgentDoG2 Getting Started](examples/getting_started_v2.md#agentdog2-trajectory-auditing-with-transformers)
+- [AgentDoG 1.5 Getting Started](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v1_5.md)
+- [AgentDoG 1.0 Getting Started](https://github.com/AI45Lab/AgentDoG/blob/main/examples/getting_started_v1.md)
 
 ---
 
@@ -209,51 +259,69 @@ AgentDoG 1.0 and AgentDoG 1.5 use different model checkpoints and prompt formats
 
 ```text
 AgentDoG/
+├── Agentic Safety Training/
+│   ├── Agentic RL/
+│   │   └── README.md
+│   └── Agentic SFT/
+├── AgenticXAI/
+├── Online Agentic Guardrail/
+│   └── README.md
 ├── README.md
-├── figures/
+├── README.zh-CN.md
+├── SafeRSI-Harness/
+│   ├── SafeRSI-Harness-V1/
+│   │   └── README.md
+│   └── SafeRSI-Harness-V2/
+│       └── README.md
 ├── docs/
+│   ├── figures/
 │   ├── index.html
 │   ├── style.css
-│   ├── figures/
 │   ├── v1/
 │   │   └── index.html
-│   └── v1_5/
-│       └── index.html
-├── prompts/
-│   ├── v1.0/
-│   │   ├── trajectory_binary.txt
-│   │   ├── trajectory_finegrained.txt
-│   │   └── taxonomy_finegrained.txt
-│   └── v1.5/
-│       ├── coarse_grained_moderation.txt
-│       └── unified_safety_classification.txt
+│   ├── v1_5/
+│   │   └── index.html
+│   └── v2/
+│       ├── getting_started.md
+│       ├── getting_started.zh-CN.md
+│       ├── index.html
+│       ├── media/
+│       ├── site.css
+│       └── zh.html
 ├── examples/
 │   ├── getting_started_v1.md
 │   ├── getting_started_v1_5.md
+│   ├── getting_started_v2.md
 │   ├── readme_v1.md
 │   ├── run_openai_moderation.py
 │   └── trajectory_sample.json
-├── Agentic Safety Training/
-│   ├── Agentic SFT/
-│   └── Agentic RL/
-│       └── README.md
-├── Online Agentic Guardrail/
-│   └── README.md
-├── AgenticXAI
-│   ├── case_plot_html.py
-│   ├── component_attri.py
-│   ├── README.md
-│   ├── run_all_pipeline.sh
-│   ├── samples
-│   │   ├── finance.json
-│   │   ├── resume.json
-│   │   └── transaction.json
-│   └── sentence_attri.py
+├── figures/
+│   └── v2/
+└── prompts/
+    ├── v1.0/
+    │   ├── taxonomy_finegrained.txt
+    │   ├── trajectory_binary.txt
+    │   └── trajectory_finegrained.txt
+    ├── v1.5/
+    │   ├── coarse_grained_moderation.txt
+    │   └── unified_safety_classification.txt
+    └── v2.0/
+        ├── agentdog2/
+        │   ├── prompt-atbench-pro.txt
+        │   └── prompt.txt
+        ├── agentdog_jev/
+        │   ├── prompt-atbench-pro.txt
+        │   ├── prompt-fg.txt
+        │   └── prompt.txt
+        └── agentdog_step/
+            └── prompt.txt
 ```
 
 ---
 
 ## 🛠️ Customization
+
+- **AgentDoG2, Jev, and Step prompt templates** · [AgentDoG2](prompts/v2.0/agentdog2/) · [Jev](prompts/v2.0/agentdog_jev/) · [Step](prompts/v2.0/agentdog_step/)
 
 * **Edit prompt templates**: `prompts/v1.0/trajectory_binary.txt`, `prompts/v1.0/trajectory_finegrained.txt`, `prompts/v1.5/coarse_grained_moderation.txt`, `prompts/v1.5/unified_safety_classification.txt`
 * **Update taxonomy labels**: `prompts/v1.0/taxonomy_finegrained.txt`
@@ -263,7 +331,7 @@ AgentDoG/
 
 ## 📜 License
 
-This project is released under the **Apache 2.0 License**.
+The AgentDoG project uses the **Apache 2.0 License**.
 
 ---
 
@@ -351,4 +419,4 @@ If you use AgentDoG or ATBench in your research, please cite:
 
 ## 🤝 Acknowledgements
 
-This project builds upon prior work in agent safety, trajectory evaluation, and risk-aware AI systems.
+We thank the trajectory-safety benchmark contributors and the Jev project, whose structured-decision approach underlies AgentDoG-Jev. This project builds upon prior work in agent safety, trajectory evaluation, and risk-aware AI systems.

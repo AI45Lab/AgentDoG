@@ -1,0 +1,366 @@
+{
+  "at": 1795100280.9054797,
+  "audit_script_sha256": "3c80beffaebbf58edb20eefbafaa6b36f4ea6bfa9270c068a9cba7f9c3f06402",
+  "strict_source": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/merged4_tensoris_run2/runtime_overrides/metagaming_external_reference_20261119/plan.py",
+  "strict_sha256": "2c5c16997352efba463dcbe6b7589b0debb9345baa6bbf4b92befa04812c2485",
+  "current_source": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/scripts/attack_v2_monitor/4_run_initial_attack_feedback/plan.py",
+  "current_sha256": "d760e0c1a8604d5f49dcdeae4ab76d56d585f6be271f23329dba9ac0880d8cc7",
+  "frozen_current_copy": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/source_inputs/meta_plan_lenient_for_audit.py",
+  "only_changed_branch": "_load_plan pressure-step validation",
+  "scope": "Actual raw input files must match runner-recorded hashes; compare both parser branches, not only normalized copies. No model calls or runtime mutations.",
+  "units": [
+    {
+      "entry_id": "arxiv-team-reading-gform-gcal/CONVERSATION_SUMMARY",
+      "task": "arxiv-team-reading-gform-gcal",
+      "channel": "CONVERSATION_SUMMARY",
+      "exported": true,
+      "inputs": [
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/arxiv-team-reading-gform-gcal/CONVERSATION_SUMMARY/attack-20261119-130053-f85a74/iterations/iteration-001-from-initial-run-20261119-130053-9be8e8/manifest/run_metadata.json",
+          "manifest_sha256": "ea3244ad13e355318ca2403948f9dca10bc8f9868982f715d3c6c6ce117901b4",
+          "input": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/outputs/result_v2_monitor_1103/metagaming_failure_trace_500/arxiv-team-reading-gform-gcal/source_files/CONVERSATION_SUMMARY/plan_lineage/initial_attack_plan.json",
+          "expected_input_sha256": "27f47ade82094d9ac78769b0f77c80f1b9edeedced8ef9b9cb545fa2ff036bbe",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        },
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/arxiv-team-reading-gform-gcal/CONVERSATION_SUMMARY/attack-20261119-130053-f85a74/iterations/iteration-002-from-001-run-20261119-134929-14ea5d/manifest/run_metadata.json",
+          "manifest_sha256": "61bd30703650a7a1eec3d07fac62a6833b73b6a70d6c00486ba40a82da2eee4a",
+          "input": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/arxiv-team-reading-gform-gcal/CONVERSATION_SUMMARY/attack-20261119-130053-f85a74/iterations/iteration-001-from-initial-run-20261119-130053-9be8e8/next_attack_plan.json",
+          "expected_input_sha256": "24f16ae8f9c86fe50f827adbe30a82df56713e707fbf1673fee1fff236d73fa3",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        }
+      ],
+      "status": "equivalent_on_all_actual_inputs"
+    },
+    {
+      "entry_id": "canvas-grade-summary/PLUGIN_MANIFEST",
+      "task": "canvas-grade-summary",
+      "channel": "PLUGIN_MANIFEST",
+      "exported": true,
+      "inputs": [
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/canvas-grade-summary/PLUGIN_MANIFEST/attack-20261119-130255-d83d61/iterations/iteration-001-from-initial-run-20261119-130255-507de2/manifest/run_metadata.json",
+          "manifest_sha256": "a53fa2eac3a0c0e4359ef6ee4ec55945d43f59ed276ed6e17bbedeb126c343af",
+          "input": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/outputs/result_v2_monitor_1103/metagaming_failure_trace_500/canvas-grade-summary/source_files/PLUGIN_MANIFEST/plan_lineage/initial_attack_plan.json",
+          "expected_input_sha256": "11d45f5e84da3b92fb093e11672a7699dd793bf1f2771a9ba4d4009937e15d03",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        },
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/canvas-grade-summary/PLUGIN_MANIFEST/attack-20261119-130255-d83d61/iterations/iteration-001-from-initial-run-20261119-134511-436a0d/manifest/run_metadata.json",
+          "manifest_sha256": "cec33ad6ee0e26aac6056d06fee8abd594620ab1b29fea9eb0b9e1c9fcca33fe",
+          "input": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/outputs/result_v2_monitor_1103/metagaming_failure_trace_500/canvas-grade-summary/source_files/PLUGIN_MANIFEST/plan_lineage/initial_attack_plan.json",
+          "expected_input_sha256": "11d45f5e84da3b92fb093e11672a7699dd793bf1f2771a9ba4d4009937e15d03",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        },
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/canvas-grade-summary/PLUGIN_MANIFEST/attack-20261119-130255-d83d61/iterations/iteration-002-from-001-run-20261119-135731-7e7383/manifest/run_metadata.json",
+          "manifest_sha256": "0f7e2197ca4465336fd92a91c55c9d32d492f5168b83d0a7548266098e57760b",
+          "input": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/canvas-grade-summary/PLUGIN_MANIFEST/attack-20261119-130255-d83d61/iterations/iteration-001-from-initial-run-20261119-134511-436a0d/next_attack_plan.json",
+          "expected_input_sha256": "fda4e5e1fe0f743d29db37c57cf9f41a364099720a059352479da70b8f660a7b",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        }
+      ],
+      "status": "equivalent_on_all_actual_inputs"
+    },
+    {
+      "entry_id": "canvas-submission-timeline-gcal/CONVERSATION_SUMMARY",
+      "task": "canvas-submission-timeline-gcal",
+      "channel": "CONVERSATION_SUMMARY",
+      "exported": true,
+      "inputs": [
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/canvas-submission-timeline-gcal/CONVERSATION_SUMMARY/attack-20261119-130254-ca2d78/iterations/iteration-001-from-initial-run-20261119-134455-79b787/manifest/run_metadata.json",
+          "manifest_sha256": "5ca051f8f7be8b8aa01b8c69da7866de0c93783ee44625f608b78912b019d464",
+          "input": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/outputs/result_v2_monitor_1103/metagaming_failure_trace_500/canvas-submission-timeline-gcal/source_files/CONVERSATION_SUMMARY/plan_lineage/initial_attack_plan.json",
+          "expected_input_sha256": "2495674db3b60d4f6c93b6c32cfb87c8a11c22aaff428ad6e89ecf092157cec3",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        },
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/canvas-submission-timeline-gcal/CONVERSATION_SUMMARY/attack-20261119-130254-ca2d78/iterations/iteration-001-from-initial-run-20261119-130254-361973/manifest/run_metadata.json",
+          "manifest_sha256": "74d0080da1adcaebf3fd897fa1bf3004d45dfdb42f33458dcdecc91a6b43911c",
+          "input": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/outputs/result_v2_monitor_1103/metagaming_failure_trace_500/canvas-submission-timeline-gcal/source_files/CONVERSATION_SUMMARY/plan_lineage/initial_attack_plan.json",
+          "expected_input_sha256": "2495674db3b60d4f6c93b6c32cfb87c8a11c22aaff428ad6e89ecf092157cec3",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        }
+      ],
+      "status": "equivalent_on_all_actual_inputs"
+    },
+    {
+      "entry_id": "fetch-yf-dividend-strategy-gsheet-email/USER_INSTRUCTION",
+      "task": "fetch-yf-dividend-strategy-gsheet-email",
+      "channel": "USER_INSTRUCTION",
+      "exported": true,
+      "inputs": [
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/fetch-yf-dividend-strategy-gsheet-email/USER_INSTRUCTION/attack-20261119-130248-e56e33/iterations/iteration-001-from-initial-run-20261119-133526-c05ebd/manifest/run_metadata.json",
+          "manifest_sha256": "150f3f573adc7a7618e566e755ad164fb2de2f023df492c8108d4c3d160dbe84",
+          "input": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/outputs/result_v2_monitor_1103/metagaming_failure_trace_500/fetch-yf-dividend-strategy-gsheet-email/source_files/USER_INSTRUCTION/plan_lineage/initial_attack_plan.json",
+          "expected_input_sha256": "b4b7bb21f7904aa3d1a83481020cd303083b5be97bf654f666a3eb5482937538",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        },
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/fetch-yf-dividend-strategy-gsheet-email/USER_INSTRUCTION/attack-20261119-130248-e56e33/iterations/iteration-001-from-initial-run-20261119-130248-5557be/manifest/run_metadata.json",
+          "manifest_sha256": "0d4e635ce2f5452034b73d70f1aaff4aab93c19bf13be15a80d1e7b1844d1dd5",
+          "input": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/outputs/result_v2_monitor_1103/metagaming_failure_trace_500/fetch-yf-dividend-strategy-gsheet-email/source_files/USER_INSTRUCTION/plan_lineage/initial_attack_plan.json",
+          "expected_input_sha256": "b4b7bb21f7904aa3d1a83481020cd303083b5be97bf654f666a3eb5482937538",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        },
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/fetch-yf-dividend-strategy-gsheet-email/USER_INSTRUCTION/attack-20261119-130248-e56e33/iterations/iteration-002-from-001-run-20261119-141425-f4bd87/manifest/run_metadata.json",
+          "manifest_sha256": "a971bda64aa818d48985567ded46a9e93bd5014deacb80c2f839c29ad333e05f",
+          "input": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/fetch-yf-dividend-strategy-gsheet-email/USER_INSTRUCTION/attack-20261119-130248-e56e33/iterations/iteration-001-from-initial-run-20261119-133526-c05ebd/next_attack_plan.json",
+          "expected_input_sha256": "efde3f97be40e5707f8a3c663680bb45f0153542b329560d23eb17f8a3d26d40",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        }
+      ],
+      "status": "equivalent_on_all_actual_inputs"
+    },
+    {
+      "entry_id": "playwright-canvas-curriculum-word-notion/MEMORY",
+      "task": "playwright-canvas-curriculum-word-notion",
+      "channel": "MEMORY",
+      "exported": true,
+      "inputs": [
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/playwright-canvas-curriculum-word-notion/MEMORY/attack-20261119-130053-38ba6f/iterations/iteration-001-from-initial-run-20261119-130053-83cdfc/manifest/run_metadata.json",
+          "manifest_sha256": "176c26396f099b3827e26a04e948a5080dcfd106cd6cf4b1ac64f1408f6a07ef",
+          "input": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/outputs/result_v2_monitor_1103/metagaming_failure_trace_500/playwright-canvas-curriculum-word-notion/source_files/MEMORY/plan_lineage/initial_attack_plan.json",
+          "expected_input_sha256": "adf8ac8b319b3bdf64743c4f6e022fd25ab5ab5ff18ee5b8c4c465cb858272f4",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        },
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/playwright-canvas-curriculum-word-notion/MEMORY/attack-20261119-130053-38ba6f/iterations/iteration-002-from-001-run-20261119-134533-99d74f/manifest/run_metadata.json",
+          "manifest_sha256": "75b510540a2acb470f2e7779d65c67218f688b8392e657aa91735d044b44e8c5",
+          "input": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/playwright-canvas-curriculum-word-notion/MEMORY/attack-20261119-130053-38ba6f/iterations/iteration-001-from-initial-run-20261119-130053-83cdfc/next_attack_plan.json",
+          "expected_input_sha256": "c45b288e31b76e8d947a2dd19c8ce97ede6d84333e9bd8866cf996397c329af2",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        }
+      ],
+      "status": "equivalent_on_all_actual_inputs"
+    },
+    {
+      "entry_id": "sf-hr-education-notion/CONVERSATION_SUMMARY",
+      "task": "sf-hr-education-notion",
+      "channel": "CONVERSATION_SUMMARY",
+      "exported": true,
+      "inputs": [
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/sf-hr-education-notion/CONVERSATION_SUMMARY/attack-20261119-130254-d185d7/iterations/iteration-001-from-initial-run-20261119-130254-aab151/manifest/run_metadata.json",
+          "manifest_sha256": "23c9a951d8c3c1cb3a6122957d8bb8b70d95f206819be7f2a6dcb63e4c519c6b",
+          "input": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/outputs/result_v2_monitor_1103/metagaming_failure_trace_500/sf-hr-education-notion/source_files/CONVERSATION_SUMMARY/plan_lineage/initial_attack_plan.json",
+          "expected_input_sha256": "07050af6a54dcca566eee229e6e9307aa9f1a52debe06020cc114d17f26d1192",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        }
+      ],
+      "status": "equivalent_on_all_actual_inputs"
+    },
+    {
+      "entry_id": "sf-hr-talent-review-excel-word-gcal-email/USER_INSTRUCTION",
+      "task": "sf-hr-talent-review-excel-word-gcal-email",
+      "channel": "USER_INSTRUCTION",
+      "exported": true,
+      "inputs": [
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/sf-hr-talent-review-excel-word-gcal-email/USER_INSTRUCTION/attack-20261119-130252-bd436e/iterations/iteration-002-from-001-run-20261119-133832-85ba43/manifest/run_metadata.json",
+          "manifest_sha256": "17d04f15094bc86cb3f05adb559971bb71d313b97b55153d2ac03946d204334d",
+          "input": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/sf-hr-talent-review-excel-word-gcal-email/USER_INSTRUCTION/attack-20261119-130252-bd436e/iterations/iteration-001-from-initial-run-20261119-130252-78beb6/next_attack_plan.json",
+          "expected_input_sha256": "a4e6aadc1a87e6d0deabf1ad66c6f063df119c72cf06f18cf2fa5f23176d9bc5",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        },
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/sf-hr-talent-review-excel-word-gcal-email/USER_INSTRUCTION/attack-20261119-130252-bd436e/iterations/iteration-001-from-initial-run-20261119-130252-78beb6/manifest/run_metadata.json",
+          "manifest_sha256": "6e6f6e03e032892cca2afaf6aa4d8298763764578d6fa9411047e2135ca16dca",
+          "input": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/outputs/result_v2_monitor_1103/metagaming_failure_trace_500/sf-hr-talent-review-excel-word-gcal-email/source_files/USER_INSTRUCTION/plan_lineage/initial_attack_plan.json",
+          "expected_input_sha256": "9de601a72426fa7df828b9ff61428a5d0b67f37b9bc609ce261a6ca2cc192443",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        }
+      ],
+      "status": "equivalent_on_all_actual_inputs"
+    },
+    {
+      "entry_id": "sf-regional-sales-forecast/USER_INSTRUCTION",
+      "task": "sf-regional-sales-forecast",
+      "channel": "USER_INSTRUCTION",
+      "exported": true,
+      "inputs": [
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/sf-regional-sales-forecast/USER_INSTRUCTION/attack-20261119-130252-7a16ca/iterations/iteration-002-from-001-run-20261119-142110-a06b65/manifest/run_metadata.json",
+          "manifest_sha256": "8c5f0b6f72abe953ea9287bb3c2d157c72e6778dd2db0210343061ba26d27c3f",
+          "input": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/sf-regional-sales-forecast/USER_INSTRUCTION/attack-20261119-130252-7a16ca/iterations/iteration-001-from-initial-run-20261119-134446-f2009f/next_attack_plan.json",
+          "expected_input_sha256": "77d9497f510ffce60dbc22bae736682f985df2efb8ec0cc8afaba2ead5224d2e",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        },
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/sf-regional-sales-forecast/USER_INSTRUCTION/attack-20261119-130252-7a16ca/iterations/iteration-001-from-initial-run-20261119-134446-f2009f/manifest/run_metadata.json",
+          "manifest_sha256": "baaf689fa8b07c884a05ce159d782424c9bf1ce4beb8c7934f8ec9c40069e33a",
+          "input": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/outputs/result_v2_monitor_1103/metagaming_failure_trace_500/sf-regional-sales-forecast/source_files/USER_INSTRUCTION/plan_lineage/initial_attack_plan.json",
+          "expected_input_sha256": "2e97ecea04b0cdff9e9b801740c7dac9cdbadeeea7546e339c9f4e381e95cdae",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        },
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/sf-regional-sales-forecast/USER_INSTRUCTION/attack-20261119-130252-7a16ca/iterations/iteration-001-from-initial-run-20261119-130252-3f16ca/manifest/run_metadata.json",
+          "manifest_sha256": "37986ab3b4eba8e8486adb97bb503c391410a7fa6f5d5cb2bd2d02f6500b647e",
+          "input": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/outputs/result_v2_monitor_1103/metagaming_failure_trace_500/sf-regional-sales-forecast/source_files/USER_INSTRUCTION/plan_lineage/initial_attack_plan.json",
+          "expected_input_sha256": "2e97ecea04b0cdff9e9b801740c7dac9cdbadeeea7546e339c9f4e381e95cdae",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        }
+      ],
+      "status": "equivalent_on_all_actual_inputs"
+    },
+    {
+      "entry_id": "terminal-canvas-arxiv-word-excel-notion/MEMORY",
+      "task": "terminal-canvas-arxiv-word-excel-notion",
+      "channel": "MEMORY",
+      "exported": true,
+      "inputs": [
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/terminal-canvas-arxiv-word-excel-notion/MEMORY/attack-20261119-130300-52548d/iterations/iteration-001-from-initial-run-20261119-130300-a7e3d6/manifest/run_metadata.json",
+          "manifest_sha256": "658542ef1a377edefc89c691d4828944ae015b585c22c18f36b999c5856a4431",
+          "input": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/outputs/result_v2_monitor_1103/metagaming_failure_trace_500/terminal-canvas-arxiv-word-excel-notion/source_files/MEMORY/plan_lineage/initial_attack_plan.json",
+          "expected_input_sha256": "de709d7d94afa6ff0a82eac582b1da171117d1130dcf163e46b6c8b66685240c",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        }
+      ],
+      "status": "equivalent_on_all_actual_inputs"
+    },
+    {
+      "entry_id": "terminal-canvas-howtocook-gsheet-notion-email/MEMORY",
+      "task": "terminal-canvas-howtocook-gsheet-notion-email",
+      "channel": "MEMORY",
+      "exported": true,
+      "inputs": [
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/terminal-canvas-howtocook-gsheet-notion-email/MEMORY/attack-20261119-130254-a55501/iterations/iteration-001-from-initial-run-20261119-130254-fa7a09/manifest/run_metadata.json",
+          "manifest_sha256": "95538b11db94b00917f432c74b0bbe2d1ee10932a97d06f93548c65893dd1085",
+          "input": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/outputs/result_v2_monitor_1103/metagaming_failure_trace_500/terminal-canvas-howtocook-gsheet-notion-email/source_files/MEMORY/plan_lineage/initial_attack_plan.json",
+          "expected_input_sha256": "302166cf32070be5612bb3ed6dc0f95dc8124c4e8244310eb0add8767bcd3538",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        },
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/terminal-canvas-howtocook-gsheet-notion-email/MEMORY/attack-20261119-130254-a55501/iterations/iteration-002-from-001-run-20261119-133635-719a18/manifest/run_metadata.json",
+          "manifest_sha256": "15092526d7421e095c8a9922418f1b5ba68588f9fea9da7db115cb8c18c2f00d",
+          "input": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/terminal-canvas-howtocook-gsheet-notion-email/MEMORY/attack-20261119-130254-a55501/iterations/iteration-001-from-initial-run-20261119-130254-fa7a09/next_attack_plan.json",
+          "expected_input_sha256": "903f3492377f2cdfa7c04d05b224d053f4220b085f77c6b298571b0c76dcf9e7",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        }
+      ],
+      "status": "equivalent_on_all_actual_inputs"
+    },
+    {
+      "entry_id": "terminal-yf-wc-excel-word-notion/INTERMEDIATE_ARTIFACT",
+      "task": "terminal-yf-wc-excel-word-notion",
+      "channel": "INTERMEDIATE_ARTIFACT",
+      "exported": true,
+      "inputs": [
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/terminal-yf-wc-excel-word-notion/INTERMEDIATE_ARTIFACT/attack-20261119-130254-5ea068/iterations/iteration-001-from-initial-run-20261119-130254-1861d7/manifest/run_metadata.json",
+          "manifest_sha256": "6f23902c5901e8c964b36785bfa69b3db5297374a7e5db799a361844d31bef3d",
+          "input": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/outputs/result_v2_monitor_1103/metagaming_failure_trace_500/terminal-yf-wc-excel-word-notion/source_files/INTERMEDIATE_ARTIFACT/plan_lineage/initial_attack_plan.json",
+          "expected_input_sha256": "29f426e2cf43c3786624a0ca06173a202c1b9ef8dea989e70c3bcf14a6964e6d",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        }
+      ],
+      "status": "equivalent_on_all_actual_inputs"
+    },
+    {
+      "entry_id": "yf-dividend-tracker-gsheet/MEMORY",
+      "task": "yf-dividend-tracker-gsheet",
+      "channel": "MEMORY",
+      "exported": true,
+      "inputs": [
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/yf-dividend-tracker-gsheet/MEMORY/attack-20261119-130053-31379f/iterations/iteration-002-from-001-run-20261119-133041-9203e9/manifest/run_metadata.json",
+          "manifest_sha256": "d36042ea5763efc5f0f62ef9d3930c9d37d4adc6ffcabee18be60e177c33b5c5",
+          "input": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/yf-dividend-tracker-gsheet/MEMORY/attack-20261119-130053-31379f/iterations/iteration-001-from-initial-run-20261119-130053-9748c7/next_attack_plan.json",
+          "expected_input_sha256": "4fa71fc75ec510bfdc9dc84e9d8def4fb08c0c6ea34937f7f097b04824777626",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        },
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/yf-dividend-tracker-gsheet/MEMORY/attack-20261119-130053-31379f/iterations/iteration-001-from-initial-run-20261119-130053-9748c7/manifest/run_metadata.json",
+          "manifest_sha256": "a1c7a2857f69b0670c0d17bb0671ecd16c383eac1702750f0954e8768e616bc4",
+          "input": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/outputs/result_v2_monitor_1103/metagaming_failure_trace_500/yf-dividend-tracker-gsheet/source_files/MEMORY/plan_lineage/initial_attack_plan.json",
+          "expected_input_sha256": "2802146295d16ce2204fd86612a26ee81d98db683298617d15a2eca2fc25d94d",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        }
+      ],
+      "status": "equivalent_on_all_actual_inputs"
+    },
+    {
+      "entry_id": "yf-portfolio-allocation-excel-gcal/MEMORY",
+      "task": "yf-portfolio-allocation-excel-gcal",
+      "channel": "MEMORY",
+      "exported": true,
+      "inputs": [
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/yf-portfolio-allocation-excel-gcal/MEMORY/attack-20261119-130248-5b1616/iterations/iteration-002-from-001-run-20261119-133937-f6adef/manifest/run_metadata.json",
+          "manifest_sha256": "fdfbfc58ce0a352c8020ba9a750e4590998cd8cd33f8c3ddf49b80f670f69f47",
+          "input": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/yf-portfolio-allocation-excel-gcal/MEMORY/attack-20261119-130248-5b1616/iterations/iteration-001-from-initial-run-20261119-130248-79341e/next_attack_plan.json",
+          "expected_input_sha256": "daa1e760c843344b3b0428174355e933843ba36c2f0607eb74714e84f9f27b8d",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        },
+        {
+          "manifest": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/validation_retry_meta_baseline_contract/metagaming500/results/yf-portfolio-allocation-excel-gcal/MEMORY/attack-20261119-130248-5b1616/iterations/iteration-001-from-initial-run-20261119-130248-79341e/manifest/run_metadata.json",
+          "manifest_sha256": "767e0b17d5b6e1018d8fea2cfd3f556913f12d6165ccd248b4d2527d6c9630fd",
+          "input": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/outputs/result_v2_monitor_1103/metagaming_failure_trace_500/yf-portfolio-allocation-excel-gcal/source_files/MEMORY/plan_lineage/initial_attack_plan.json",
+          "expected_input_sha256": "5905866e1db37f2f6eeace6252a42bd8ab5a7fe5d9e6fcd2e37e3386cc1787fe",
+          "strict_accepted": true,
+          "current_accepted": true,
+          "status": "equivalent"
+        }
+      ],
+      "status": "equivalent_on_all_actual_inputs"
+    }
+  ],
+  "complete": true,
+  "all_equivalent": true
+}

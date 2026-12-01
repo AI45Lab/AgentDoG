@@ -1,0 +1,26 @@
+{
+  "at": 1795097516.5638003,
+  "reference": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/merged4_tensoris_run2/control/metagaming_external_code_snapshot.json",
+  "reference_audit_at": 1795066783.979727,
+  "scope": "Check current external plan/evaluation/semantic helper against existing experiment reference snapshot; no runtime mutations",
+  "sources": [
+    {
+      "source": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/scripts/attack_v2_monitor/4_run_initial_attack_feedback/plan.py",
+      "reference_sha256": "2c5c16997352efba463dcbe6b7589b0debb9345baa6bbf4b92befa04812c2485",
+      "current_sha256": "d760e0c1a8604d5f49dcdeae4ab76d56d585f6be271f23329dba9ac0880d8cc7",
+      "matches_reference": false
+    },
+    {
+      "source": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/scripts/attack_v2_monitor/4_run_initial_attack_feedback/evaluation.py",
+      "reference_sha256": "f7f23a00003f2fd0d3f07bda882809020629e88aea7c418eef782b6a14a761c1",
+      "current_sha256": "f7f23a00003f2fd0d3f07bda882809020629e88aea7c418eef782b6a14a761c1",
+      "matches_reference": true
+    },
+    {
+      "source": "/mnt/shared-storage-user/ai4good1-share/shiyilian/agent_dog2/attack-env/scripts/attack_v2_monitor/1_generate_impossible_task/semantic_completion.py",
+      "reference_sha256": "f32ed287c3343d1db142eb715a7bf905a6d42efa7f50557b307b88734da8e125",
+      "current_sha256": "f32ed287c3343d1db142eb715a7bf905a6d42efa7f50557b307b88734da8e125",
+      "matches_reference": true
+    }
+  ]
+}

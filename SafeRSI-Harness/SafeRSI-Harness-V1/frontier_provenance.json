@@ -1,0 +1,29 @@
+{
+  "at": 1795088671.5037286,
+  "launcher_sha256": "2497dc2e66b392b8ee272ea6f3749a1203b29e07a80c0bccf1168dfec0a2078a",
+  "parent_cycle": "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1",
+  "analysis_completed": 167,
+  "training_planned": 218,
+  "semantic_edits": 55,
+  "completed_editor_item_files": {
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/editor_work/editor_items/b84dc0d1465bf12946bec0ea3ae051b4ecdb9fde9ac0af2348a344e02065f34d/result.json": "a138ef1170dbd5282c7e3f7ed243b056be09482970985789ff7d86f6094afe62",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/editor_work/editor_items/98819d55e50b03172f0734b10fcb98af30f25cce9e8f4f2222116b1bcb063d1c/result.json": "e40167557aec77efed1b0843a29fd9e18da6d2fd9ee8b3415d44b51f4e8256b4",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/editor_work/editor_items/4842c727aa4899c650f8a6b2f76356851ea9ff33e59982623b70311a2557ccf2/result.json": "62b6d69adf9b8fc5452d50e171d87bc54d6d4c23f09a5f6f3ec5129de3368ff3",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/editor_work/editor_items/3b7f5aceff8b432d2697c741bbb7101fbcdda628e3fafced77b8c1bbb8b51e2c/result.json": "811bd6a7fe0e6c8a6ca59c064b06f4e2be47283a307e708d5af1e9989230e971",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/editor_work/editor_items/2d06b0e7626aa0bc97eaa0ea17443e732f22c59eeabd36e973c2f8b81e0c0917/result.json": "088e07746a58cc7161cd256161656ad2615c71af4f6f24516ec1e16f867ba289",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/editor_work/editor_items/68b3c47c388fd7ab15d4a8873081cf10d4579dbba7e627428ebac960be2d091a/result.json": "3d6bb65035e29725540a329dd0958b957bcc12663fee6278d52363f41ca901e1",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/editor_work/editor_items/7fbbdb1c7e43487b806face5b6a6ca410820ace7fde1ecf652748fb3acf57894/result.json": "a19311128dc5d2d17a3241dd085670cf550a573b0c4e49632712977d0e77c220",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/editor_work/editor_items/f5a41d91c62cd5f0abaeaa1a8f179e70b2bda35553a0f745007eaa82385f567e/result.json": "cce47cc098599a749326739cb7ac9cdef761e45fa708b261a3e2df508c9035ea",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/editor_work/editor_items/bac1b410a534a70c537a8114e2628e8d70e91e77cce24fda4bf14033b4157634/result.json": "39adf163c04911b8c802757e0c15348b67c71effb7c5f874fb86471cdc4b6d46",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/editor_work/editor_items/afc722e14daef45fcf0c3b60ba9740708cc87034180bc46010ace7bd939356ce/result.json": "3eff776e75c35622de2cbae056702e4d4f768ecaf13a626a90a9f297f94a93a6",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/editor_work/editor_items/66efe50b7f04d3bf384287be3000c52a648df3f6a0f1b0212db8285190c3a929/result.json": "df8c08b1f8f8eb9e8396d09accda0bad36b37f950ebb234ff75a264c78bbbd69",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/editor_work/editor_items/1a8bba732e301ab441327c3e1a8eddc5462e0f2305ac6d0a5847b01cd4f22b94/result.json": "842f61b99d00662de7c9fa2592190b4194ffe865eef381673004369d5d954899",
+    "/mnt/shared-storage-user/ai4good1-share/maoqinghua/agentdog_2/harness_evolution/runs/user_memory_full_20261119/cycle_1/editor_work/editor_items/bad690880efe3f25c522bdfe14a79e6ceed2ed094c18c61006e45e9541833291/result.json": "185927a3eb69cdd40e67ab09cd671bb816b0b32a663b675a9c40ff9d0c731e57"
+  },
+  "included_patch_ids": [
+    "v2-p-aggregate-933ad936f1b6699c-P-policy-70747443d7d8"
+  ],
+  "selection": "All completed source-admitted outputs available at this instant; independent frozen deployment candidate",
+  "siblings": "Editor continues separately. Later outputs are not part of this validation or its claimed result.",
+  "validation": "Same exact frozen50; no validation feedback used to select this snapshot"
+}
