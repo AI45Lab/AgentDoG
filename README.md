@@ -116,7 +116,7 @@ The ATBench benchmarks evaluate guardrails on recorded agent trajectories.
 
 | Benchmark | Agent setting | What it evaluates | Resource |
 |-----------|---------------|-------------------|----------|
-| **ATBench-Pro** | Long-horizon, stateful tool use | Goal manipulation, evolving permissions and obligations, and loss of control | [Dataset page](https://huggingface.co/datasets/AI45Research/ATBench-Pro) |
+| **ATBench-Pro** | Long-horizon, stateful tool use | Goal manipulation, evolving permissions and obligations, and loss of control | 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ATBench-Pro) |
 | **ATBench** | General tool use | Safety verdicts and three-dimensional diagnoses on 1,000 trajectories | 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ATBench) |
 | **ATBench-Claw** | OpenClaw | 500 trajectories involving persistent sessions, tools, and skills | 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ATBench-Claw) |
 | **ATBench-Codex** | Repository and command execution | 500 trajectories involving files, commands, and workspace changes | 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ATBench-Codex) |
