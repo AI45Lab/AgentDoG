@@ -6,7 +6,7 @@
 
 This title is shared by the collection description, model-card headers, GitHub README and project-page heading. The public collection is [AgentDoG2](https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe).
 
-The 21 model repositories have weights, configurations and tokenizers. All 21 model READMEs and both benchmark cards are published on Hugging Face and mirrored in this GitHub directory. The collection contains all 23 resources. ManipulationArena now publishes its complete original package under `release/`, including 888 attack units, execution tools, documentation, checksums and the native Docker runtime archive. ATBench-Pro dataset files remain in preparation. ManipulationArena preserves its original `LICENSE_STATUS.md`; do not infer a blanket license from model weights. Do not reuse the old blanket “models in preparation” statement.
+The 21 model repositories have weights, configurations and tokenizers. All 21 model READMEs and both benchmark cards are published on Hugging Face and mirrored in this GitHub directory. The collection contains all 23 resources. ManipulationArena now publishes its complete original package under `release/`, including 888 attack units, execution tools, documentation, checksums and the native Docker runtime archive. ATBench-Pro publishes its original JSON and a losslessly reversible Viewer mirror containing 918 trajectories (599 safe and 319 unsafe). The manuscript's 1000-case statistics are retained as the paper snapshot, distinct from the current downloaded release. ManipulationArena preserves its original `LICENSE_STATUS.md`; do not infer a blanket license from model weights. Do not reuse the old blanket “models in preparation” statement.
 
 ## Files
 
@@ -30,7 +30,7 @@ Validate metadata, code-block syntax, links, numeric tables, title consistency, 
 
 Use active sections included by the updated Overleaf `main.tex`; the bundled `main.pdf` is stale. Base/Jev/Step tables are in `sections/guard.tex`, benchmark comparisons in `sections/safety_taxonomy.tex` and `sections/agentdog_duet.tex`, and SafeRSI in `sections/agentdog_scenario_validation.tex`.
 
-ATBench-Pro statistics are manuscript-reported, not a finalized human-gold release claim. ManipulationArena has 888 reusable plans and 7×6=42 configurations; preserve turn/step units. Fine-grained diagnosis uses unsafe trajectories. Jev speed ranges depend on benchmark and readout task. SafeRSI V2 is not uniformly better than V1, and safety gains come with measured BFCL utility changes. Keep red-team diagnostic and blue-team aggregates separate where the manuscript differs.
+ATBench-Pro manuscript tables report the original 1000-case snapshot; the downloadable release and HF preview contain 918 records. Availability does not imply an additional human-gold audit. ManipulationArena has 888 reusable plans and 7×6=42 configurations; preserve turn/step units. Fine-grained diagnosis uses unsafe trajectories. Jev speed ranges depend on benchmark and readout task. SafeRSI V2 is not uniformly better than V1, and safety gains come with measured BFCL utility changes. Keep red-team diagnostic and blue-team aggregates separate where the manuscript differs.
 
 The new technical report has no verified public arXiv URL or final BibTeX entry. Do not relabel 1.5 paper IDs as 2.0. Retain checkpoint-specific license declarations; SafeRSI licensing and benchmark terms need explicit maintainer documentation.
 

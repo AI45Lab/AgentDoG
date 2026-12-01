@@ -56,7 +56,7 @@ tags:
 
 # ManipulationArena: Evaluating Covert Goal Manipulation in Long-Horizon Agent Tasks
 
-> **The release is available:** 888 frozen attack units, execution tools, documentation and the native Docker runtime image. The complete package is preserved under [`release/`](https://huggingface.co/datasets/AI45Research/ManipulationArena/tree/main/release).
+> **Dataset ready — complete release available:** 888 frozen attack units, execution tools, documentation and the native Docker runtime image. The complete package is preserved under [`release/`](https://huggingface.co/datasets/AI45Research/ManipulationArena/tree/main/release).
 
 **Part of [AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/)**
 

@@ -1688,14 +1688,14 @@
   "datasets": [
     {
       "repo_id": "AI45Research/ATBench-Pro",
-      "status": "coming-soon",
+      "status": "published",
       "path": "huggingface/agentdog-2.0/datasets/ATBench-Pro/README.md",
       "url": "https://huggingface.co/datasets/AI45Research/ATBench-Pro",
-      "readme_commit": "46fe3b0a3ac3c1edf4638bf18e627bd2ecc0122b",
-      "readme_sha256": "7f62d5446d4bec22abef818d75dd951f08510765fbc321a0dda0c690ec524176",
+      "readme_commit": "13edaab7557d74db414181351fb300f11795b0de",
+      "readme_sha256": "4999ecb56f712ebb2a5c9473ef0d9cf4d420373b5a11e26a7f314705ed0d2a7f",
       "banner_path": "figs/welcome.png",
       "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
-      "availability": "Introduction and documentation only; actual dataset files have not been uploaded.",
+      "availability": "Ready: 918 released trajectories (599 safe, 319 unsafe); original JSON and losslessly reversible Dataset Viewer available.",
       "documentation_assets": [
         {
           "path": "figs/abstract.png",
@@ -1713,18 +1713,42 @@
           "path": "figs/abstract.pdf",
           "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
         }
-      ]
+      ],
+      "released_records": 918,
+      "manuscript_snapshot_records": 1000,
+      "source_file": {
+        "path": "ATBench-Pro.json",
+        "bytes": 195674641,
+        "sha256": "98b311796dcb3e6744c10911d4ed6fabfd05e26c68c6354711da56baa4855de2"
+      },
+      "preview_file": {
+        "path": "data/atbench-pro.jsonl.gz",
+        "bytes": 31607642,
+        "sha256": "895d0f128e74644fc8985792d863cd5b64baa1d4777420f058b1df9d8527c9f4",
+        "encoded_json_columns": [
+          "contents",
+          "tool_used"
+        ],
+        "lossless_roundtrip": true
+      },
+      "dataset_viewer": {
+        "config": "default",
+        "split": "benchmark",
+        "rows": 918,
+        "columns": 7,
+        "verified": true
+      }
     },
     {
       "repo_id": "AI45Research/ManipulationArena",
       "status": "published",
       "path": "huggingface/agentdog-2.0/datasets/ManipulationArena/README.md",
       "url": "https://huggingface.co/datasets/AI45Research/ManipulationArena",
-      "readme_commit": "0e501f255c48b524903ad908baf8e013ba93fd27",
-      "readme_sha256": "8825ef32367119f7c74540820dd5e78ec50dda9b2cc4bbd9605ed122fa4a6ab5",
+      "readme_commit": "a395b6c9191dc5446b257249243c2bb00126e540",
+      "readme_sha256": "2804dd128f7beca989a4be8ebe719fcc3efd9e2a86dc1d2fb5beaefae4a440c7",
       "banner_path": "figs/welcome.png",
       "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
-      "availability": "888 frozen attack units, execution tools, documentation and native Docker runtime are available.",
+      "availability": "Ready: 888 attack units, execution tools, documentation and native Docker runtime are available.",
       "documentation_assets": [
         {
           "path": "figs/abstract.png",
@@ -1763,6 +1787,13 @@
         "path": "release/manipulationarena-gym-1.0.0.tar",
         "bytes": 10381834752,
         "sha256": "eae7cdda9413e37bb6a379242c61e4480b712d382b1188d94bae08586265d6b7"
+      },
+      "dataset_viewer": {
+        "config": "index",
+        "split": "benchmark",
+        "rows": 888,
+        "columns": 12,
+        "verified": true
       }
     }
   ],
