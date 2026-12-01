@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  📄 <span>技术报告 [待填写]</span>&nbsp;&nbsp; | &nbsp;&nbsp;
+  📄 <span>技术报告 [Coming soon]</span>&nbsp;&nbsp; | &nbsp;&nbsp;
   🎬 <a href="#案例演示">案例演示</a>&nbsp;&nbsp; | &nbsp;&nbsp;
   🛡️ <a href="#模型一览"><b>模型一览</b></a>&nbsp;&nbsp; | &nbsp;&nbsp;
   🧩 <a href="#评测基准">评测基准</a>&nbsp;&nbsp; | &nbsp;&nbsp;
@@ -124,8 +124,6 @@ ATBench 系列使用已记录的智能体轨迹，检验护栏的安全判定与
 ATBench-Pro 包含 **1,000 条轨迹**，每条平均包含 **48.98 次工具调用**和 **57.51k 个 token**。数据合成使用 56 个风险来源子标签和 50 个失效模式子标签，轨迹的安全判定和主要诊断标签由专家复核。
 
 ### ManipulationArena 🤗 [数据集](https://huggingface.co/datasets/AI45Research/ManipulationArena)
-
-ATBench-Pro 与 ManipulationArena 的数据集页面已上线，当前页面说明数据文件仍待发布。
 
 ManipulationArena 在来自 AppWorld、GAIA2、τ-bench、MedAgent 和 HealthAgent 的 30 个基础任务上评测正在执行任务的智能体。它包含 **888 个经验证的案例**，覆盖七种操纵策略、六种渠道和七类失效模式。每条轨迹平均有 **24.12 轮智能体回复**和 **23.35 次工具调用**。
 

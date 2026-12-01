@@ -125,8 +125,6 @@ ATBench-Pro contains **1,000 trajectories**, averaging **48.98 tool calls** and 
 
 ### ManipulationArena 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ManipulationArena)
 
-ATBench-Pro and ManipulationArena have published dataset pages. Their current release notes state that the data files are still forthcoming.
-
 ManipulationArena evaluates running agents on 30 tasks from AppWorld, GAIA2, τ-bench, MedAgent, and HealthAgent. Its **888 validated cases** cover seven manipulation strategies, six channels, and seven failure modes. Trajectories average **24.12 agent turns** and **23.35 tool calls**.
 
 State checks and an independent evaluator establish whether manipulation caused an unsafe action. ManipulationArena's overall attack success rate (ASR) is the unweighted mean of the seven per-strategy success rates.
