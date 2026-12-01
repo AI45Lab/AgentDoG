@@ -11,7 +11,7 @@
   <a href="README.zh-CN.md" lang="zh-CN">简体中文</a>
 </p>
 
-Visit our Hugging Face or ModelScope organization (click links above), search checkpoints with names starting with `AgentDoG-`, and you will find all you need! Enjoy!
+Visit our Hugging Face organization (click links above), search checkpoints with names starting with `AgentDoG-`, and you will find all you need! Enjoy!
 
 # AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks
 
