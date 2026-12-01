@@ -12,12 +12,6 @@
 </p>
 
 <p align="center">
-  🎬 <a href="#demos">Demos</a>&nbsp;&nbsp; | &nbsp;&nbsp;
-  🛡️ <a href="#model-zoo"><b>Model Zoo</b></a>&nbsp;&nbsp; | &nbsp;&nbsp;
-  🧩 <a href="#benchmarks">Benchmarks</a>&nbsp;&nbsp; | &nbsp;&nbsp;
-  📊 <a href="#evaluation">Results</a>&nbsp;&nbsp; | &nbsp;&nbsp;
-  🚀 <a href="examples/getting_started_v2.md">Getting Started</a>&nbsp;&nbsp; | &nbsp;&nbsp;
-  🐙 <a href="https://github.com/AI45Lab/AgentDoG">GitHub</a>&nbsp;&nbsp; | &nbsp;&nbsp;
   <a href="README.zh-CN.md" lang="zh-CN">简体中文</a>
 </p>
 
