@@ -347,34 +347,6 @@ section {
   font-size: 1.1rem;
 }
 
-/* ==================== SOTA Highlight Section ==================== */
-.sota-highlight {
-  padding: 60px 0;
-  background: var(--bg-primary);
-}
-
-.sota-images-vertical {
-  display: flex;
-  flex-direction: column;
-  gap: 32px;
-  margin-top: 32px;
-  max-width: 900px;
-  margin-left: auto;
-  margin-right: auto;
-}
-
-.sota-image {
-  border-radius: 12px;
-  overflow: hidden;
-  border: 1px solid var(--border-color);
-  background: var(--bg-card);
-}
-
-.sota-image img {
-  width: 100%;
-  display: block;
-}
-
 /* ==================== Abstract Section ==================== */
 .abstract {
   background: var(--bg-secondary);

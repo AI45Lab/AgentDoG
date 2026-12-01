@@ -7,7 +7,7 @@
   📄 <a href="https://arxiv.org/pdf/2601.18491">AgentDoG 1.0 Technical Report</a>&nbsp;&nbsp; | &nbsp;&nbsp;
   📄 <a href="https://arxiv.org/pdf/2605.29801">AgentDoG 1.5 Technical Report</a>&nbsp;&nbsp; | &nbsp;&nbsp;
   📄 <a href="https://arxiv.org/pdf/2611.41434">AgentDoG2 Technical Report</a>&nbsp;&nbsp; | &nbsp;&nbsp;
-  🌐 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/">Project Page</a>&nbsp;&nbsp; | &nbsp;&nbsp;
+  🌐 <a href="https://ai45lab.github.io/AgentDoG/v2/">Project Page</a>&nbsp;&nbsp; | &nbsp;&nbsp;
   <a href="README.zh-CN.md" lang="zh-CN">简体中文</a>
 </p>
 
