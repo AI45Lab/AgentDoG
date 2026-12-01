@@ -207,10 +207,10 @@ This section covers deploying evolved harness patches from the SafeRSI (Safe Red
 
 ### Deploy an Evolved Harness
 
-The champion release packages are available under `SafeRSI-Harness-V1/` and `SafeRSI-Harness-V2/` in this repository.
+The champion release packages are available under `SafeRSI-Harness/SafeRSI-Harness-V1/` and `SafeRSI-Harness/SafeRSI-Harness-V2/` in this repository.
 
 ```bash
-cd SafeRSI-Harness-V2/
+cd SafeRSI-Harness/SafeRSI-Harness-V2/
 
 # Verify integrity
 sha256sum -c SHA256SUMS

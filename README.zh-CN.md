@@ -76,8 +76,8 @@ Jev **4B-U** 是使用 1.5 统一检查点训练的二分类变体。上表列�
 | --- | --- | ---: | --- |
 | SafeRSI-27B-V1 | 策略模型 | 27B | [Hugging Face](https://huggingface.co/AI45Research/SafeRSI-27B-V1) |
 | SafeRSI-27B-V2 | 策略模型 | 27B | [Hugging Face](https://huggingface.co/AI45Research/SafeRSI-27B-V2) |
-| SafeRSI Harness V1 | 执行框架代码 | — | [GitHub](https://github.com/Qin-Roy/AgentDoG/tree/main/SafeRSI-Harness-V1) |
-| SafeRSI Harness V2 | 执行框架代码 | — | [GitHub](https://github.com/Qin-Roy/AgentDoG/tree/main/SafeRSI-Harness-V2) |
+| SafeRSI Harness V1 | 执行框架代码 | — | [GitHub](https://github.com/Qin-Roy/AgentDoG/tree/main/SafeRSI-Harness/SafeRSI-Harness-V1) |
+| SafeRSI Harness V2 | 执行框架代码 | — | [GitHub](https://github.com/Qin-Roy/AgentDoG/tree/main/SafeRSI-Harness/SafeRSI-Harness-V2) |
 
 ### 历史版本
 
@@ -272,10 +272,11 @@ AgentDoG/
 │   └── README.md
 ├── README.md
 ├── README.zh-CN.md
-├── SafeRSI-Harness-V1/
-│   └── README.md
-├── SafeRSI-Harness-V2/
-│   └── README.md
+├── SafeRSI-Harness/
+│   ├── SafeRSI-Harness-V1/
+│   │   └── README.md
+│   └── SafeRSI-Harness-V2/
+│       └── README.md
 ├── docs/
 │   ├── figures/
 │   ├── index.html

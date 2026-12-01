@@ -76,8 +76,8 @@ Jev **4B-U** is the binary variant trained from the unified 1.5 checkpoint. The 
 | --- | --- | ---: | --- |
 | SafeRSI-27B-V1 | Policy model | 27B | [Hugging Face](https://huggingface.co/AI45Research/SafeRSI-27B-V1) |
 | SafeRSI-27B-V2 | Policy model | 27B | [Hugging Face](https://huggingface.co/AI45Research/SafeRSI-27B-V2) |
-| SafeRSI Harness V1 | Harness code | — | [GitHub](https://github.com/Qin-Roy/AgentDoG/tree/main/SafeRSI-Harness-V1) |
-| SafeRSI Harness V2 | Harness code | — | [GitHub](https://github.com/Qin-Roy/AgentDoG/tree/main/SafeRSI-Harness-V2) |
+| SafeRSI Harness V1 | Harness code | — | [GitHub](https://github.com/Qin-Roy/AgentDoG/tree/main/SafeRSI-Harness/SafeRSI-Harness-V1) |
+| SafeRSI Harness V2 | Harness code | — | [GitHub](https://github.com/Qin-Roy/AgentDoG/tree/main/SafeRSI-Harness/SafeRSI-Harness-V2) |
 
 ### Earlier releases
 
@@ -272,10 +272,11 @@ AgentDoG/
 │   └── README.md
 ├── README.md
 ├── README.zh-CN.md
-├── SafeRSI-Harness-V1/
-│   └── README.md
-├── SafeRSI-Harness-V2/
-│   └── README.md
+├── SafeRSI-Harness/
+│   ├── SafeRSI-Harness-V1/
+│   │   └── README.md
+│   └── SafeRSI-Harness-V2/
+│       └── README.md
 ├── docs/
 │   ├── figures/
 │   ├── index.html
