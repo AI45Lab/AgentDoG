@@ -6,7 +6,7 @@
   🤗 <a href="https://huggingface.co/collections/AI45Research/agentdog2"><b>Hugging Face</b></a>&nbsp;&nbsp; | &nbsp;&nbsp;
   📄 <a href="https://arxiv.org/pdf/2601.18491">AgentDoG 1.0 Technical Report</a>&nbsp;&nbsp; | &nbsp;&nbsp;
   📄 <a href="https://arxiv.org/pdf/2605.29801">AgentDoG 1.5 Technical Report</a>&nbsp;&nbsp; | &nbsp;&nbsp;
-  📄 <span>AgentDoG2 Technical Report [Coming soon]</span>&nbsp;&nbsp; | &nbsp;&nbsp;
+  📄 <a href="https://arxiv.org/pdf/2611.41434">AgentDoG2 Technical Report</a>&nbsp;&nbsp; | &nbsp;&nbsp;
   🌐 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/">Project Page</a>&nbsp;&nbsp; | &nbsp;&nbsp;
   <a href="README.zh-CN.md" lang="zh-CN">简体中文</a>
 </p>
@@ -17,7 +17,7 @@ Visit our Hugging Face organization (click links above), search checkpoints with
 
 ## News
 
-- `2026.11.30` · We released **AgentDoG2** for long-horizon agent safety, together with ATBench-Pro and ManipulationArena. [Technical report]
+- `2026.11.30` · We released **AgentDoG2** for long-horizon agent safety, together with ATBench-Pro and ManipulationArena. [Technical report](https://arxiv.org/pdf/2611.41434)
 - `2026/05/28` · AgentDoG 1.5 added lightweight alignment and an OpenClaw guardrail. [Technical report](https://arxiv.org/abs/2605.29801)
 - `2026/04/16` · We released ATBench-Claw and ATBench-Codex. [Technical report](https://arxiv.org/abs/2604.14858)
 - `2026/04/02` · The ATBench paper introduced the trajectory-level safety benchmark. [Benchmark paper](https://arxiv.org/abs/2604.02022)
