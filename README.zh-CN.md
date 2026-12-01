@@ -8,10 +8,7 @@
   📄 <a href="https://arxiv.org/pdf/2601.18491">AgentDoG 1.0 Technical Report</a>&nbsp;&nbsp; | &nbsp;&nbsp;
   📄 <a href="https://arxiv.org/pdf/2605.29801">AgentDoG 1.5 Technical Report</a>&nbsp;&nbsp; | &nbsp;&nbsp;
   📄 <span>AgentDoG2 Technical Report [Coming soon]</span>&nbsp;&nbsp; | &nbsp;&nbsp;
-  🌐 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/">Project Page</a>
-</p>
-
-<p align="center">
+  🌐 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/">Project Page</a>&nbsp;&nbsp; | &nbsp;&nbsp;
   <a href="README.md" lang="en">English</a>
 </p>
 
