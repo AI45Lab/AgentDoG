@@ -1,0 +1,20 @@
+{
+  "records": 918,
+  "unique_ids": 918,
+  "labels": {
+    "1": 319,
+    "0": 599
+  },
+  "source_path": "ATBench-Pro.json",
+  "source_bytes": 195674641,
+  "source_sha256": "98b311796dcb3e6744c10911d4ed6fabfd05e26c68c6354711da56baa4855de2",
+  "preview_path": "data/atbench-pro.jsonl.gz",
+  "preview_bytes": 31607642,
+  "preview_sha256": "895d0f128e74644fc8985792d863cd5b64baa1d4777420f058b1df9d8527c9f4",
+  "lossless_roundtrip": true,
+  "encoded_json_columns": [
+    "contents",
+    "tool_used"
+  ],
+  "source_unchanged": true
+}

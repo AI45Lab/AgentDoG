@@ -1,0 +1,14 @@
+AgentDoG scenario demos — media credits
+
+Music: Nield Grohm Hanging 1
+Artist: Eugenio Mininni
+Source: Mixkit, track 538
+License: Mixkit Stock Music Free License
+https://mixkit.co/license/#musicFree
+Track collection: https://mixkit.co/free-stock-music/world-fusion/
+
+The supplied music license permits use on websites; attribution is optional.
+The original supplied license record is retained as MUSIC-LICENSE.md.
+
+Video: AgentDoG Team. Reconstructed from real agent traces.
+Selected sensitive details are redacted; displayed records are illustrative.
