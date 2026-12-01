@@ -15,6 +15,8 @@
   <a href="README.md" lang="en">English</a>
 </p>
 
+访问我们的 Hugging Face 或 ModelScope 组织主页（点击上方链接），搜索名称以 `AgentDoG-` 开头的检查点，即可找到所需资源！欢迎使用！
+
 # AgentDoG2 · 面向长程智能体任务中新兴风险的高效对齐框架
 
 ## 项目动态
