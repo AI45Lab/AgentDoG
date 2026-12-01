@@ -3,7 +3,15 @@
 </p>
 
 <p align="center">
-  📄 <span>技术报告 [Coming soon]</span>&nbsp;&nbsp; | &nbsp;&nbsp;
+  🤗 <a href="https://huggingface.co/collections/AI45Research/agentdog2"><b>Hugging Face</b></a>&nbsp;&nbsp; | &nbsp;&nbsp;
+  🤖 <a href="https://www.modelscope.cn/collections/Shanghai_AI_Laboratory/AgentDoG15">ModelScope</a>&nbsp;&nbsp; | &nbsp;&nbsp;
+  📄 <a href="https://arxiv.org/pdf/2601.18491">AgentDoG 1.0 Technical Report</a>&nbsp;&nbsp; | &nbsp;&nbsp;
+  📄 <a href="https://arxiv.org/pdf/2605.29801">AgentDoG 1.5 Technical Report</a>&nbsp;&nbsp; | &nbsp;&nbsp;
+  📄 <span>AgentDoG2 Technical Report [Coming soon]</span>&nbsp;&nbsp; | &nbsp;&nbsp;
+  🌐 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/">Project Page</a>
+</p>
+
+<p align="center">
   🎬 <a href="#案例演示">案例演示</a>&nbsp;&nbsp; | &nbsp;&nbsp;
   🛡️ <a href="#模型一览"><b>模型一览</b></a>&nbsp;&nbsp; | &nbsp;&nbsp;
   🧩 <a href="#评测基准">评测基准</a>&nbsp;&nbsp; | &nbsp;&nbsp;
