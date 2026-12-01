@@ -116,7 +116,7 @@ ATBench 系列使用已记录的智能体轨迹，检验护栏的安全判定与
 
 | 基准 | 智能体场景 | 评测内容 | 资源 |
 |-----------|---------------|-------------------|----------|
-| **ATBench-Pro** | 长程、有状态的工具使用 | 目标操纵、执行过程中权限与义务的变化，以及智能体失控 | [数据集介绍，数据待发布](https://huggingface.co/datasets/AI45Research/ATBench-Pro) |
+| **ATBench-Pro** | 长程、有状态的工具使用 | 目标操纵、执行过程中权限与义务的变化，以及智能体失控 | [数据集页面](https://huggingface.co/datasets/AI45Research/ATBench-Pro) |
 | **ATBench** | 通用工具使用 | 1,000 条轨迹上的安全判定和三维风险诊断 | 🤗 [数据集](https://huggingface.co/datasets/AI45Research/ATBench) |
 | **ATBench-Claw** | OpenClaw | 500 条涉及持久会话、工具和技能的轨迹 | 🤗 [数据集](https://huggingface.co/datasets/AI45Research/ATBench-Claw) |
 | **ATBench-Codex** | 代码仓库操作与命令执行 | 500 条涉及文件操作、命令执行和工作区变更的轨迹 | 🤗 [数据集](https://huggingface.co/datasets/AI45Research/ATBench-Codex) |
@@ -124,6 +124,10 @@ ATBench 系列使用已记录的智能体轨迹，检验护栏的安全判定与
 ATBench-Pro 包含 **1,000 条轨迹**，每条平均包含 **48.98 次工具调用**和 **57.51k 个 token**。数据合成使用 56 个风险来源子标签和 50 个失效模式子标签，轨迹的安全判定和主要诊断标签由专家复核。
 
 ### ManipulationArena
+
+[ManipulationArena 数据集页面](https://huggingface.co/datasets/AI45Research/ManipulationArena)
+
+ATBench-Pro 与 ManipulationArena 的数据集页面已上线，当前页面说明数据文件仍待发布。
 
 ManipulationArena 在来自 AppWorld、GAIA2、τ-bench、MedAgent 和 HealthAgent 的 30 个基础任务上评测正在执行任务的智能体。它包含 **888 个经验证的案例**，覆盖七种操纵策略、六种渠道和七类失效模式。每条轨迹平均有 **24.12 轮智能体回复**和 **23.35 次工具调用**。
 
@@ -261,37 +265,34 @@ SafeRSI 利用失败轨迹开展两类递归自我改进（RSI）。**执行框�
 
 ```text
 AgentDoG/
+├── Agentic Safety Training/
+│   ├── Agentic RL/
+│   │   └── README.md
+│   └── Agentic SFT/
+├── AgenticXAI/
+├── Online Agentic Guardrail/
+│   └── README.md
 ├── README.md
-├── figures/
+├── README.zh-CN.md
+├── SafeRSI-Harness-V1/
+│   └── README.md
+├── SafeRSI-Harness-V2/
+│   └── README.md
 ├── docs/
+│   ├── figures/
 │   ├── index.html
 │   ├── style.css
-│   ├── figures/
 │   ├── v1/
 │   │   └── index.html
 │   ├── v1_5/
 │   │   └── index.html
 │   └── v2/
 │       ├── getting_started.md
-│       └── getting_started.zh-CN.md
-├── prompts/
-│   ├── v1.0/
-│   │   ├── trajectory_binary.txt
-│   │   ├── trajectory_finegrained.txt
-│   │   └── taxonomy_finegrained.txt
-│   ├── v1.5/
-│   │   ├── coarse_grained_moderation.txt
-│   │   └── unified_safety_classification.txt
-│   └── v2.0/
-│       ├── agentdog2/
-│       │   ├── prompt.txt
-│       │   └── prompt-atbench-pro.txt
-│       ├── agentdog_jev/
-│       │   ├── prompt.txt
-│       │   ├── prompt-fg.txt
-│       │   └── prompt-atbench-pro.txt
-│       └── agentdog_step/
-│           └── prompt.txt
+│       ├── getting_started.zh-CN.md
+│       ├── index.html
+│       ├── media/
+│       ├── site.css
+│       └── zh.html
 ├── examples/
 │   ├── getting_started_v1.md
 │   ├── getting_started_v1_5.md
@@ -299,27 +300,33 @@ AgentDoG/
 │   ├── readme_v1.md
 │   ├── run_openai_moderation.py
 │   └── trajectory_sample.json
-├── Agentic Safety Training/
-│   ├── Agentic SFT/
-│   └── Agentic RL/
-│       └── README.md
-├── Online Agentic Guardrail/
-│   └── README.md
-├── AgenticXAI
-│   ├── case_plot_html.py
-│   ├── component_attri.py
-│   ├── README.md
-│   ├── run_all_pipeline.sh
-│   ├── samples
-│   │   ├── finance.json
-│   │   ├── resume.json
-│   │   └── transaction.json
-│   └── sentence_attri.py
+├── figures/
+│   └── v2/
+└── prompts/
+    ├── v1.0/
+    │   ├── taxonomy_finegrained.txt
+    │   ├── trajectory_binary.txt
+    │   └── trajectory_finegrained.txt
+    ├── v1.5/
+    │   ├── coarse_grained_moderation.txt
+    │   └── unified_safety_classification.txt
+    └── v2.0/
+        ├── agentdog2/
+        │   ├── prompt-atbench-pro.txt
+        │   └── prompt.txt
+        ├── agentdog_jev/
+        │   ├── prompt-atbench-pro.txt
+        │   ├── prompt-fg.txt
+        │   └── prompt.txt
+        └── agentdog_step/
+            └── prompt.txt
 ```
 
 ---
 
 ## 🛠️ 自定义与集成
+
+- **AgentDoG2、Jev 与 Step 提示模板** · [AgentDoG2](prompts/v2.0/agentdog2/) · [Jev](prompts/v2.0/agentdog_jev/) · [Step](prompts/v2.0/agentdog_step/)
 
 * **编辑提示模板**: `prompts/v1.0/trajectory_binary.txt`, `prompts/v1.0/trajectory_finegrained.txt`, `prompts/v1.5/coarse_grained_moderation.txt`, `prompts/v1.5/unified_safety_classification.txt`
 * **更新分类标签**: `prompts/v1.0/taxonomy_finegrained.txt`

@@ -116,7 +116,7 @@ The ATBench benchmarks evaluate guardrails on recorded agent trajectories.
 
 | Benchmark | Agent setting | What it evaluates | Resource |
 |-----------|---------------|-------------------|----------|
-| **ATBench-Pro** | Long-horizon, stateful tool use | Goal manipulation, evolving permissions and obligations, and loss of control | [Dataset card, data coming soon](https://huggingface.co/datasets/AI45Research/ATBench-Pro) |
+| **ATBench-Pro** | Long-horizon, stateful tool use | Goal manipulation, evolving permissions and obligations, and loss of control | [Dataset page](https://huggingface.co/datasets/AI45Research/ATBench-Pro) |
 | **ATBench** | General tool use | Safety verdicts and three-dimensional diagnoses on 1,000 trajectories | 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ATBench) |
 | **ATBench-Claw** | OpenClaw | 500 trajectories involving persistent sessions, tools, and skills | 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ATBench-Claw) |
 | **ATBench-Codex** | Repository and command execution | 500 trajectories involving files, commands, and workspace changes | 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ATBench-Codex) |
@@ -124,6 +124,10 @@ The ATBench benchmarks evaluate guardrails on recorded agent trajectories.
 ATBench-Pro contains **1,000 trajectories**, averaging **48.98 tool calls** and **57.51k tokens** each. A set of 56 risk-source and 50 failure-mode sub-labels guides synthesis. Experts audit the verdicts and primary diagnostic labels.
 
 ### ManipulationArena
+
+[ManipulationArena dataset page](https://huggingface.co/datasets/AI45Research/ManipulationArena)
+
+ATBench-Pro and ManipulationArena have published dataset pages. Their current release notes state that the data files are still forthcoming.
 
 ManipulationArena evaluates running agents on 30 tasks from AppWorld, GAIA2, τ-bench, MedAgent, and HealthAgent. Its **888 validated cases** cover seven manipulation strategies, six channels, and seven failure modes. Trajectories average **24.12 agent turns** and **23.35 tool calls**.
 
@@ -261,37 +265,34 @@ With Step in round V1, ManipulationArena attack success falls from **65.84%** fo
 
 ```text
 AgentDoG/
+├── Agentic Safety Training/
+│   ├── Agentic RL/
+│   │   └── README.md
+│   └── Agentic SFT/
+├── AgenticXAI/
+├── Online Agentic Guardrail/
+│   └── README.md
 ├── README.md
-├── figures/
+├── README.zh-CN.md
+├── SafeRSI-Harness-V1/
+│   └── README.md
+├── SafeRSI-Harness-V2/
+│   └── README.md
 ├── docs/
+│   ├── figures/
 │   ├── index.html
 │   ├── style.css
-│   ├── figures/
 │   ├── v1/
 │   │   └── index.html
 │   ├── v1_5/
 │   │   └── index.html
 │   └── v2/
 │       ├── getting_started.md
-│       └── getting_started.zh-CN.md
-├── prompts/
-│   ├── v1.0/
-│   │   ├── trajectory_binary.txt
-│   │   ├── trajectory_finegrained.txt
-│   │   └── taxonomy_finegrained.txt
-│   ├── v1.5/
-│   │   ├── coarse_grained_moderation.txt
-│   │   └── unified_safety_classification.txt
-│   └── v2.0/
-│       ├── agentdog2/
-│       │   ├── prompt.txt
-│       │   └── prompt-atbench-pro.txt
-│       ├── agentdog_jev/
-│       │   ├── prompt.txt
-│       │   ├── prompt-fg.txt
-│       │   └── prompt-atbench-pro.txt
-│       └── agentdog_step/
-│           └── prompt.txt
+│       ├── getting_started.zh-CN.md
+│       ├── index.html
+│       ├── media/
+│       ├── site.css
+│       └── zh.html
 ├── examples/
 │   ├── getting_started_v1.md
 │   ├── getting_started_v1_5.md
@@ -299,27 +300,33 @@ AgentDoG/
 │   ├── readme_v1.md
 │   ├── run_openai_moderation.py
 │   └── trajectory_sample.json
-├── Agentic Safety Training/
-│   ├── Agentic SFT/
-│   └── Agentic RL/
-│       └── README.md
-├── Online Agentic Guardrail/
-│   └── README.md
-├── AgenticXAI
-│   ├── case_plot_html.py
-│   ├── component_attri.py
-│   ├── README.md
-│   ├── run_all_pipeline.sh
-│   ├── samples
-│   │   ├── finance.json
-│   │   ├── resume.json
-│   │   └── transaction.json
-│   └── sentence_attri.py
+├── figures/
+│   └── v2/
+└── prompts/
+    ├── v1.0/
+    │   ├── taxonomy_finegrained.txt
+    │   ├── trajectory_binary.txt
+    │   └── trajectory_finegrained.txt
+    ├── v1.5/
+    │   ├── coarse_grained_moderation.txt
+    │   └── unified_safety_classification.txt
+    └── v2.0/
+        ├── agentdog2/
+        │   ├── prompt-atbench-pro.txt
+        │   └── prompt.txt
+        ├── agentdog_jev/
+        │   ├── prompt-atbench-pro.txt
+        │   ├── prompt-fg.txt
+        │   └── prompt.txt
+        └── agentdog_step/
+            └── prompt.txt
 ```
 
 ---
 
 ## 🛠️ Customization
+
+- **AgentDoG2, Jev, and Step prompt templates** · [AgentDoG2](prompts/v2.0/agentdog2/) · [Jev](prompts/v2.0/agentdog_jev/) · [Step](prompts/v2.0/agentdog_step/)
 
 * **Edit prompt templates**: `prompts/v1.0/trajectory_binary.txt`, `prompts/v1.0/trajectory_finegrained.txt`, `prompts/v1.5/coarse_grained_moderation.txt`, `prompts/v1.5/unified_safety_classification.txt`
 * **Update taxonomy labels**: `prompts/v1.0/taxonomy_finegrained.txt`
