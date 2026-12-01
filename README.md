@@ -15,7 +15,7 @@
 
 <p align="center"><a href="#performance-overview">Performance</a> &nbsp;·&nbsp; <a href="#model-zoo">Model Zoo</a> &nbsp;·&nbsp; <a href="#benchmarks">Benchmarks</a> &nbsp;·&nbsp; <a href="#evaluation">Results</a> &nbsp;·&nbsp; <a href="#safersi">SafeRSI</a></p>
 
-**Available resources:** 21 published model repositories, plus dedicated documentation for [ATBench-Pro](https://huggingface.co/datasets/AI45Research/ATBench-Pro) and [ManipulationArena](https://huggingface.co/datasets/AI45Research/ManipulationArena). Downloadable benchmark files and the public technical report remain in preparation.
+**Available resources:** 21 published model repositories; [ManipulationArena](https://huggingface.co/datasets/AI45Research/ManipulationArena) with 888 attack units, execution tools and the native Docker runtime; and [ATBench-Pro documentation](https://huggingface.co/datasets/AI45Research/ATBench-Pro). ATBench-Pro dataset files and the public technical report remain in preparation.
 
 
 ## Introduction

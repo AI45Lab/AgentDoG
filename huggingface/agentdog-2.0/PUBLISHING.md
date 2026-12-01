@@ -6,7 +6,7 @@
 
 This title is shared by the collection description, model-card headers, GitHub README and project-page heading. The public collection is [AgentDoG2](https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe).
 
-The 21 model repositories have weights, configurations and tokenizers. All 21 model READMEs and both benchmark cards are published on Hugging Face and mirrored in this GitHub directory. The collection contains all 23 resources. Dataset files, packaged splits/schema and data-specific licenses remain in preparation. Do not reuse the old blanket “models in preparation” statement.
+The 21 model repositories have weights, configurations and tokenizers. All 21 model READMEs and both benchmark cards are published on Hugging Face and mirrored in this GitHub directory. The collection contains all 23 resources. ManipulationArena now publishes its complete original package under `release/`, including 888 attack units, execution tools, documentation, checksums and the native Docker runtime archive. ATBench-Pro dataset files remain in preparation. ManipulationArena preserves its original `LICENSE_STATUS.md`; do not infer a blanket license from model weights. Do not reuse the old blanket “models in preparation” statement.
 
 ## Files
 
@@ -46,3 +46,8 @@ Keep real checkpoint Quickstarts and checkpoint-specific license metadata. The o
 Keep the compact welcome image at the top. Display `figs/abstract.png` in Performance Overview immediately after Introduction and provide `figs/abstract.pdf` as a full-resolution link. This main figure covers ATBench API cost, binary-decision latency and fine-grained diagnosis; do not present its configuration-specific speedup as a universal result.
 
 All body figures are packaged in each HF repository and referenced with `./figs/...`, rather than hotlinked to GitHub Pages. Shared source assets and provenance are in `figs/` and `figs/source-manifest.json`. The method overview includes the contrastive data engine, Jev inference, Step construction and SafeRSI harness/policy evolution. Full baseline and Jev tables use collapsible sections. Usage examples follow actual repository prompts and mappings, and are labeled as illustrative where they are not measured model traces.
+
+
+## ManipulationArena release integrity
+
+Preserve the original release under the HF `release/` prefix, including its own README and `SHA256SUMS`. The HF root README and figures are separate. The uploader cache belongs in the parent staging directory, outside `release/`, since the source validator rejects additional files. The full package has 3143 files and 10485736991 bytes; the native Docker archive has 10381834752 bytes and SHA-256 `eae7cdda9413e37bb6a379242c61e4480b712d382b1188d94bae08586265d6b7`. Verify uploads using the pinned HF commit, file sizes and LFS SHA-256 or Git blob SHA-1. The preview uses the supplied CSV execution index (888 rows) rather than auto-detecting every JSON structure.

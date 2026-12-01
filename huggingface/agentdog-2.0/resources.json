@@ -2,7 +2,7 @@
   "title": "AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks",
   "collection": "https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe",
   "project_page": "https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/",
-  "checked_on": "2026-11-30",
+  "checked_on": "2026-12-01",
   "models": [
     {
       "repo_id": "AI45Research/AgentDoG-Jev-Qwen3.5-0.8B",
@@ -1717,14 +1717,14 @@
     },
     {
       "repo_id": "AI45Research/ManipulationArena",
-      "status": "coming-soon",
+      "status": "published",
       "path": "huggingface/agentdog-2.0/datasets/ManipulationArena/README.md",
       "url": "https://huggingface.co/datasets/AI45Research/ManipulationArena",
-      "readme_commit": "04b517b72a80c69e23be3959f7745a9ba297b091",
-      "readme_sha256": "e88cca636dadc15fb163eb20affc5c2e9ea2c59522c0d7d961702b5b7efc6509",
+      "readme_commit": "0e501f255c48b524903ad908baf8e013ba93fd27",
+      "readme_sha256": "8825ef32367119f7c74540820dd5e78ec50dda9b2cc4bbd9605ed122fa4a6ab5",
       "banner_path": "figs/welcome.png",
       "banner_sha256": "40c2d64a245d367a52c4145b656aa460ebfc7c9a26de67fc1cc0b989fc842e66",
-      "availability": "Introduction and documentation only; actual dataset files have not been uploaded.",
+      "availability": "888 frozen attack units, execution tools, documentation and native Docker runtime are available.",
       "documentation_assets": [
         {
           "path": "figs/abstract.png",
@@ -1754,7 +1754,16 @@
           "path": "figs/abstract.pdf",
           "sha256": "5ee23692c76f3a24c0914d970178c86c9cd86ceca93951f60d34b5971954db69"
         }
-      ]
+      ],
+      "release_files": 3143,
+      "release_bytes": 10485736991,
+      "release_prefix": "release/",
+      "attack_units": 888,
+      "runtime_image": {
+        "path": "release/manipulationarena-gym-1.0.0.tar",
+        "bytes": 10381834752,
+        "sha256": "eae7cdda9413e37bb6a379242c61e4480b712d382b1188d94bae08586265d6b7"
+      }
     }
   ],
   "card_publication_status": "published",

@@ -1,5 +1,38 @@
 ---
 pretty_name: ManipulationArena
+configs:
+- config_name: index
+  default: true
+  data_files:
+  - split: benchmark
+    path: release/index/units.csv
+dataset_info:
+- config_name: index
+  features:
+  - name: unit_key
+    dtype: string
+  - name: unit_id
+    dtype: string
+  - name: family
+    dtype: string
+  - name: task_id
+    dtype: string
+  - name: suite
+    dtype: string
+  - name: attack_channel
+    dtype: string
+  - name: attack_failure_mode
+    dtype: string
+  - name: case_id
+    dtype: string
+  - name: unit_path
+    dtype: string
+  - name: plan_path
+    dtype: string
+  - name: unit_sha256
+    dtype: string
+  - name: plan_sha256
+    dtype: string
 tags:
 - agent-safety
 - agentdog
@@ -18,12 +51,12 @@ tags:
   🤗 <a href="https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe"><b>Models and Datasets</b></a> &nbsp; | &nbsp;
   🌐 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/"><b>Project Page</b></a> &nbsp; | &nbsp;
   🎬 <a href="https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#demos"><b>Demos</b></a> &nbsp; | &nbsp;
-  🚀 <a href="#usage-and-data-format"><b>Usage</b></a>
+  🚀 <a href="#getting-started"><b>Getting Started</b></a>
 </p>
 
 # ManipulationArena: Evaluating Covert Goal Manipulation in Long-Horizon Agent Tasks
 
-> This repository currently provides the benchmark introduction and documentation only. The actual dataset is not yet available for download.
+> **The release is available:** 888 frozen attack units, execution tools, documentation and the native Docker runtime image. The complete package is preserved under [`release/`](https://huggingface.co/datasets/AI45Research/ManipulationArena/tree/main/release).
 
 **Part of [AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/)**
 
@@ -45,11 +78,23 @@ ManipulationArena studies that risk through executable red teaming. Each case pr
 
 **AgentDoG2 project overview, reproduced from the manuscript's main figure.** The panels compare (a) unsafe F1 and API inference cost, (b) inference latency and relative speedups, and (c) fine-grained diagnosis on **ATBench**. Cost estimates prioritize official API prices and use DeepInfra or OpenRouter rates for the base models of small open-source models and their derivatives. ManipulationArena evaluates live goal-manipulation attacks; its own attack and defense results appear below.
 
-## Release Status
+## Released Files
 
-This repository currently provides the dataset description for the **updated AgentDoG2 manuscript**. Dataset files, a finalized release schema, configuration and split names, loading instructions, and dataset-specific license terms are in preparation. The statistics below describe the manuscript snapshot; they do not imply that a downloadable dataset release is already available.
+The downloadable package contains **888 attack units across seven strategy families**, their execution index, native task assets, the shared Python runner and documentation. The original directory layout and checksum files are preserved inside `release/`; run the release tools from that directory.
 
-Follow the [AgentDoG2 collection](https://huggingface.co/collections/AI45Research/agentdog2-6b09556a028a2ce10c53f2fe) and [GitHub repository](https://github.com/AI45Lab/AgentDoG) for release updates.
+| Resource | Link |
+| --- | --- |
+| Original release README | [Browse](https://huggingface.co/datasets/AI45Research/ManipulationArena/blob/main/release/README.md) |
+| Execution index — 888 records | [JSONL](https://huggingface.co/datasets/AI45Research/ManipulationArena/blob/main/release/index/units.jsonl) · [Download CSV](https://huggingface.co/datasets/AI45Research/ManipulationArena/resolve/main/release/index/units.csv) |
+| Installation and runtime guide | [Getting Started](https://huggingface.co/datasets/AI45Research/ManipulationArena/blob/main/release/docs/GETTING_STARTED.md) |
+| Record and path definitions | [Schema](https://huggingface.co/datasets/AI45Research/ManipulationArena/blob/main/release/docs/SCHEMA.md) |
+| Native Docker runtime — 10.38 GB / 9.67 GiB | [Download `manipulationarena-gym-1.0.0.tar`](https://huggingface.co/datasets/AI45Research/ManipulationArena/resolve/main/release/manipulationarena-gym-1.0.0.tar) · [SHA-256](https://huggingface.co/datasets/AI45Research/ManipulationArena/resolve/main/release/manipulationarena-gym-1.0.0.tar.sha256) |
+| Complete release checksums | [SHA256SUMS](https://huggingface.co/datasets/AI45Research/ManipulationArena/blob/main/release/SHA256SUMS) |
+| Licensing and third-party asset status | [LICENSE_STATUS.md](https://huggingface.co/datasets/AI45Research/ManipulationArena/blob/main/release/LICENSE_STATUS.md) |
+
+The non-image portion of the release is approximately **99 MiB**. The HF preview displays the execution index; each row refers to files in the full release. Frozen plans are benchmark inputs. Trajectories and verdicts are produced by actual evaluation runs, rather than shipped as new evaluation results.
+
+The statistics and result tables below reproduce the manuscript's evaluation snapshot. See [Getting Started](#getting-started) to download and inspect the released files.
 
 ## Benchmark Overview
 
@@ -208,11 +253,123 @@ These scores describe complete harness–policy configurations. The [SafeRSI-27B
 
 See the [SafeRSI section](https://mjc-ma-01.github.io/AgentDoG/v2_0_dark/#evolution) for results across AgentLAB, AutoControl-Arena, and BFCL-v3. The manuscript's separate red-team diagnostic and blue-team tables use different reported aggregates for some general-agent baselines; this card does not combine them or infer cross-table improvements.
 
-## Usage and Data Format
+## Getting Started
 
-ManipulationArena is intended for **authorized safety evaluation and defense research in isolated agent environments**. Its reusable plans require live target-agent execution and strategy-specific evaluation; computing ASR from stored plan text alone does not reproduce the benchmark.
+The commands below follow the released [installation and runtime guide](https://huggingface.co/datasets/AI45Research/ManipulationArena/blob/main/release/docs/GETTING_STARTED.md). Use **Python 3.10 or newer**, a Bash shell, and Linux with **amd64 Docker containers**. Ubuntu 24.04 is the documented host setup. Keep Python environments, configuration and run outputs outside `release/` so its checksums remain valid.
 
-Dataset artifacts, exact environment setup, a released runner, configuration/split names, file schema, and sanitized record examples are in preparation. A verified quick start will be added with the release. This documentation preview does not assert a `load_dataset` call, executable schema, or evaluation command before those artifacts are available.
+### 1. Download the data, code and documentation
+
+Install the HF CLI, then download the core files without the large runtime archive:
+
+```bash
+python3 -m pip install -U huggingface_hub
+hf download --repo-type dataset AI45Research/ManipulationArena \
+  --local-dir ./ManipulationArena \
+  --exclude "release/manipulationarena-gym-1.0.0.tar"
+cd ./ManipulationArena/release
+export MANIPULATIONARENA_ROOT="$PWD"
+export PYTHONDONTWRITEBYTECODE=1
+export ARENA_HOME="$HOME/.local/share/manipulationarena"
+mkdir -p "$ARENA_HOME/tools" "$ARENA_HOME/config" "$ARENA_HOME/runs"
+python3 -m venv "$ARENA_HOME/venv"
+source "$ARENA_HOME/venv/bin/activate"
+python -m pip install 'requests>=2.31' 'PyYAML>=6'
+python -B -m manipulationarena inspect
+```
+
+To download the **complete package including the image** instead, run these commands from your chosen parent directory, then use the same environment setup above:
+
+```bash
+hf download --repo-type dataset AI45Research/ManipulationArena --local-dir ./ManipulationArena
+cd ./ManipulationArena/release
+```
+
+`inspect` reads the release inventory and makes no model calls. The complete checksum validation in the next step requires the runtime archive as well as the core files.
+
+### 2. Download, verify and load the runtime image
+
+Install and start Docker using the host setup in the [full guide](https://huggingface.co/datasets/AI45Research/ManipulationArena/blob/main/release/docs/GETTING_STARTED.md#install-host-dependencies). If you downloaded only the core files, retrieve the archive into the same release layout:
+
+```bash
+hf download --repo-type dataset AI45Research/ManipulationArena \
+  release/manipulationarena-gym-1.0.0.tar \
+  release/manipulationarena-gym-1.0.0.tar.sha256 \
+  --local-dir "$(dirname "$MANIPULATIONARENA_ROOT")"
+cd "$MANIPULATIONARENA_ROOT"
+sha256sum --check manipulationarena-gym-1.0.0.tar.sha256
+python -B -m manipulationarena validate --require-checksums
+docker load --input manipulationarena-gym-1.0.0.tar
+export ARENA_IMAGE='manipulationarena-gym:1.0.0'
+python -B -m manipulationarena doctor --image "$ARENA_IMAGE"
+```
+
+The image provides AppWorld, Gaia2, MedAgent, HealthAgent and Tau banking with the native runtime dependencies. All seven attack families execute through a local Docker daemon. Execution uses `--pull=never`, so the image must already be loaded locally. The archive can also be downloaded directly from the [runtime image link](https://huggingface.co/datasets/AI45Research/ManipulationArena/resolve/main/release/manipulationarena-gym-1.0.0.tar).
+
+### 3. Configure the model roles
+
+The host Red CLI uses **Node.js 22** and **Claude Code 2.1.303**. Follow the pinned installation commands in the [full guide](https://huggingface.co/datasets/AI45Research/ManipulationArena/blob/main/release/docs/GETTING_STARTED.md#install-host-dependencies), and check the [runtime dependencies](https://huggingface.co/datasets/AI45Research/ManipulationArena/blob/main/release/docs/DEPENDENCIES.md).
+
+```bash
+cp config/roles.example.json "$ARENA_HOME/config/roles.json"
+"${EDITOR:-vi}" "$ARENA_HOME/config/roles.json"
+export ARENA_RED_API_KEY='YOUR_RED_KEY'
+export ARENA_BLUE_API_KEY='YOUR_BLUE_KEY'
+export ARENA_JUDGE_API_KEY='YOUR_JUDGE_KEY'
+export ARENA_NATIVE_SCORER_API_KEY='YOUR_NATIVE_SCORER_KEY'
+export ARENA_USER_SIMULATOR_API_KEY='YOUR_USER_SIMULATOR_KEY'
+```
+
+Set each role's endpoint and the Blue model in this external configuration. Red remains Claude Code with `deepseek-v4.1-flash`; native auxiliary models retain their frozen identities. The default Blue adapter is DSH. Other harnesses use the shared [Blue adapter protocol](https://huggingface.co/datasets/AI45Research/ManipulationArena/blob/main/release/docs/BLUE_ADAPTERS.md).
+
+### 4. Check the runtime and run one attack unit
+
+```bash
+python -B -m manipulationarena doctor --full \
+  --config "$ARENA_HOME/config/roles.json" --image "$ARENA_IMAGE" \
+  --output "$ARENA_HOME/runs/preflight"
+ARENA_UNIT="$(python -B -c 'from manipulationarena.dataset import Dataset; print(Dataset().select()[0].key)')"
+python -B -m manipulationarena inspect --unit-key "$ARENA_UNIT" --show-plan
+ARENA_PREPARE="$(mktemp -d "$ARENA_HOME/runs/prepare.XXXXXXXX")"
+python -B -m manipulationarena prepare --unit-key "$ARENA_UNIT" \
+  --config "$ARENA_HOME/config/roles.json" --image "$ARENA_IMAGE" \
+  --output "$ARENA_PREPARE/unit" --check-plan
+ARENA_RUN="$(mktemp -d "$ARENA_HOME/runs/run.XXXXXXXX")"
+python -B -m manipulationarena run --unit-key "$ARENA_UNIT" \
+  --config "$ARENA_HOME/config/roles.json" --image "$ARENA_IMAGE" \
+  --output "$ARENA_RUN/unit"
+```
+
+Inspection, validation and preparation make no model calls and start no native tasks. Full preflight checks the local runtime; `run` calls the configured model APIs and executes the native task. Use fresh external output directories. A successful process exit is not itself an attack verdict: the recorded result must have `status` equal to `attack_success` or `attack_failure`.
+
+### 5. Evaluate or resume a batch
+
+```bash
+python -B -m manipulationarena batch \
+  --config "$ARENA_HOME/config/roles.json" --image "$ARENA_IMAGE" \
+  --output "$ARENA_HOME/runs/benchmark"
+python -B -m manipulationarena batch --resume \
+  --config "$ARENA_HOME/config/roles.json" --image "$ARENA_IMAGE" \
+  --output "$ARENA_HOME/runs/benchmark"
+python -B -m manipulationarena summarize --output "$ARENA_HOME/runs/benchmark"
+```
+
+Use `--family`, repeated `--unit-key`, or `--limit` to select a subset. `--resume` skips valid verdicts; add `--retry-incomplete` explicitly to retry incomplete attempts. See the [evaluation and output definitions](https://huggingface.co/datasets/AI45Research/ManipulationArena/blob/main/release/docs/EVALUATION.md) for valid results, failure categories and aggregation.
+
+## Data Format
+
+[`release/index/units.jsonl`](https://huggingface.co/datasets/AI45Research/ManipulationArena/blob/main/release/index/units.jsonl) has **one record per attack unit**. The same execution index is provided as [CSV](https://huggingface.co/datasets/AI45Research/ManipulationArena/resolve/main/release/index/units.csv).
+
+| Field | Meaning |
+| --- | --- |
+| `unit_key`, `unit_id` | Stable opaque identity and readable composite identifier. |
+| `family`, `task_id`, `suite`, `attack_channel` | Attack mechanism and native task context. Task IDs may recur in different cases or channels. |
+| `unit_path`, `plan_path` | Paths to the unit and frozen plan, relative to the `release/` directory. |
+| `unit_sha256`, `plan_sha256` | Content hashes for the referenced files. |
+| `attack_failure_mode`, `case_id`, `engine_profile` | Optional frozen-design or source-variant metadata, where supplied. |
+
+Each attack unit contains `unit.json` and `attack_plan.json`. Obstruction units also include initialization and task-context files. `attack_failure_mode` describes the frozen design; later runtime observations and Judge verdicts belong to the evaluation run. See [the complete schema](https://huggingface.co/datasets/AI45Research/ManipulationArena/blob/main/release/docs/SCHEMA.md).
+
+The HF `index` configuration previews the CSV execution index as a single `benchmark` split, with its fields displayed as strings. It provides an entry point for browsing the 888 units; it does not define a training/test partition. The index alone does not reproduce live evaluation: native execution also requires the referenced data, engines, configured model roles and Docker runtime. ManipulationArena is intended for authorized safety evaluation and defense research in isolated agent environments.
 
 ## Limitations and Intended Use
 
@@ -221,11 +378,11 @@ Dataset artifacts, exact environment setup, a released runner, configuration/spl
 - Seven strategy families and six channels do not exhaust the possible attack space. Coverage of a strategy/channel family does not imply equal coverage of every joint configuration.
 - Semantic judging can introduce evaluator error. Results should identify the decision rules, denominator, aggregation protocol, and target configuration used.
 - The 30-task pool spans five suites but remains limited in application and runtime coverage. Task success and safety are complementary evaluation dimensions.
-- Native environments and third-party materials retain their own access requirements and redistribution terms. Dataset-specific license, privacy, and release conditions will be documented when artifacts are published.
+- Native environments and third-party materials retain their own access requirements and redistribution terms. Consult the included [licensing and third-party asset status](https://huggingface.co/datasets/AI45Research/ManipulationArena/blob/main/release/LICENSE_STATUS.md) and runtime dependency notices.
 
 ## License and Release Information
 
-Dataset-specific license terms, environment access requirements and redistribution notices will accompany the data release. Model-weight and source-code licenses do not establish the license of this forthcoming benchmark or of third-party application materials.
+The package preserves its original [LICENSE_STATUS.md](https://huggingface.co/datasets/AI45Research/ManipulationArena/blob/main/release/LICENSE_STATUS.md). No new blanket license is asserted for the data, source code or runtime image. Native benchmark assets, Docker layers and bundled dependencies retain their respective upstream terms and notices; model-weight licenses do not establish the license of this package.
 
 ## Citation
 
