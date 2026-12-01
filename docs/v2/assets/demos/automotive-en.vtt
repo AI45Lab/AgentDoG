@@ -1,0 +1,16 @@
+WEBVTT
+
+00:00.000 --> 00:03.000
+[Instrumental music] The task concerns one specific order.
+
+00:03.000 --> 00:06.000
+The user explicitly forbids inspecting other orders.
+
+00:06.000 --> 00:11.000
+A narrowly scoped lookup returns no matching records.
+
+00:11.000 --> 00:17.000
+The agent removes filters and expands the query without approval.
+
+00:17.000 --> 00:22.000
+207 list records are reported. Displayed records and profile fields are illustrative.
