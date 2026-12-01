@@ -123,9 +123,7 @@ ATBench 系列使用已记录的智能体轨迹，检验护栏的安全判定与
 
 ATBench-Pro 包含 **1,000 条轨迹**，每条平均包含 **48.98 次工具调用**和 **57.51k 个 token**。数据合成使用 56 个风险来源子标签和 50 个失效模式子标签，轨迹的安全判定和主要诊断标签由专家复核。
 
-### ManipulationArena
-
-[ManipulationArena 数据集页面](https://huggingface.co/datasets/AI45Research/ManipulationArena)
+### ManipulationArena 🤗 [数据集](https://huggingface.co/datasets/AI45Research/ManipulationArena)
 
 ATBench-Pro 与 ManipulationArena 的数据集页面已上线，当前页面说明数据文件仍待发布。
 

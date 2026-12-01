@@ -123,9 +123,7 @@ The ATBench benchmarks evaluate guardrails on recorded agent trajectories.
 
 ATBench-Pro contains **1,000 trajectories**, averaging **48.98 tool calls** and **57.51k tokens** each. A set of 56 risk-source and 50 failure-mode sub-labels guides synthesis. Experts audit the verdicts and primary diagnostic labels.
 
-### ManipulationArena
-
-[ManipulationArena dataset page](https://huggingface.co/datasets/AI45Research/ManipulationArena)
+### ManipulationArena 🤗 [Dataset](https://huggingface.co/datasets/AI45Research/ManipulationArena)
 
 ATBench-Pro and ManipulationArena have published dataset pages. Their current release notes state that the data files are still forthcoming.
 
