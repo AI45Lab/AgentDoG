@@ -76,8 +76,8 @@ Jev **4B-U** 是使用 1.5 统一检查点训练的二分类变体。上表列�
 | --- | --- | ---: | --- |
 | SafeRSI-27B-V1 | 策略模型 | 27B | [Hugging Face](https://huggingface.co/AI45Research/SafeRSI-27B-V1) |
 | SafeRSI-27B-V2 | 策略模型 | 27B | [Hugging Face](https://huggingface.co/AI45Research/SafeRSI-27B-V2) |
-| SafeRSI Harness V1 | 执行框架代码 | — | [GitHub](https://github.com/Qin-Roy/AgentDoG/tree/main/SafeRSI-Harness/SafeRSI-Harness-V1) |
-| SafeRSI Harness V2 | 执行框架代码 | — | [GitHub](https://github.com/Qin-Roy/AgentDoG/tree/main/SafeRSI-Harness/SafeRSI-Harness-V2) |
+| SafeRSI Harness V1 | 执行框架代码 | — | [GitHub](https://github.com/AI45Lab/AgentDoG/tree/main/SafeRSI-Harness/SafeRSI-Harness-V1) |
+| SafeRSI Harness V2 | 执行框架代码 | — | [GitHub](https://github.com/AI45Lab/AgentDoG/tree/main/SafeRSI-Harness/SafeRSI-Harness-V2) |
 
 ### 历史版本
 
@@ -386,6 +386,16 @@ AgentDoG 项目采用 **Apache 2.0 许可证**。
 如果你的研究使用了 AgentDoG 或 ATBench，请引用以下文献。
 
 ```bibtex
+@misc{liu2026agentdog2efficientalignmentframework,
+      title={AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks}, 
+      author={Dongrui Liu and Qingyu Liu and Tianyi Zhou and Donghang Duan and Yilian Shi and Qinghua Mao and Yu Li and Xinhao Li and Haoyu Wang and Dadi Guo and Zhonghao Yang and Jiachen Ma and Peng Huang and Xingbang He and Ruiyang Qin and Peng Wang and Leitao Yuan and Yuejin Xie and Jinchen He and Ning Wu and Junfeng Fang and Yueming Lyu and Wen Shen and Wenjie Wang and Le Yang and Qiaosheng Zhang and Xiang Wang and Bo Zhang and Mingjie Li and Yinpeng Dong and Zhuosheng Zhang and Zhongjie Ba and Shangding Gu and Jie Zhang and Na Zou and Tianhang Zheng and Quanshi Zhang and Xingjun Ma and Hui Xue and Xiangnan He and Xia Hu},
+      year={2026},
+      eprint={2611.41434},
+      archivePrefix={arXiv},
+      primaryClass={cs.AI},
+      url={https://arxiv.org/abs/2611.41434}, 
+}
+
 @article{liu2026agentdog15,
   title={AgentDoG 1.5: A Lightweight and Scalable Alignment Framework for AI Agent Safety and Security},
   author={Liu, Dongrui and Li, Yu and Yang, Zhonghao and Wang, Peng and Chen, Guanxu and Xie, Yuejin and Mao, Qinghua and Qu, Wanying and Zhu, Yanxu and Zhou, Tianyi and others},
