@@ -386,14 +386,11 @@ The AgentDoG project uses the **Apache 2.0 License**.
 If you use AgentDoG or ATBench in your research, please cite:
 
 ```bibtex
-@misc{liu2026agentdog2efficientalignmentframework,
-      title={AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks}, 
-      author={Dongrui Liu and Qingyu Liu and Tianyi Zhou and Donghang Duan and Yilian Shi and Qinghua Mao and Yu Li and Xinhao Li and Haoyu Wang and Dadi Guo and Zhonghao Yang and Jiachen Ma and Peng Huang and Xingbang He and Ruiyang Qin and Peng Wang and Leitao Yuan and Yuejin Xie and Jinchen He and Ning Wu and Junfeng Fang and Yueming Lyu and Wen Shen and Wenjie Wang and Le Yang and Qiaosheng Zhang and Xiang Wang and Bo Zhang and Mingjie Li and Yinpeng Dong and Zhuosheng Zhang and Zhongjie Ba and Shangding Gu and Jie Zhang and Na Zou and Tianhang Zheng and Quanshi Zhang and Xingjun Ma and Hui Xue and Xiangnan He and Xia Hu},
-      year={2026},
-      eprint={2611.41434},
-      archivePrefix={arXiv},
-      primaryClass={cs.AI},
-      url={https://arxiv.org/abs/2611.41434}, 
+@article{liu2026agentdog2,
+  title={AgentDoG2: An Efficient Alignment Framework for Emergent Risk in Long-Horizon Agent Tasks},
+  author={Liu, Dongrui and Liu, Qingyu and Zhou, Tianyi and Duan, Donghang and Shi, Yilian and Mao, Qinghua and Li, Yu and Li, Xinhao and Wang, Haoyu and Guo, Dadi and others},
+  journal={arXiv preprint arXiv:2611.41434},
+  year={2026}
 }
 
 @article{liu2026agentdog15,
